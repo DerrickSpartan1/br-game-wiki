@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-01 | Your own worn vest, rig and pouches aren't drawn in first person, since looking down they cover the hip gun (lead's call; owner to judge in the next playtest) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-01 | Range loadout dummies are player bodies that wear real rolled gear (helmet, vest, pack, Medium area odds), and revive dummies wear the same roll (our picks, from the lead's question) | [Training map](../systems/gameplay.md#training-map) |
 | 2026-12-01 | Chest rigs show one of four looks (Pouch, Placard, Belt, Small) from a Rig looks table after Chest rigs; a Belt look rig hides the starting belt's look and a backpack's hip belt; Random rig carriers show bare under their rig (our picks, from the lead's question) | [Armor](../systems/armor.md#rig-looks) |
 | 2026-12-01 | Shipping containers muffle sound like buildings; the quarry's benches, stone blocks and stockpiles are rock and don't; the range gets a test hut that counts as a building (our picks, from the lead's question) | [Sound list](sound-list.md#how-far-sounds-carry) |

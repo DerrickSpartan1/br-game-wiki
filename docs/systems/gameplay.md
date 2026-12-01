@@ -68,6 +68,7 @@ The view and the way guns are held look like PUBG's first person (owner, 2026-11
 
 - **Field of view:** a slider from 80 to 103, with 90 as the default, like PUBG's first person. Both are horizontal, measured on a 16:9 screen, so the numbers carry straight over to Unreal's camera. Parachuting is third person, with a fixed view.
 - **Eye height (our pick, 2026-11-23):** the first-person camera sits at the player body's eyes, not below them. Shots and pickups trace from the camera, so they come from the eyes too. When the body changes, the camera moves with its eyes and the hip hold is retuned to match.
+- **Your own vest (lead, 2026-12-01):** your worn vest, rig and pouches aren't drawn in first person, because looking down they cover the hip gun at any useful size. Other players see them as usual. The owner judges it in the next playtest.
 - **The gun's own view:** the gun draws with its own field of view and scale, so it never pokes through walls and stays the same size whatever the slider says (our pick). That's Unreal's First Person Rendering, already set up from the template ([Animation](../planning/art-and-sound.md#animation)).
 
 ### At the hip

@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-01 | Answered the lead's question on gear for range dummies on [Training map](../systems/gameplay.md#training-map); new gun repo paths (HarlanHR16) on the [M16 / M4 model guide](m16-m4-model.md), [Art and sound](art-and-sound.md), [AI team](ai-team.md#the-workers) and the [To-do](to-do.md) |
 | 2026-12-01 | Answered the lead's chest rig question: Rig looks table and belt fits on [Armor](../systems/armor.md#rig-looks); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-01 | Answered the lead's question: [Sound list](sound-list.md#how-far-sounds-carry) (containers muffle, quarry blocks don't, range test hut); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-01 | [To-do](to-do.md#you-decisions): round 13 picks page posted (ladder climbing or steep steel stairs) |

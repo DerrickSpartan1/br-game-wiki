@@ -424,6 +424,7 @@ A practice map, like PUBG's Training Mode (owner, 2026-11-22). PUBG added it in 
 
 - **The training panel:** a key (T, our pick) opens a panel to spawn any item or vehicle at your feet, set the time of day and weather, and reset the targets. It's the lead's test bench and sky panel, built for players.
 - **Getting melee and other items on the range (our pick, OK'd by the owner on the round 12 picks page, 2026-11-25):** the owner asked for melee pedestals "or one big ingame menu sorted by category". One menu: the training panel's spawn list, sorted by category (guns, attachments, armor and packs, meds, throwables, melee, class items), since there are dozens of melee looks. The existing gun and backpack stands stay.
+- **Target dummies wear real gear (our pick, from the lead's question, 2026-12-01):** the range's loadout dummies are player bodies like the revive dummies, not boxy targets, so their gear shows and takes hits exactly as on a player (same hit zones, same armor). Each rolls a helmet, a vest combo, and a backpack with the Medium area's odds on [Loot](loot.md) (a typical mid-match player), so packs show too; the training panel can reroll a dummy or set its gear. Revive dummies wear the same rolled loadout. The readout (damage per hit, time to kill, armor left) moves onto the dummy.
 - **For now:** the lead's range map is the start of it. The test bench, sky panel, and fly mode stay test tools, refused on real match servers like the other test commands (owner OK'd, 2026-11-24).
 
 ## Good fight

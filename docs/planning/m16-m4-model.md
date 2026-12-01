@@ -21,7 +21,7 @@ Read CLAUDE.md, then the wiki pages Planning > Gun art and sound and
 Planning > M16 / M4 model guide (docs/planning/art-and-sound.md and
 docs/planning/m16-m4-model.md in br-game-wiki). Then, one commit per
 step, explaining each step in plain words first:
-1. Add Art/Weapons/M16M4/ with a Reference folder, for Blender source
+1. Add Art/Weapons/HarlanHR16/ with a Reference folder, for Blender source
    files under Git LFS, and an asset log at Art/AssetLog.md: each
    outside asset, its source, link, license, and whether it needs a
    credit.
@@ -61,7 +61,7 @@ You won't model by hand, but you'll look, measure, and test. These cover it:
 
 ## Step 1: Reference
 
-Download these into `Art/Weapons/M16M4/Reference`. All are US government works, so they're public domain. Log each one in the asset log anyway, so you know where it came from.
+Download these into `Art/Weapons/HarlanHR16/Reference`. All are US government works, so they're public domain. Log each one in the asset log anyway, so you know where it came from.
 
 - **M4A1 side view:** [M4 PEO Soldier.jpg](https://commons.wikimedia.org/wiki/File:M4_PEO_Soldier.jpg) on Wikimedia Commons, a clean side shot of a flat-top M4A1. Add a top view and a front view if you find public-domain ones (US military photo sites mark theirs).
 - **Drawings of the parts:** an [Army M16A2 and M4 manual](https://archive.org/download/a2-m4-m4a1-technical/Army%20M16A2%20and%20M4%20manual.pdf) on the Internet Archive, and the [M231's maintenance manual](https://commons.wikimedia.org/wiki/File:TM-9-1005-309-23-and-P.pdf) on Commons for the funny version.
@@ -113,11 +113,11 @@ Every version gets its own model ([One model per version](art-and-sound.md#one-m
 Paste this into Claude Code:
 
 ```text
-Using the Blender connector, start Art/Weapons/M16M4/M16M4.blend and
+Using the Blender connector, start Art/Weapons/HarlanHR16/HarlanHR16.blend and
 save it before changing anything. Follow Art/GunConventions.md. Build a
 blockout of the M4A1 from step 2 of the M16 / M4 model guide, at
 real size: 838 mm long with the stock extended and a 14.5 in (368 mm)
-barrel, matched to the side view in Art/Weapons/M16M4/Reference. Put
+barrel, matched to the side view in Art/Weapons/HarlanHR16/Reference. Put
 every part in an "M4A1" collection as its own named object: lower
 receiver with pistol grip and trigger guard, flat-top upper with rail
 and folding rear sight, quad-rail handguard, barrel with front sight
@@ -142,11 +142,11 @@ Send fixes in plain words, like "the magazine hangs too far forward" or "the sto
 Paste this, then go through as many fix rounds as it takes:
 
 ```text
-Detail pass on the M4A1 in M16M4.blend (save first), in the low-poly
+Detail pass on the M4A1 in HarlanHR16.blend (save first), in the low-poly
 style from Planning > Gun art and sound: chunky, flat-sided shapes with
 hard edges and clear outlines. Shapes and proportions come from the
 reference photos; how much detail goes in comes from the style examples
-in Art/Weapons/M16M4/Reference/Style (style only; never copy them).
+in Art/Weapons/HarlanHR16/Reference/Style (style only; never copy them).
 Model what you'd notice from first person and at a few meters:
 ejection port with brass deflector, forward assist, mag well and mag
 release, bolt catch, selector lever, trigger and trigger guard, pistol
@@ -166,7 +166,7 @@ lettering of any kind. Save, tell me the triangle count, and commit.
 ## Step 5: Moving parts and rig
 
 ```text
-Rig the M4A1 in M16M4.blend (save first), following Art/GunConventions.md.
+Rig the M4A1 in HarlanHR16.blend (save first), following Art/GunConventions.md.
 One armature for the whole family, with a root bone at the grip and
 one bone per moving part, each part fully bound to its own bone:
 - trigger: rotates back around its pin
@@ -191,7 +191,7 @@ through its full range one after another. Save and commit.
 ## Step 6: Materials and UVs
 
 ```text
-In M16M4.blend (save first): assign the shared materials from
+In HarlanHR16.blend (save first): assign the shared materials from
 Art/GunConventions.md: black anodized aluminum for the receivers, the
 quad rail, the buffer tube, the charging handle, and the magazine; dark
 parkerized steel for the barrel, front sight, and small parts; black
@@ -207,15 +207,15 @@ be painted later. Save and commit.
 ## Step 7: Export and import the M4A1
 
 ```text
-Export the M4A1 from M16M4.blend as a skeletal mesh and the 30-round
+Export the M4A1 from HarlanHR16.blend as a skeletal mesh and the 30-round
 magazine as a static mesh, with the export settings in
 Art/GunConventions.md. Commit the .blend and exports (lock the .blend
 with git lfs lock first). Then commit the Unreal project and, with
-Unreal MCP, import them under Content/Guns/M16M4: one Skeleton for the
+Unreal MCP, import them under Content/Guns/HarlanHR16: one Skeleton for the
 whole family (every version reuses it), the M4A1 as its own skeletal
 mesh, and the mag as a static mesh. Assign the shared materials, add
 the sockets on the conventions' bones and points, and point the M4A1
-version in BP_Gun_M16M4 at it instead of the gray block model; the
+version in BP_Gun_HarlanHR16 at it instead of the gray block model; the
 other versions keep the block model until their own models are in.
 Stop and show me before wiring animation.
 ```
@@ -228,7 +228,7 @@ Stop and show me before wiring animation.
 ## Step 8: Hook up the M4A1
 
 ```text
-Hook up the M4A1 in BP_Gun_M16M4, one commit per item:
+Hook up the M4A1 in BP_Gun_HarlanHR16, one commit per item:
 1. The box mag animation set from the template's rifle animations
    (MM_Rifle_Equip, MM_Rifle_Reload, MM_Rifle_DryFire), with the off
    hand reaching the handguard and magazine points by IK.
@@ -251,7 +251,7 @@ Tell me what to look at after each one.
 ## Step 9: The other eight versions
 
 ```text
-In M16M4.blend (save first), build a model for each of the other
+In HarlanHR16.blend (save first), build a model for each of the other
 eight versions in the table in step 2 of the M16 / M4 model guide,
 reusing the M4A1's lower receiver, moving parts, and armature: M4,
 AR-15, 7.62x39 AR (with the curved 7.62x39mm magazine), .300 Blackout,
@@ -268,7 +268,7 @@ points move to suit each one. One version per commit.
 ```text
 Export and import each of the other eight versions the same way as the
 M4A1: its own skeletal mesh on the family's shared Skeleton, and the
-curved mag as its own static mesh. Point each version in BP_Gun_M16M4
+curved mag as its own static mesh. Point each version in BP_Gun_HarlanHR16
 at its own model and give the 7.62x39 AR the curved mag. Then build the shared gunshot
 MetaSound from Planning > Gun art and sound (setup step 4) if it isn't
 built yet, and give the family its sounds: the 5.56mm report shared by

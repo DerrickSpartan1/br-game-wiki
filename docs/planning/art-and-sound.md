@@ -28,7 +28,7 @@ Guns and characters are low poly while the game is tested. The final game will l
 - **Chunky, flat-sided shapes** with hard edges and clear outlines.
 - **The basics right, not ultra realistic:** right size, shape, and proportions, with the detail you'd notice from first person and at a few meters. Small details become a few chunky shapes or are left out.
 - **Real photos set the shapes and proportions,** since there won't be low-poly examples of every gun. **The style sets how much detail goes in.**
-- **Style examples:** the owner's four examples are in the game repo at `Art/Weapons/M16M4/Reference/Style/`. They're for style only: their source is unknown, so they're never copied, traced, fed to AI tools, or shipped ([Legal review](legal-review.md)).
+- **Style examples:** the owner's four examples are in the game repo at `Art/Weapons/HarlanHR16/Reference/Style/`. They're for style only: their source is unknown, so they're never copied, traced, fed to AI tools, or shipped ([Legal review](legal-review.md)).
 - **Polygon budget:** the budget in the game repo's `Art/GunConventions.md` is a ceiling; low-poly guns should land well under it.
 - **Outside models** (Fab or AI image-to-3D) come out more detailed than this, so they get simplified to the style.
 - **Fab placeholders (owner, 2026-11-22):** store assets can stand in while we test, tweaked to fit: buildings, props, plants, vehicles, and the like. Each still goes in the asset log with its license, and gets replaced by our own later unless its license lets it stay. For example, Fab has low-poly Soviet apartment block packs that would suit Teplov's towns. Free assets first; paid ones wait ([Fab watch list](#fab-watch-list)).

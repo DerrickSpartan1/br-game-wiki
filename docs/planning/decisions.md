@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-01 | Range loadout dummies are player bodies that wear real rolled gear (helmet, vest, pack, Medium area odds), and revive dummies wear the same roll (our picks, from the lead's question) | [Training map](../systems/gameplay.md#training-map) |
 | 2026-12-01 | Chest rigs show one of four looks (Pouch, Placard, Belt, Small) from a Rig looks table after Chest rigs; a Belt look rig hides the starting belt's look and a backpack's hip belt; Random rig carriers show bare under their rig (our picks, from the lead's question) | [Armor](../systems/armor.md#rig-looks) |
 | 2026-12-01 | Shipping containers muffle sound like buildings; the quarry's benches, stone blocks and stockpiles are rock and don't; the range gets a test hut that counts as a building (our picks, from the lead's question) | [Sound list](sound-list.md#how-far-sounds-carry) |
 | 2026-12-01 | Only buildings and built structures muffle sound (walls, floors, roofs, closed doors and windows); trees, rocks, vehicles and terrain don't. Two-handed melee looks take a bat, pole, or staff grip, as a table the generator reads (our picks, from the lead's questions) | [Sound list](sound-list.md#how-far-sounds-carry), [Melee](../systems/gameplay.md#melee) |

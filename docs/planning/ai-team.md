@@ -109,7 +109,7 @@ Run now once, and allow anything it asks for so later runs don't stop.
 
 | Worker | Job | Tools | Owns |
 | --- | --- | --- | --- |
-| **modeler** | Gun and prop models: blockouts, detail passes, splitting moving parts, and fixes, following the [M16 / M4 model guide](m16-m4-model.md) | Blender connector; files in its folders | `Art/Weapons/<gun>/` models, exports, and previews |
+| **modeler** | Gun and prop models: blockouts, detail passes, splitting moving parts, and fixes, following the [M16 / M4 model guide](m16-m4-model.md) | Blender connector; files in its folders | `Art/Weapons/<gun>/` models (`<gun>` is the family token from `Art/GunConventions.md`, such as `HarlanHR16`), exports, and previews |
 | **materials** | Materials and UVs now; textures and skins later | Blender connector; Unreal MCP for material instances | Material slots in each gun's .blend; Unreal material assets |
 | **animator** | Armatures, bones, and points; test animations; reload, equip, and fire animations; hand IK in Unreal | Blender connector; Unreal MCP | The armature in each gun's .blend; `Content/Guns/<gun>/` animation assets |
 | **coder** | C++, Blueprints, the wiki data tools, Unreal imports, and builds | Files, shell, Unreal MCP | `BRGame/Source`, `Tools`, `Config`, and Blueprints |

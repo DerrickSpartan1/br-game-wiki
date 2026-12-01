@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-01 | Answered the lead's chest rig question: Rig looks table and belt fits on [Armor](../systems/armor.md#rig-looks); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-01 | Answered the lead's question: [Sound list](sound-list.md#how-far-sounds-carry) (containers muffle, quarry blocks don't, range test hut); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-01 | [To-do](to-do.md#you-decisions): round 13 picks page posted (ladder climbing or steep steel stairs) |
 | 2026-12-01 | Answered the lead's questions: [Sound list](sound-list.md#how-far-sounds-carry) (what counts as a wall for muffling, closed doors) and [Melee](../systems/gameplay.md#melee) (two-handed grips table); [To-do](to-do.md#for-the-lead-claude-code) statuses |

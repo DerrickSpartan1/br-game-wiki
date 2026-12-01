@@ -183,6 +183,21 @@ The random rigs for carriers without pouches. Color variants are skins.
 | Bank Robber | 8 | 0 | 0 |
 | M4 RSCR | 6 | 0 | 0 |
 
+### Rig looks
+
+Our pick, 2026-12-01: the game draws every rig with one of four generic looks, so a rig's look comes from this table, not the rig itself. Every rig above is in exactly one row. Size sets the look, except the Poyas combo, which is a belt with a chest piece.
+
+| Look | Shows | Rigs |
+| --- | --- | --- |
+| Pouch | A full chest rig of pouches | MPPV, Ten-Speed SF, BlackRock, Alpha, MK3 TV-104, Zhuk chest rig |
+| Placard | A slim placard across the chest | LBCR, CR MK2, D3CRX, Commando, Triton, Thunderbolt, BSS-MK1, Umka, Tarzan |
+| Belt | A belt with a chest piece | Poyas combo |
+| Small | A few pouches on a harness | 6Sh112, Khamelion, TV-106 + TV-109, CSA, Type 56 Chicom, Micro Rig, Bank Robber, M4 RSCR |
+
+- **Belt rigs and the starting belt:** while a Belt look rig is worn, its belt replaces the [starting belt](#carry-weight)'s look. Only the look changes: the starting belt's 50 still counts.
+- **Belt rigs and hip belts:** a backpack's hip belt hides while a Belt look rig is worn, so the two belts don't cross.
+- **Carriers under a rig:** only carriers whose Carry space is "Random rig" get a rig, and they show bare under it. Carriers with a number keep their own pouches and never get a rig.
+
 ### Leg armor (idea)
 
 The owner's idea (2026-11-22): armor for the hips, groin, and thighs, worn with a vest. The owner calls it pants armor.
@@ -350,7 +365,7 @@ Attachments and the rest (owner OK'd, 2026-11-24; attachment weights are PUBG's 
 
 **Weights go by attachment family (owner, 2026-11-24):** attachments are one item per family ([Universal attachments](attachments.md#universal-attachments)): pistol and SMG, rifle (assault rifles, LMGs, and battle rifles), DMR and sniper, and shotgun. Each item weighs its family's number above, whatever gun it ends up on. Pistols and SMGs share one family, so their mag tier and suppressor are one item each, at 10 and 15.
 
-**A starting belt (owner, 2026-11-24):** "we will have a belt item thats customizable and all players get at the start." Every player starts each match wearing a belt, and it's where the 50 of the no-gear 70 comes from, like PUBG's utility belt. It's customizable; what that covers (its look, or pouch layouts too), and whether it can be taken off or dropped, is still open.
+**A starting belt (owner, 2026-11-24):** "we will have a belt item thats customizable and all players get at the start." Every player starts each match wearing a belt, and it's where the 50 of the no-gear 70 comes from, like PUBG's utility belt. It's customizable; what that covers (its look, or pouch layouts too), and whether it can be taken off or dropped, is still open. A [Belt look rig](#rig-looks) hides its look while worn (our pick, 2026-12-01).
 
 **How capacity adds up (owner, 2026-11-24):** no gear + the vest's or rig's pouches + the pack, added together.
 

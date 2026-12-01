@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-01 | Answered the lead's question: [Sound list](sound-list.md#how-far-sounds-carry) (containers muffle, quarry blocks don't, range test hut); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-01 | [To-do](to-do.md#you-decisions): round 13 picks page posted (ladder climbing or steep steel stairs) |
 | 2026-12-01 | Answered the lead's questions: [Sound list](sound-list.md#how-far-sounds-carry) (what counts as a wall for muffling, closed doors) and [Melee](../systems/gameplay.md#melee) (two-handed grips table); [To-do](to-do.md#for-the-lead-claude-code) statuses |
 | 2026-12-01 | Answered the lead's questions: [Game names](game-names.md#rules) (file and folder names), [Legal review](legal-review.md) (hidden data keys ship as text), [Towns and buildings](../systems/maps.md#towns-and-buildings) (stairs for the police station, hotels, bank, harbor office; steel stairs instead of ladders), the bunker's escape shaft, [Idea inbox](idea-inbox.md) (ladder climbing); ladder climbing queued under [You: decisions](to-do.md#you-decisions) |

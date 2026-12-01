@@ -47,3 +47,6 @@ How it could have fit as player characters (set aside):
 - **Wardrobe:** the human wardrobe slots (hats, shirts, pants, shoes) could become robot slots, like colorway, shoulder plates, chest rig, head unit, antennas, and backpack frame.
 - **Gear:** armor, helmets, and backpacks could still drop as loot and mount onto the frame, the same way they do now.
 
+## Ladder climbing
+
+From the lead's stairs question (2026-12-01). The game has vaulting and ledge climbs but no ladders, so for now buildings use steep steel stairs where a real one would have a ladder ([Towns and buildings](../systems/maps.md#towns-and-buildings)). Ladders could come later for roof hatches, towers, and shafts, if the owner wants them; his call is queued for the next picks page.

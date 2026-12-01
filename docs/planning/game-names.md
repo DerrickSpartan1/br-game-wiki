@@ -11,6 +11,7 @@ The names the game uses in place of real ones ([Legal review](legal-review.md)).
 - **Attachments:** plain descriptions: vertical foregrip, angled grip, red dot, holographic sight, 2x scope, 4x scope. A unique scope is named for what it does, like a 4x scope with range markings for the SVD's PSO-1.
 - **Armor:** our own names for carriers, vests, plates, rigs, and helmets ([Armor](#armor)).
 - **Gun cards show the version's name only** (owner, 2026-11-22), like Zavod-7 AV-47M. Families don't get game names.
+- **Files and folders:** a family's folder and file names use its maker's short name plus the base designation with no dash, like `HarlanHR16`, `HarlanHS1911`, `MeuseMartinet`, and `AshbyAS1`. They're internal and never shown (our pick, 2026-12-01, from the lead's rename plan). Reference photo filenames keep their real names, since they never ship; code comments may name the real gun.
 - **Vehicles:** made-up makes and models, like guns, named when vehicles are added.
 - **Ammo:** called by its caliber only, with no name attached, so 7.62×25mm Tokarev is 7.62×25mm ([Cartridges](#cartridges)).
 - **Other games' terms:** our own names ([Other games' terms](#other-games-terms)).

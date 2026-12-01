@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-01 | Answered the lead's questions: [Game names](game-names.md#rules) (file and folder names), [Legal review](legal-review.md) (hidden data keys ship as text), [Towns and buildings](../systems/maps.md#towns-and-buildings) (stairs for the police station, hotels, bank, harbor office; steel stairs instead of ladders), the bunker's escape shaft, [Idea inbox](idea-inbox.md) (ladder climbing); ladder climbing queued under [You: decisions](to-do.md#you-decisions) |
 | 2026-11-25 | [Attachments](../systems/attachments.md#attachment-slots): the canted slot, swapping scopes, and the canted mount spot (answers to the lead); [To-do](to-do.md#for-the-lead-claude-code): canted irons on 4x and up gets its own item |
 | 2026-11-25 | [Parachutes](../systems/match-flow.md#parachutes): canopy speed and hands-off canopy time reworded to match the gauge retune (answer to the lead); [To-do](to-do.md#for-the-lead-claude-code): the retune commit not on GitHub yet |
 | 2026-11-25 | [To-do](to-do.md#for-the-lead-claude-code): statuses from the game repo: the minimap and the melee swing time and two-handed looks built, waiting on review; the parachute commit on GitHub, its retune still with the lead |

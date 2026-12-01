@@ -231,6 +231,14 @@ Dashes are numbers the sources checked don't give. Each map gets the vehicles th
     - **Holding the button keeps swinging (our pick, 2026-11-24):** holding left mouse with melee out swings every 0.8 s until you let go, the same rate as the fastest clicking, so neither beats the other. Clicking still queues at most one more swing.
 - **One swing time for every melee (our pick, OK'd by the owner on the round 12 picks page, 2026-11-25):** the owner said "the swing needs to work fo all meles so the time might be a little longer". Every melee keeps the same swing time, since they're all the same in a fight. Time the slowest two-handed swing that still looks right (the scythe) and set the shared time between swings to fit it, up to 1.0 s (from 0.8 s); the hit lands partway through it, at the same share of the swing. The quick hit's 0.3 s (owner OK'd) stays.
 - **One- or two-handed (our pick, OK'd by the owner on the round 12 picks page, 2026-11-25):** the look only, with the same numbers. Two-handed: scythe (owner), pitchfork, axe, katana, baseball bat, shovel, entrenching tool, pickaxe, war hammer, bo staff, cricket bat, hockey stick, golf club, broom, guitar. Everything else is one-handed, with the left fist low on the left.
+    - **Two-handed grips (our pick, 2026-12-01, the lead's question):** each two-handed look takes one of three holds, read by the game's melee generator. Every two-handed look above is in exactly one row.
+
+        | Grip | Hands | Looks |
+        | --- | --- | --- |
+        | Bat | Both hands together near the end of the handle, right hand above the left | Axe, katana, baseball bat, entrenching tool, pickaxe, war hammer, cricket bat, golf club, guitar |
+        | Pole | One hand at the end, the other partway down the shaft | Scythe, pitchfork, shovel, hockey stick, broom |
+        | Staff | Hands at about the thirds, palms facing | Bo staff |
+
 - **Melee in the slot list (owner, 2026-11-24):** the melee weapon shows on the HUD and in the inventory right under the pistol (slot 3), with no number of its own, since it has its own key. The HUD's list runs from 5 at the top down to 1, so there it sits between 3 and 2 (our pick: the owner said "under pistol", so it stays next to the pistol on both).
 - **Inspects:** every melee weapon gets its own inspect animation, and you can inspect while running with it out (hold X; no separate inspect key, our pick 2026-11-23), like flipping a butterfly knife open, spinning a karambit, or resting a scythe on your shoulder.
 - **The roster:** all sorts, with plain names and no brands. The owner's picks are scythes, knives of different kinds, machetes, and brass knuckles. A starting list:

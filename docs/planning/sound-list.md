@@ -7,6 +7,7 @@ Every sound the game needs, for the sound worker to work from (owner asked, and 
 ## How far sounds carry
 
 - **Walls and floors:** a sound heard through a wall or floor carries half as far and sounds muffled (our pick).
+    - **What counts as a wall (our pick, 2026-12-01, the lead's question):** only buildings and other built structures: walls, floors, roofs, closed doors, closed windows, the bunker and the tunnel. Trees, rocks, bushes, vehicles and the ground don't muffle, like PUBG, so steps outside stay easy to place by ear and hills don't eat sound in odd spots. An open or broken door, or an open or broken window, doesn't muffle. Walls don't stack: two walls between you and the steps muffle the same as one.
 - **Surfaces:** loud surfaces (metal, wood floors, gravel, roof tiles) carry footsteps a quarter farther; soft ones (grass, sand, carpet) a quarter less (our pick).
 - **Rain** carries footsteps a quarter less, and thunder halves how far gunshots carry for about 3 s ([Weather](../systems/match-flow.md#weather)).
 - **Direction:** every sound others hear comes from where it was made, so it can be placed by ear.

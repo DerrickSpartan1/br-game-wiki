@@ -386,7 +386,7 @@ Then the build order that's left:
 
 In rough order of what the game needs first:
 
-- [ ] **Ladder climbing, for the next picks page (2026-12-01):** the game has vaulting but no ladders. Choices: (a) no ladders for now; steep steel stairs where real buildings have ladders (roof hatches, the fire station's hose tower, the bunker's escape shaft); (b) build ladder climbing now. Our suggestion: (a), with ladders on the later list ([Towns and buildings](../systems/maps.md#towns-and-buildings)).
+- [ ] **Ladder climbing, on the [round 13 picks page](https://claude.ai/artifact/KUfzZ3ZXrahQkRjLvpyzUd) (2026-12-01):** the game has vaulting but no ladders. Choices: (a) no ladders for now; steep steel stairs where real buildings have ladders (roof hatches, the fire station's hose tower, the bunker's escape shaft); (b) build ladder climbing now. Our suggestion: (a), with ladders on the later list ([Towns and buildings](../systems/maps.md#towns-and-buildings)).
 - [x] **First-person references** (round 12): they're in the lead's PUBG movement footage (owner, 2026-11-25); the lead pulls the hold frames into `Art/Reference/FirstPerson/` ([First person](../systems/gameplay.md#first-person)).
 - [x] **Round 9 first passes** (round 12): all eight OK'd as written: boost icons left of the health bar, one melee swing time up to 1.0 s, the two-handed list, real-size packs with the cash bag under them, the angled grip's tall end at the front, canted irons only with 4x and up with no scope zoom, one range menu, and stairs by building type.
 

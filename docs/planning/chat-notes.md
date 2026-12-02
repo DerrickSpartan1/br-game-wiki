@@ -11,6 +11,12 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Earlier chats** (before 2026-11-24) are written up below from the [Decision log](decisions.md), the [Changelog](changelog.md), and the [Picks archive](picks-archive.md), not from the chats themselves, so they carry no quotes. October is one entry.
 - **Read only what you need:** the newest day or two at a check-in; older entries when a topic comes back.
 
+## 2026-12-02
+
+### Lead chat
+
+- The owner restarted work in the morning: "Everything is launched continue working please". The lead started the plane path fix and the bare-hands pose, and asked again about pushing the 52 commits; no answer yet.
+
 ## 2026-12-01
 
 ### Lead chat

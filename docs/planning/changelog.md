@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-02 | Answered the lead's plane path question on [The plane](../systems/match-flow.md#the-plane); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-01 | [To-do](to-do.md#you-decisions): round 14 picks page posted (when the lead pushes the 52 saved game commits); round 13 still open |
 | 2026-12-01 | [First person](../systems/gameplay.md#first-person): your own vest isn't drawn in first person (lead's call); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-01 | Answered the lead's question on gear for range dummies on [Training map](../systems/gameplay.md#training-map); new gun repo paths (HarlanHR16) on the [M16 / M4 model guide](m16-m4-model.md), [Art and sound](art-and-sound.md), [AI team](ai-team.md#the-workers) and the [To-do](to-do.md) |

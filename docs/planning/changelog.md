@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code): the refit gear and the M1911 blockout wait on the owner's review; new item for the pistol stance bug and the rejoin crash |
 | 2026-12-02 | [Towns and buildings](../systems/maps.md#towns-and-buildings) (handrails) and [Fall damage](../systems/handling.md#fall-damage) (vaulting a handrail); lead's question answered, [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code): the shot fix waits on the owner's review; hits retest still with the lead |
 | 2026-12-02 | [Lean](../systems/handling.md#measured-from-pubg-footage) (the body leans for everyone, walls, speed and tilt) and [First person](../systems/gameplay.md#first-person) (free look and shooting); lead's questions answered |

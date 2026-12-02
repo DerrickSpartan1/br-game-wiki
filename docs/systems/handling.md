@@ -204,4 +204,14 @@ The two agree within about 3%; the footage reads a little faster at sprint and j
 - **Not measured yet:** walking while aiming down sights, strafing and backpedaling speeds, other weapon types, first-person camera heights, and fall damage.
 - **Starting values in Unreal:** the published speeds: jog 470 cm/s, sprint 630 unarmed (each gun's sprint speed from the category table), walk 170, crouch 340, prone 120. From the footage: a jump of about 300 cm/s upward, and sprint braking tuned so a full sprint stops in about 0.5 s. The lead's measured speeds (jog 484, sprint ×1.34 unarmed and ×1.27 with a rifle, walk 177, crouch 345) stay in its write-up for comparison.
 
+#### Ladders
+
+The owner picked ladder climbing now (2026-12-02, [round 16](../planning/picks-archive.md#round-16-2026-12-02)), without full animation yet ("We dont need to fully animate it yet"). Where they are: [Towns and buildings](maps.md#towns-and-buildings). How they work, our pick:
+
+- **Getting on:** walk into the ladder's foot or top and press F. Your gun or melee goes away while you climb.
+- **Climbing:** W up and S down at about 1.5 m/s, about the pace of a roof-hatch ladder in real life. You can look around but can't shoot, heal, or use items.
+- **Getting off:** climbing past the top steps you onto the floor or roof; jump lets go and drops you, with fall damage from the height.
+- **Risk:** you can be shot the whole way, and knocked players fall off.
+- **Look for now:** a placeholder climbing pose that moves up and down, with no hand-over-hand animation yet; footsteps on the rungs use the metal footstep set.
+
 Sources: [PUBG fandom wiki: Weapon stats](https://pubg.fandom.com/wiki/Weapon_Stats_for_PLAYERUNKNOWN%27s_BATTLEGROUNDS) · [PUBG Map: Rifles](https://pubgmap.io/weapons/rifles.html) · [PUBG Map: SMGs](https://pubgmap.io/weapons/smg.html) · [PUBG Map: DMRs](https://pubgmap.io/weapons/dmr.html) · [PUBG Map: Sniper rifles](https://pubgmap.io/weapons/sniper.html) · [PUBG Map: Pistols](https://pubgmap.io/weapons/pistols.html) · [PUBG Map: Shotguns](https://pubgmap.io/weapons/shotguns.html) · [PUBG Map: LMGs](https://pubgmap.io/weapons/lmg.html) · [PUBG Wiki: Kar98k](https://pubg.wiki.gg/wiki/Kar98K) · [PUBG Wiki: M249](https://pubg.wiki.gg/wiki/M249) · [PUBG Wiki: Movement speed](https://pubg.wiki.gg/wiki/Movement_Speed) · [Samurai Gamers: PUBG shotguns](https://samurai-gamers.com/playerunknowns-battlegrounds-pubg/shotgun-stats-guide/)

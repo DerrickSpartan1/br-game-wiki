@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-02 | Round 16 picks filed: [First person](../systems/gameplay.md#first-person) (muzzle only), [The plane](../systems/match-flow.md#the-plane) (4 km), [Ladders](../systems/handling.md#ladders) (new) and [Towns and buildings](../systems/maps.md#towns-and-buildings); page archived |
 | 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code) statuses: plane path and range dummies wait on review, close shots need work, with a test note for the lead |
 | 2026-12-02 | Round 16 picks page, "What's waiting on you"; rounds 13 to 15 folded in and archived; [First person](../systems/gameplay.md#first-person): the bullet starts at the muzzle with a check (our pick) |
 | 2026-12-02 | [To-do](to-do.md#you-decisions): round 15 picks page posted (keep the plane path's 5 km of land rule or lower it); rounds 13 and 14 still open |

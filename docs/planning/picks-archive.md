@@ -38,6 +38,31 @@ First-person references, the round 9 first passes, and the contributor setup. Po
 - **Claude reviewing pull requests on GitHub** Now.
 - **Git LFS before the first invite** Decide later.
 
+## Round 16 (2026-12-02)
+
+What's waiting on you: everything open for the owner in one place, with rounds 13 to 15 folded in. Posted in chat on 2026-12-02 and answered the same morning. Saved copy: `archive/picks/2026-12-02-round16.html`.
+
+### Decisions
+
+- **Let the lead push its saved game work to GitHub?** Hold until after my next playtest.
+- **Keep the plane's 5 km of land rule, now that it pulls paths toward the middle?** Try 4 km.
+- **Ladders: steep steel stairs for now, or build ladder climbing?** Build ladder climbing now. Comment: "We dont need to fully animate it yet"
+- **Where does a bullet start: the muzzle with a check, the eye, or the muzzle only?** The muzzle only. Comment: "Im okay with close shots missing thats the point of having it come from the barrely you have to make sure you dont hit the thing infront of you"
+
+### Setup
+
+- **Finish the contributor task board on your PC** Not yet.
+- **GitHub Pro or an organization before the first invite?** Decide when I invite someone.
+
+### Testing
+
+- **Run the next playtest on the lead's form** Next session.
+
+### Art
+
+- **Where are the M16 / M4 model and the other three pilot guns?** M4 done, next gun next.
+- **Tick "plan the armor, helmet, and attachment models"?** Tick it.
+
 ## Rounds 13 to 15 (2026-12-01 and 2026-12-02)
 
 Not answered. Their three questions (ladders, pushing the lead's saved work, and the plane path's 5 km of land) moved to the round 16 page, "What's waiting on you", which the owner asked for on 2026-12-02, and the three pages were deleted. Saved copies: `archive/picks/2026-12-01-round13-unanswered.html`, `2026-12-01-round14-unanswered.html`, and `2026-12-02-round15-unanswered.html`.

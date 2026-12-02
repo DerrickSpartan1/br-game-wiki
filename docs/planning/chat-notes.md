@@ -16,6 +16,7 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 ### Planner chat
 
 - **What's pending (09:55):** "Hello planner if you'd like to make me a list like before on stuff pending for me please." Made the round 16 picks page, "What's waiting on you": the three unanswered pages (rounds 13 to 15) folded in and deleted, the lead's new question on where a bullet starts (our pick: the muzzle with a check, filed on First person), the contributor board steps, GitHub Pro or an organization, the next playtest, the pilot guns, and ticking the armor planning item.
+- **Round 16 answered (10:07):** "Okay done." Hold the push until after his next playtest; try 4 km of land; build ladder climbing now ("We dont need to fully animate it yet"); bullets from the muzzle only ("Im okay with close shots missing thats the point of having it come from the barrel you have to make sure you dont hit the thing in front of you"); the contributor board not yet and the GitHub plan when he invites someone; the next playtest next session; the M4 done, next gun next; the armor planning ticked. Filed, archived, page deleted.
 
 ### Lead chat
 

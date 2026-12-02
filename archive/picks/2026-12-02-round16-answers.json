@@ -1,0 +1,44 @@
+{
+ "answers": {
+  "armor-plan": {
+   "choice": "tick",
+   "label": "Tick it"
+  },
+  "board": {
+   "choice": "notyet",
+   "label": "Not yet"
+  },
+  "bullet": {
+   "choice": "muzzle",
+   "label": "The muzzle only"
+  },
+  "github-plan": {
+   "choice": "later",
+   "label": "Decide when I invite someone"
+  },
+  "ladders": {
+   "choice": "ladders",
+   "label": "Build ladder climbing now"
+  },
+  "pilot-guns": {
+   "choice": "m4-done",
+   "label": "M4 done, next gun next"
+  },
+  "plane-land": {
+   "choice": "four",
+   "label": "Try 4 km"
+  },
+  "playtest": {
+   "choice": "soon",
+   "label": "Next session"
+  },
+  "push": {
+   "choice": "hold",
+   "label": "Hold until after my next playtest"
+  }
+ },
+ "comments": {
+  "bullet": "Im okay with close shots missing thats the point of having it come from the barrely you have to make sure you dont hit the thing infront of you",
+  "ladders": "We dont need to fully animate it yet"
+ }
+}

@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-02 | Peeking: the body and hit zones lean for everyone, stop 10 cm short of walls, 0.28 s and about 3 degrees of tilt. Free look: shots go where the gun points, with the crosshair hidden (our picks, from the lead's questions) | [Lean](../systems/handling.md#measured-from-pubg-footage), [First person](../systems/gameplay.md#first-person) |
 | 2026-12-02 | Fall damage: free up to 4 m, then 8 health per meter (owner's call queued). Ladders: two people, no passing; same speed with any pack. Attics hold one loot spot. A bullet never starts beyond a wall or closed door. Gun blocking comes before ladders (our picks, from the lead's questions) | [Fall damage](../systems/handling.md#fall-damage) |
 | 2026-12-02 | Gun blocking: when the muzzle would go into something, the gun tips up or down, longer guns sooner, like PUBG (owner); the details are our pick | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-02 | Round 16: bullets start at the muzzle only, point-blank misses on purpose; plane paths need 4 km of land, not 5; ladder climbing now, without full animation; hold the lead's push until after the next playtest; contributor board and GitHub plan later; the M4 model done (owner) | [Round 16](picks-archive.md#round-16-2026-12-02) |

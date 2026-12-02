@@ -201,6 +201,9 @@ The two agree within about 3%; the footage reads a little faster at sprint and j
     | High wall | About 2.1 s (pull up 0.6 s, climb onto the top 0.7 s, drop and land 0.8 s), with no way to act during it |
 
 - **Lean:** about 0.25 to 0.3 s each way. In first person it's mostly a sideways slide of the camera, with little tilt.
+    - **In the game (our pick, 2026-12-02):** 0.28 s each way and about 3 degrees of tilt, both placeholders to tune by eye. The sideways slide stays at 32 cm.
+    - **Everyone sees the lean (our pick, 2026-12-02):** the body, the gun, and the hit zones lean with the view, on every player's screen and on the server, and the server's hit rewind includes the lean. So nobody can shoot from a spot where nothing of them shows.
+    - **Walls (our pick, 2026-12-02):** a lean stops where the head would come within 10 cm of a wall. The body, hit zones, and bullet start use that same shortened lean, and the server checks it.
 - **Not measured yet:** walking while aiming down sights, strafing and backpedaling speeds, other weapon types, first-person camera heights, and fall damage.
 - **Starting values in Unreal:** the published speeds: jog 470 cm/s, sprint 630 unarmed (each gun's sprint speed from the category table), walk 170, crouch 340, prone 120. From the footage: a jump of about 300 cm/s upward, and sprint braking tuned so a full sprint stops in about 0.5 s. The lead's measured speeds (jog 484, sprint ×1.34 unarmed and ×1.27 with a rifle, walk 177, crouch 345) stay in its write-up for comparison.
 

@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code): M1911 is the next pilot gun (our pick), shot retest list, statuses; [Our own spots](../systems/maps.md#our-own-spots): the bunker shaft gets a ladder |
 | 2026-12-02 | [First person](../systems/gameplay.md#first-person): gun blocking |
 | 2026-12-02 | Round 16 picks filed: [First person](../systems/gameplay.md#first-person) (muzzle only), [The plane](../systems/match-flow.md#the-plane) (4 km), [Ladders](../systems/handling.md#ladders) (new) and [Towns and buildings](../systems/maps.md#towns-and-buildings); page archived |
 | 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code) statuses: plane path and range dummies wait on review, close shots need work, with a test note for the lead |

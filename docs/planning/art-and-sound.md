@@ -184,7 +184,7 @@ The Blender connector runs Claude's code in Blender with no safety checks, so sa
 
 Prove the pipeline on four guns that cover the biggest reload styles and one rule sound before doing the rest:
 
-- [ ] [M16 / M4](../weapons/assault-rifles/m16-m4.md): box mag rifle. It already has its own Blueprint. Step-by-step: [M16 / M4 model guide](m16-m4-model.md).
+- [x] [M16 / M4](../weapons/assault-rifles/m16-m4.md): box mag rifle. Model done (owner, 2026-12-02, round 16). It already has its own Blueprint. Step-by-step: [M16 / M4 model guide](m16-m4-model.md).
 - [ ] [M1911](../weapons/pistols/m1911.md): grip mag pistol.
 - [ ] [FN Minimi / M249](../weapons/lmgs/minimi.md): belt with feed cover, plus its mag fallback.
 - [ ] [M1 Garand](../weapons/battle-rifles/m1-garand.md): en bloc clip and its ping.

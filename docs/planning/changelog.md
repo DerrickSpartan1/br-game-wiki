@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code): the shot fix waits on the owner's review; hits retest still with the lead |
 | 2026-12-02 | [Lean](../systems/handling.md#measured-from-pubg-footage) (the body leans for everyone, walls, speed and tilt) and [First person](../systems/gameplay.md#first-person) (free look and shooting); lead's questions answered |
 | 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code): statuses for the round 16 picks and the plane path |
 | 2026-12-02 | [To-do](to-do.md#you-decisions): round 17 picks page posted (how much a fall hurts) |

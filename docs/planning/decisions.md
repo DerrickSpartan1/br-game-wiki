@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-02 | Fists sit a little above the bottom fifth of the screen: the owner's round 9 note replaces the 2026-11-24 number (from the lead's question) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-02 | The crater lake and the river count as land in the plane path's 5 km (our pick, from the lead's question) | [The plane](../systems/match-flow.md#the-plane) |
 | 2026-12-01 | Your own worn vest, rig and pouches aren't drawn in first person, since looking down they cover the hip gun (lead's call; owner to judge in the next playtest) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-01 | Range loadout dummies are player bodies that wear real rolled gear (helmet, vest, pack, Medium area odds), and revive dummies wear the same roll (our picks, from the lead's question) | [Training map](../systems/gameplay.md#training-map) |

@@ -210,8 +210,29 @@ The owner picked ladder climbing now (2026-12-02, [round 16](../planning/picks-a
 
 - **Getting on:** walk into the ladder's foot or top and press F. Your gun or melee goes away while you climb.
 - **Climbing:** W up and S down at about 1.5 m/s, about the pace of a roof-hatch ladder in real life. You can look around but can't shoot, heal, or use items.
-- **Getting off:** climbing past the top steps you onto the floor or roof; jump lets go and drops you, with fall damage from the height.
+- **Getting off:** climbing past the top steps you onto the floor or roof; jump lets go and drops you, with [fall damage](#fall-damage) from the height.
+- **Sharing and turning (our pick, 2026-12-02, from the lead's questions):** two people can be on one ladder, but can't pass each other. Pressing F at the top while facing away turns you around first. F stops a reload (keeping its progress) or a heal. Every pack climbs at the same speed.
 - **Risk:** you can be shot the whole way, and knocked players fall off.
 - **Look for now:** a placeholder climbing pose that moves up and down, with no hand-over-hand animation yet; footsteps on the rungs use the metal footstep set.
+
+#### Fall damage
+
+Our pick (2026-12-02, from the lead's question); the owner hasn't judged it yet. We found no published PUBG numbers, so these are starting values to tune in playtests.
+
+- **Damage:** nothing up to 4 m, then 8 health for each meter past that. A jump from a second-floor window is free, and 16.5 m kills from full health.
+
+    | Fall | Damage |
+    | --- | --- |
+    | 4 m or less | 0 |
+    | 6 m | 16 |
+    | 8 m | 32 |
+    | 10 m | 48 |
+    | 13 m | 72 |
+    | 16.5 m or more | 100 |
+
+- **Height:** from the highest point of the fall down to where you land, so a jump counts from its top. The server works it out.
+- **Armor:** vests and helmets don't help.
+- **Running out of health:** solo, you die. In a squad you're knocked down under the usual [knockdown rules](gameplay.md#knockdowns-revives).
+- **No damage:** landing in water over your head, landing under an open canopy, or the drop built into a vault or climb. Landing from the plane without a chute keeps its [own rule](match-flow.md#parachutes).
 
 Sources: [PUBG fandom wiki: Weapon stats](https://pubg.fandom.com/wiki/Weapon_Stats_for_PLAYERUNKNOWN%27s_BATTLEGROUNDS) · [PUBG Map: Rifles](https://pubgmap.io/weapons/rifles.html) · [PUBG Map: SMGs](https://pubgmap.io/weapons/smg.html) · [PUBG Map: DMRs](https://pubgmap.io/weapons/dmr.html) · [PUBG Map: Sniper rifles](https://pubgmap.io/weapons/sniper.html) · [PUBG Map: Pistols](https://pubgmap.io/weapons/pistols.html) · [PUBG Map: Shotguns](https://pubgmap.io/weapons/shotguns.html) · [PUBG Map: LMGs](https://pubgmap.io/weapons/lmg.html) · [PUBG Wiki: Kar98k](https://pubg.wiki.gg/wiki/Kar98K) · [PUBG Wiki: M249](https://pubg.wiki.gg/wiki/M249) · [PUBG Wiki: Movement speed](https://pubg.wiki.gg/wiki/Movement_Speed) · [Samurai Gamers: PUBG shotguns](https://samurai-gamers.com/playerunknowns-battlegrounds-pubg/shotgun-stats-guide/)

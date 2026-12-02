@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-02 | Fall damage: free up to 4 m, then 8 health per meter (owner's call queued). Ladders: two people, no passing; same speed with any pack. Attics hold one loot spot. A bullet never starts beyond a wall or closed door. Gun blocking comes before ladders (our picks, from the lead's questions) | [Fall damage](../systems/handling.md#fall-damage) |
 | 2026-12-02 | Gun blocking: when the muzzle would go into something, the gun tips up or down, longer guns sooner, like PUBG (owner); the details are our pick | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-02 | Round 16: bullets start at the muzzle only, point-blank misses on purpose; plane paths need 4 km of land, not 5; ladder climbing now, without full animation; hold the lead's push until after the next playtest; contributor board and GitHub plan later; the M4 model done (owner) | [Round 16](picks-archive.md#round-16-2026-12-02) |
 | 2026-12-02 | Fists sit a little above the bottom fifth of the screen: the owner's round 9 note replaces the 2026-11-24 number (from the lead's question) | [First person](../systems/gameplay.md#first-person) |

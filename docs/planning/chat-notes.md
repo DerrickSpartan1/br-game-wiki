@@ -11,6 +11,14 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Earlier chats** (before 2026-11-24) are written up below from the [Decision log](decisions.md), the [Changelog](changelog.md), and the [Picks archive](picks-archive.md), not from the chats themselves, so they carry no quotes. October is one entry.
 - **Read only what you need:** the newest day or two at a check-in; older entries when a topic comes back.
 
+## 2026-12-01
+
+### Lead chat
+
+- The owner unpaused work in the morning with Unreal and Blender open for the workers. Through the day the team built the stairwells and steel stairs, worn gear on the body, footsteps through walls (buildings only), two-handed melee in game, chest rigs and vest pouches, the gun file renames, the helmet visor and gear-wearing range dummies; all on the playtest form.
+- Work paused once when the 5-hour usage window hit 97%, then resumed after the reset.
+- In the evening the owner said: "please pause for the night". Everything is committed, no locks are held, and 52 game commits wait for the owner's OK to push.
+
 ## 2026-11-25
 
 ### Planner chat

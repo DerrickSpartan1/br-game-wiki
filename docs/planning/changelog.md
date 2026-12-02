@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-02 | [To-do](to-do.md#you-decisions): round 17 picks page posted (how much a fall hurts) |
 | 2026-12-02 | [Fall damage](../systems/handling.md#fall-damage) (new), [Ladders](../systems/handling.md#ladders), [First person](../systems/gameplay.md#first-person) (thin walls), [Towns and buildings](../systems/maps.md#towns-and-buildings) (ladder spots, attic loot); lead's questions answered |
 | 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code): M1911 is the next pilot gun (our pick), shot retest list, statuses; [Our own spots](../systems/maps.md#our-own-spots): the bunker shaft gets a ladder |
 | 2026-12-02 | [First person](../systems/gameplay.md#first-person): gun blocking |

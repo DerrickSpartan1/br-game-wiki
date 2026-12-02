@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-02 | Gun blocking: when the muzzle would go into something, the gun tips up or down, longer guns sooner, like PUBG (owner); the details are our pick | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-02 | Round 16: bullets start at the muzzle only, point-blank misses on purpose; plane paths need 4 km of land, not 5; ladder climbing now, without full animation; hold the lead's push until after the next playtest; contributor board and GitHub plan later; the M4 model done (owner) | [Round 16](picks-archive.md#round-16-2026-12-02) |
 | 2026-12-02 | Fists sit a little above the bottom fifth of the screen: the owner's round 9 note replaces the 2026-11-24 number (from the lead's question) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-02 | The crater lake and the river count as land in the plane path's 5 km (our pick, from the lead's question) | [The plane](../systems/match-flow.md#the-plane) |

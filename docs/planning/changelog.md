@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code) statuses: plane path and range dummies wait on review, close shots need work, with a test note for the lead |
 | 2026-12-02 | Round 16 picks page, "What's waiting on you"; rounds 13 to 15 folded in and archived; [First person](../systems/gameplay.md#first-person): the bullet starts at the muzzle with a check (our pick) |
 | 2026-12-02 | [To-do](to-do.md#you-decisions): round 15 picks page posted (keep the plane path's 5 km of land rule or lower it); rounds 13 and 14 still open |
 | 2026-12-02 | Answered the lead: fists follow round 9 on [First person](../systems/gameplay.md#first-person), swing time still untested on [Melee](../systems/gameplay.md#melee); [To-do](to-do.md#for-the-lead-claude-code) statuses (dummies and gear need work), plane path question queued |

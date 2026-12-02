@@ -13,6 +13,10 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 
 ## 2026-12-02
 
+### Planner chat
+
+- **What's pending (09:55):** "Hello planner if you'd like to make me a list like before on stuff pending for me please." Made the round 16 picks page, "What's waiting on you": the three unanswered pages (rounds 13 to 15) folded in and deleted, the lead's new question on where a bullet starts (our pick: the muzzle with a check, filed on First person), the contributor board steps, GitHub Pro or an organization, the next playtest, the pilot guns, and ticking the armor planning item.
+
 ### Lead chat
 
 - The owner restarted work in the morning: "Everything is launched continue working please". The lead started the plane path fix and the bare-hands pose, and asked again about pushing the 52 commits; no answer yet.

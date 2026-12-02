@@ -38,6 +38,10 @@ First-person references, the round 9 first passes, and the contributor setup. Po
 - **Claude reviewing pull requests on GitHub** Now.
 - **Git LFS before the first invite** Decide later.
 
+## Rounds 13 to 15 (2026-12-01 and 2026-12-02)
+
+Not answered. Their three questions (ladders, pushing the lead's saved work, and the plane path's 5 km of land) moved to the round 16 page, "What's waiting on you", which the owner asked for on 2026-12-02, and the three pages were deleted. Saved copies: `archive/picks/2026-12-01-round13-unanswered.html`, `2026-12-01-round14-unanswered.html`, and `2026-12-02-round15-unanswered.html`.
+
 ## Round 10 (2026-11-25)
 
 Heists, the cash balloon, aircraft, ranked, and the lead's questions. Posted by the planner's picks check-in with 43 calls; answered on the page on 2026-11-25 and filed by the planner in chat. Saved copy: `archive/picks/2026-11-25-round10.html`.

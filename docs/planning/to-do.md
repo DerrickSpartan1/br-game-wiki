@@ -391,9 +391,10 @@ Then the build order that's left:
 In rough order of what the game needs first:
 
 - [ ] **Round 17 picks page** (2026-12-02): [open the page](https://claude.ai/artifact/BNUsPoPscsESZkSKQaKZqY). One call: fall damage. **Status:** waiting on your review.
+- [ ] **Round 18 picks page** (2026-12-02): [open the page](https://claude.ai/artifact/FRCHr4dQ6SL47B5ET2ziAD). Two calls on the M1911 model: its nose and its slide grooves. **Status:** waiting on your review.
 - [ ] **Fall damage** (2026-12-02, on the round 17 picks page): how much should a fall hurt? Choices: free up to 4 m, then 8 health per meter, so 16.5 m kills (our suggestion, being built); gentler (free up to 6 m, 20 m kills); harsher (free up to 3 m, 12 m kills); or no fall damage ([Fall damage](../systems/handling.md#fall-damage)). **Status:** waiting on your review.
-- [ ] **M1911 nose** (for the next picks page; the lead also asked you on 2026-12-02): smooth it under the barrel (the lead's pick and our suggestion), or leave it as it is? **Status:** waiting on your answer.
-- [ ] **M1911 slide grooves** (for the next picks page; the lead also asked you on 2026-12-02): 8 chunky ones (the lead's pick and our suggestion, since it fits the low-poly style) or about 20 thin ones? **Status:** waiting on your answer.
+- [ ] **M1911 nose** (on the round 18 picks page; the lead also asked you on 2026-12-02): smooth it under the barrel (the lead's pick and our suggestion), or leave it as it is? **Status:** waiting on your answer.
+- [ ] **M1911 slide grooves** (on the round 18 picks page; the lead also asked you on 2026-12-02): 8 chunky ones (the lead's pick and our suggestion, since it fits the low-poly style) or about 20 thin ones? **Status:** waiting on your answer.
 - [x] **Round 16 picks page** (2026-12-02): answered and filed; the page is deleted and its answers are in the [Picks archive](picks-archive.md#round-16-2026-12-02). Your calls: hold the push until after your next playtest, try 4 km of land, build ladder climbing now (without full animation), bullets start at the muzzle only, the contributor board and GitHub plan later, the next playtest next session, the M4 done, and the armor planning ticked.
 - [x] **Where a bullet starts** (round 16): the muzzle only, no point-blank check: "Im okay with close shots missing thats the point of having it come from the barrel you have to make sure you dont hit the thing in front of you" ([First person](../systems/gameplay.md#first-person)).
 - [x] **Push the paused work** (round 16): hold it until after your next playtest; then push.

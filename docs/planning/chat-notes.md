@@ -21,6 +21,7 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 
 ### Lead chat
 
+- **Evening, paused (lead):** the owner said "alright pause for the night". M1911 step 3 passed review and is committed (`78c9214`, not pushed). Body lean, free look shots and aim tilt are built and tested by the coder on a real server, but not reviewed or committed. The backpack head fix narrowly failed review and isn't committed. Known misses: others see the gun tip 12 to 20 cm from the bullet start, the crouch pose points the gun about 27 degrees right, and the prone left hand comes off the gun aiming up. Asked: smooth the M1911's nose under the barrel (lead's pick), and 8 chunky slide grooves or about 20 thin ones (pick: 8). Next: review the lean, then the backpack fixes, then the M1911.
 - The owner restarted work in the morning: "Everything is launched continue working please". The lead started the plane path fix and the bare-hands pose, and asked again about pushing the 52 commits; no answer yet.
 
 ## 2026-12-01

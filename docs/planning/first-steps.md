@@ -14,6 +14,7 @@ A hands-on walkthrough for the first sessions, written for someone new to Unreal
 ## A. Get the repo onto your PC (about 5 minutes)
 
 - [ ] Make a short folder for your projects, like `C:\Dev`. Keep it out of OneDrive and synced Documents folders, since Unreal has trouble with long paths and synced files.
+- [ ] One folder per project (owner, 2026-12-10): everything for the game lives inside `C:\Dev\br-game`, including the lead's copy of the wiki (`Wiki`) and the server build (`ServerBuild`), so `C:\Dev` stays easy to read ([Project layout](project-layout.md#on-your-pc-one-folder-per-project)).
 - [ ] Open PowerShell (Start menu, type "PowerShell") and run:
 
     ```powershell
@@ -84,7 +85,8 @@ Do these in order, and test and commit after each one.
 - [ ] **Weapon data from the wiki:**
 
     ```text
-    Clone the public wiki repo DerrickSpartan1/br-game-wiki into C:\Dev\br-game\Wiki.
+    Clone the public wiki repo DerrickSpartan1/br-game-wiki into C:\Dev\br-game\Wiki,
+    and make sure the game repo's .gitignore ignores Wiki/.
     Write a script that reads the M16 / M4 page
     (docs/weapons/assault-rifles/m16-m4.md) and turns its versions into a CSV
     data table: family, version, cartridge, fire modes, magazine sizes, and

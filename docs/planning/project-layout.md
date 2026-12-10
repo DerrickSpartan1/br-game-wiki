@@ -2,6 +2,22 @@
 
 How to organize the game's Unreal project, researched for the owner (2026-11-24). The current layout is in the game repo's `CLAUDE.md` (Content folders). This is the planner's suggestion, owner OK'd, 2026-11-24; the lead decides how and when to move things.
 
+## On your PC: one folder per project
+
+The owner's rule (2026-12-10): one folder per project. Everything for the game lives inside `C:\Dev\br-game`, so `C:\Dev` stays easy to read. The lead moved its folders in the game commit `8ee8181`.
+
+| What | Where now | Was |
+| --- | --- | --- |
+| The game repo | `C:\Dev\br-game` | (same) |
+| The lead's copy of the wiki | `C:\Dev\br-game\Wiki` | `C:\Dev\br-game-wiki` |
+| The server build's worktree (built with the source engine) | `C:\Dev\br-game\ServerBuild\Worktree` | `C:\Dev\br-game-server` |
+| The built server | `C:\Dev\br-game\ServerBuild\Package` | `C:\Dev\BRServerBuild` |
+| The planner's check-in folder | `C:\Dev\planner` | (stays outside: the planner's own) |
+| The source engine | `C:\Dev\UnrealEngine` | (stays outside: shared by any project) |
+
+- **Keep them out of the game's commits.** `Wiki` is its own git repo and `ServerBuild` holds a worktree and gigabytes of built files, so the game repo's `.gitignore` must ignore both folders (planner's note, 2026-12-10, to check once `8ee8181` is pushed).
+- **Watch path length.** The worktree's paths are 9 characters longer than before, and Unreal's packaging can hit Windows' 260-character path limit. If a server build fails on a path that's too long, turn on Windows long paths or shorten `ServerBuild\Worktree`.
+
 ## What the guides say
 
 - **Name assets by type, then name.** Epic's recommended pattern is `Prefix_AssetName_Descriptor_Variant`, such as `SM_Crate_Lid_A`. Prefixes say what an asset is: `SM_` static mesh, `SK_` skeletal mesh, `M_` material, `MI_` material instance, `T_` texture, `BP_` Blueprint, `ABP_` animation Blueprint, `AM_` montage, `AS_` animation sequence, `BS_` blend space, `DT_` data table, `WBP_` widget, `FXS_` Niagara system ([Epic: asset naming](https://dev.epicgames.com/documentation/unreal-engine/recommended-asset-naming-conventions-in-unreal-engine-projects)).

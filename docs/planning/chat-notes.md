@@ -18,6 +18,7 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Lists (13:26):** "nah its okay, i missed it too, we will test some other time can you give me a list of todo and a list of stuff i need to do?" The gun-blocking footage moved to later. Gave him two lists in chat: the project's open work and his own. Still open on pages: round 17 (fall damage) and round 18 (the M1911's nose and slide grooves), both unanswered. No lead activity on GitHub since 2026-12-02; the push is held until his next playtest.
 - **Checklist (13:27):** "can you make those artifacts with a checklist for my todo?" Made the Game To-Do page: his list and the project's open work as tickable items that save; the planner reads the ticks back and files them, and adds items there.
 - **Rounds 17 and 18 answered (13:34):** "also i answered the questions." Fall damage as suggested; the M1911's nose left as it is (against the lead's pick) and 8 chunky grooves. Filed; both pages deleted.
+- **One folder per project (14:29):** new rule: everything for the game inside `C:\Dev\br-game` (Wiki, ServerBuild\Worktree, ServerBuild\Package); `C:\Dev\planner` and `C:\Dev\UnrealEngine` stay outside. Game commit `8ee8181`, not pushed. Filed on Project layout; First steps and the AI team page updated. Planner's notes: the game repo must ignore `Wiki/` and `ServerBuild/`, and the worktree's longer paths may hit Windows' path limit.
 
 ### Lead chat
 

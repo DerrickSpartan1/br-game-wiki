@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-10 | [To-do](to-do.md#you-decisions): round 20 picks page posted with the lead's two sky free look questions (16 and 17) |
 | 2026-12-10 | [First person](../systems/gameplay.md#first-person): free look works in the sky (lead's question 15 answered); [To-do](to-do.md#for-the-lead-claude-code) lean status |
 | 2026-12-10 | [To-do](to-do.md#you-decisions): round 19 picks page posted (the lead's thirteen by-eye questions: lean, aim limits, backpacks, vest, hands, the M1911, the fire station hatch) |
 | 2026-12-10 | [Project layout](project-layout.md#on-your-pc-one-folder-per-project): one folder per project on the PC; First steps and AI team paths updated |

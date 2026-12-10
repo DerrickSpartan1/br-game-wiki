@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-10 | Fall damage: free up to 4 m, then 8 health per meter, 16.5 m kills (owner OK'd). M1911 model: leave the nose as it is; 8 chunky slide grooves (owner) | [Fall damage](../systems/handling.md#fall-damage), [Rounds 17 and 18](picks-archive.md#rounds-17-and-18-2026-12-10) |
 | 2026-12-02 | Aiming up or down: the body and hit zones tilt for everyone, the eye stays put, and prone tilts only the head, arms and gun (our picks, from the lead's question) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-02 | Handrails on every open stair or landing side with a drop over about 1 m, 0.9 m high inside and 1.2 m outside; they can be vaulted, seen through and shot through (our picks, from the lead's question) | [Towns and buildings](../systems/maps.md#towns-and-buildings) |
 | 2026-12-02 | Peeking: the body and hit zones lean for everyone, stop 10 cm short of walls, 0.28 s and about 3 degrees of tilt. Free look: shots go where the gun points, with the crosshair hidden (our picks, from the lead's questions) | [Lean](../systems/handling.md#measured-from-pubg-footage), [First person](../systems/gameplay.md#first-person) |

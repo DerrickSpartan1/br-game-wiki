@@ -220,7 +220,7 @@ The owner picked ladder climbing now (2026-12-02, [round 16](../planning/picks-a
 
 #### Fall damage
 
-Our pick (2026-12-02, from the lead's question); the owner hasn't judged it yet. We found no published PUBG numbers, so these are starting values to tune in playtests.
+Our pick (2026-12-02, from the lead's question), OK'd by the owner on the [round 17 picks page](../planning/picks-archive.md#rounds-17-and-18-2026-12-10) (2026-12-10). We found no published PUBG numbers, so these are starting values to tune in playtests.
 
 - **Damage:** nothing up to 4 m, then 8 health for each meter past that. A jump from a second-floor window is free, and 16.5 m kills from full health.
 

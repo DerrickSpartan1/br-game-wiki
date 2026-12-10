@@ -38,6 +38,19 @@ First-person references, the round 9 first passes, and the contributor setup. Po
 - **Claude reviewing pull requests on GitHub** Now.
 - **Git LFS before the first invite** Decide later.
 
+## Rounds 17 and 18 (2026-12-10)
+
+Posted by the planner's check-ins on 2026-12-02 and answered on 2026-12-10. Both pages were deleted after filing; no HTML copies were kept for these two (the answers below are the record).
+
+### Round 17: fall damage
+
+- **How much should a fall hurt?** Free up to 4 m, 16.5 m kills (our suggestion).
+
+### Round 18: the M1911 model
+
+- **M1911 nose: smooth it under the barrel, or leave it as it is?** Leave it as it is.
+- **M1911 slide grooves: 8 chunky ones or about 20 thin ones?** 8 chunky grooves (our suggestion).
+
 ## Round 16 (2026-12-02)
 
 What's waiting on you: everything open for the owner in one place, with rounds 13 to 15 folded in. Posted in chat on 2026-12-02 and answered the same morning. Saved copy: `archive/picks/2026-12-02-round16.html`.

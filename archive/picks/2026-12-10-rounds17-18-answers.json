@@ -1,0 +1,22 @@
+{
+ "round17": {
+  "answers": {
+   "fall-damage": {
+    "choice": "ours",
+    "label": "Free up to 4 m, 16.5 m kills"
+   }
+  }
+ },
+ "round18": {
+  "answers": {
+   "m1911-nose": {
+    "choice": "leave",
+    "label": "Leave it as it is"
+   },
+   "m1911-grooves": {
+    "choice": "8-chunky",
+    "label": "8 chunky grooves"
+   }
+  }
+ }
+}

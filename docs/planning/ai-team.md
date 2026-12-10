@@ -57,7 +57,7 @@ The planner's scheduled tasks follow these steps each time, so changing them her
 
 ### Lead check-in steps
 
-The lead couldn't start its own recurring task (2026-11-24), so you start it. First ask the lead to add the allow rules its check-in needs to its `.claude/settings.json` (pulling, committing, and pushing the wiki at `C:/Dev/br-game-wiki`, and editing files there), so the check-in never stops to ask you. Then on the PC, type this one line into the lead's session (in its terminal, not from the phone). `30m` runs it every half hour, on the hour and the half hour:
+The lead couldn't start its own recurring task (2026-11-24), so you start it. First ask the lead to add the allow rules its check-in needs to its `.claude/settings.json` (pulling, committing, and pushing the wiki at `C:/Dev/br-game/Wiki` (ignored by the game repo; everything for the game stays in `C:\Dev\br-game`, owner, 2026-12-10), and editing files there), so the check-in never stops to ask you. Then on the PC, type this one line into the lead's session (in its terminal, not from the phone). `30m` runs it every half hour, on the hour and the half hour:
 
 ```text
 /loop 30m Lead check-in: pull the wiki and follow the "Lead check-in steps" on docs/planning/ai-team.md exactly.

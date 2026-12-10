@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-10 | The lead's wiki clone moved to `C:\Dev\br-game\Wiki`: [First steps](first-steps.md) and [AI team](ai-team.md#lead-check-in-steps); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-10 | Rounds 17 and 18 filed: [Fall damage](../systems/handling.md#fall-damage) OK'd, the M1911's nose and grooves; a [Game To-Do](https://claude.ai/artifact/8jFPsPcmNWUprD5FLxfocV) checklist page for the owner |
 | 2026-12-02 | [To-do](to-do.md#you-decisions): round 18 picks page posted (the M1911 model's nose and slide grooves) |
 | 2026-12-02 | [To-do](to-do.md#for-the-lead-claude-code): the lead's evening results, two new items (gun and hand misses, backpack head fix), and two M1911 questions queued |

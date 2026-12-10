@@ -84,7 +84,7 @@ Do these in order, and test and commit after each one.
 - [ ] **Weapon data from the wiki:**
 
     ```text
-    Clone the public wiki repo DerrickSpartan1/br-game-wiki into C:\Dev\br-game-wiki.
+    Clone the public wiki repo DerrickSpartan1/br-game-wiki into C:\Dev\br-game\Wiki.
     Write a script that reads the M16 / M4 page
     (docs/weapons/assault-rifles/m16-m4.md) and turns its versions into a CSV
     data table: family, version, cartridge, fire modes, magazine sizes, and

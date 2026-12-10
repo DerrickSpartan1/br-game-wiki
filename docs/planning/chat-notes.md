@@ -11,6 +11,12 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Earlier chats** (before 2026-11-24) are written up below from the [Decision log](decisions.md), the [Changelog](changelog.md), and the [Picks archive](picks-archive.md), not from the chats themselves, so they carry no quotes. October is one entry.
 - **Read only what you need:** the newest day or two at a check-in; older entries when a topic comes back.
 
+## 2026-12-10
+
+### Planner chat
+
+- **Lists (13:26):** "nah its okay, i missed it too, we will test some other time can you give me a list of todo and a list of stuff i need to do?" The gun-blocking footage moved to later. Gave him two lists in chat: the project's open work and his own. Still open on pages: round 17 (fall damage) and round 18 (the M1911's nose and slide grooves), both unanswered. No lead activity on GitHub since 2026-12-02; the push is held until his next playtest.
+
 ## 2026-12-02
 
 ### Planner chat

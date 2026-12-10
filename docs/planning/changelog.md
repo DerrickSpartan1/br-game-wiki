@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-10 | [To-do](to-do.md#you-decisions): round 19 picks page posted (the lead's thirteen by-eye questions: lean, aim limits, backpacks, vest, hands, the M1911, the fire station hatch) |
 | 2026-12-10 | [Project layout](project-layout.md#on-your-pc-one-folder-per-project): one folder per project on the PC; First steps and AI team paths updated |
 | 2026-12-10 | The lead's wiki clone moved to `C:\Dev\br-game\Wiki`: [First steps](first-steps.md) and [AI team](ai-team.md#lead-check-in-steps); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-10 | Rounds 17 and 18 filed: [Fall damage](../systems/handling.md#fall-damage) OK'd, the M1911's nose and grooves; a [Game To-Do](https://claude.ai/artifact/8jFPsPcmNWUprD5FLxfocV) checklist page for the owner |

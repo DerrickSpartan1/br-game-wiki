@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-11 | [To-do](to-do.md#for-the-lead-claude-code): ladders status (lead unpaused overnight, being built) |
 | 2026-12-10 | [To-do](to-do.md#you-decisions): round 21 picks page posted with the lead's four backpack by-eye checks (18 to 21) |
 | 2026-12-10 | [Ladders](../systems/handling.md#ladders) and [Fall damage](../systems/handling.md#fall-damage): the lead's four ladder questions (22 to 25) answered as our picks; [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-10 | [To-do](to-do.md#you-decisions): the lead's four lid jump by-eye checks (18 to 21) queued for the next picks page; lid jump status |

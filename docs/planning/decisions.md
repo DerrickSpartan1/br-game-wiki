@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-11 | Ladders: facing within 90° at the foot (placeholder), a third climber refused, jump pushes you off, an 80 cm step off at the top, hands hang in first person until climbing animations exist, a real ladder model later. Fall damage: a player knocked high up takes it on knocked health, and the knocker gets the kill (our picks, from the lead's questions 26, 27, 29 to 31) | [Ladders](../systems/handling.md#ladders), [Fall damage](../systems/handling.md#fall-damage) |
 | 2026-12-10 | Ladders: face the ladder to get on at the foot, any way at the top; your gun or melee comes back when you step off; looking around stops at the free look range (100° each side). Fall damage: water deeper than your standing height counts as over your head (our picks, from the lead's questions 22 to 25) | [Ladders](../systems/handling.md#ladders), [Fall damage](../systems/handling.md#fall-damage) |
 | 2026-12-10 | Free look works in the sky (skydiving and on the parachute), like PUBG (our pick, from the lead's question) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-10 | One folder per project: everything for the game lives inside `C:\Dev\br-game` (the wiki copy in `Wiki`, the server build in `ServerBuild`); only the planner's folder and the source engine stay outside (owner) | [Project layout](project-layout.md#on-your-pc-one-folder-per-project) |

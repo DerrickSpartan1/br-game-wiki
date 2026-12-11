@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-11 | [First person](../systems/gameplay.md#first-person): the lead's gun blocking question 44 (sights blocked, gun level at the hip) answered as our pick; [To-do](to-do.md#for-the-lead-claude-code) gun blocking status |
 | 2026-12-11 | [First person](../systems/gameplay.md#first-person): thin-wall wording (gun's rear, cheek when aimed) and the lead's gun blocking questions 39, 41 to 43 answered as our picks; 40 queued for the owner; [To-do](to-do.md#for-the-lead-claude-code) gun blocking status |
 | 2026-12-11 | [First person](../systems/gameplay.md#first-person): the lead's gun blocking questions 35 to 38 answered as our picks; [To-do](to-do.md#for-the-lead-claude-code) gun blocking status |
 | 2026-12-11 | [Ladders](../systems/handling.md#ladders): the lead's ladder questions 32 to 34 answered as our picks; [To-do](to-do.md#for-the-lead-claude-code) ladders status |

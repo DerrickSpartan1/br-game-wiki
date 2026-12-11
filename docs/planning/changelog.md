@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-11 | [To-do](to-do.md#you-decisions): round 22 picks page posted with the lead's three by-eye checks (28, 40 and 45: ladders in third person, how much tipped gun shows, pole and staff hands) |
 | 2026-12-11 | [First person](../systems/gameplay.md#first-person): the lead's gun blocking question 46 (aiming speed while the sights are dropped) answered as our pick; question 45 (pole and staff hands, by eye) queued under [You: decisions](to-do.md#you-decisions); [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-11 | [First person](../systems/gameplay.md#first-person): the lead's gun blocking question 44 (sights blocked, gun level at the hip) answered as our pick; [To-do](to-do.md#for-the-lead-claude-code) gun blocking status |
 | 2026-12-11 | [First person](../systems/gameplay.md#first-person): thin-wall wording (gun's rear, cheek when aimed) and the lead's gun blocking questions 39, 41 to 43 answered as our picks; 40 queued for the owner; [To-do](to-do.md#for-the-lead-claude-code) gun blocking status |

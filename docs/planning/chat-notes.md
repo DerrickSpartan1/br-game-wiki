@@ -23,6 +23,7 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 ### Lead chat
 
 - **Unpaused, folder cleanup (14:30):** "unpasuse but lets do some file cleanup, please keep everything related to this projec tin the dev\br-game dont move anything that you havent touched". The lead moved what it made into the game folder: this wiki clone is now `C:\Dev\br-game\Wiki`, the packaged-server worktree `C:\Dev\br-game\ServerBuild\Worktree`, and the packaged server `C:\Dev\br-game\ServerBuild\Package` (all ignored by git; game commit `8ee8181`). Left in place: `C:\Dev\planner` (the planner's own clones and check-in task), `C:\Dev\UnrealEngine` (the source engine, too long a path to nest; asked the owner), and his other folders. Work resumes: review the lean, then the backpack fixes, then the M1911 with the round 18 answers.
+- **Paused (19:10):** "pause for now". Done and committed today, not pushed: body lean and aim tilt (`c3677e8`), backpack lid (`7e02ee6`), sky free look (`1b45bbf`), and the backpack jump fix (`20dbe39`), all on the playtest form. The ladders and fall damage coder was told to stop at a safe point and leave its work uncommitted. Waiting on him: the round 19 picks and questions 16 to 21, his playtest, then the push.
 
 ## 2026-12-02
 

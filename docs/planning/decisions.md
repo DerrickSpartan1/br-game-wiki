@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-10 | Ladders: face the ladder to get on at the foot, any way at the top; your gun or melee comes back when you step off; looking around stops at the free look range (100° each side). Fall damage: water deeper than your standing height counts as over your head (our picks, from the lead's questions 22 to 25) | [Ladders](../systems/handling.md#ladders), [Fall damage](../systems/handling.md#fall-damage) |
 | 2026-12-10 | Free look works in the sky (skydiving and on the parachute), like PUBG (our pick, from the lead's question) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-10 | One folder per project: everything for the game lives inside `C:\Dev\br-game` (the wiki copy in `Wiki`, the server build in `ServerBuild`); only the planner's folder and the source engine stay outside (owner) | [Project layout](project-layout.md#on-your-pc-one-folder-per-project) |
 | 2026-12-10 | Fall damage: free up to 4 m, then 8 health per meter, 16.5 m kills (owner OK'd). M1911 model: leave the nose as it is; 8 chunky slide grooves (owner) | [Fall damage](../systems/handling.md#fall-damage), [Rounds 17 and 18](picks-archive.md#rounds-17-and-18-2026-12-10) |

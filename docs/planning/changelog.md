@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-10 | [Ladders](../systems/handling.md#ladders) and [Fall damage](../systems/handling.md#fall-damage): the lead's four ladder questions (22 to 25) answered as our picks; [To-do](to-do.md#for-the-lead-claude-code) status |
 | 2026-12-10 | [To-do](to-do.md#you-decisions): the lead's four lid jump by-eye checks (18 to 21) queued for the next picks page; lid jump status |
 | 2026-12-10 | [To-do](to-do.md#you-decisions): round 20 picks page posted with the lead's two sky free look questions (16 and 17) |
 | 2026-12-10 | [First person](../systems/gameplay.md#first-person): free look works in the sky (lead's question 15 answered); [To-do](to-do.md#for-the-lead-claude-code) lean status |

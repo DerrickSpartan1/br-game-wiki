@@ -123,11 +123,22 @@ Lots of throwables: PUBG's list is the starting point, more come from other game
 | **Decoy grenade** | Makes fake gunfire to draw attention (PUBG removed it in Update 35.1) | TBD |
 | **Throwing knives** | A stack of 3, thrown one at a time and picked back up after ([Throwing knives](#throwing-knives)) | TBD |
 | **Blue zone grenade** | Makes a small blue zone circle, up to about 10 m in radius, doing about 10 damage a second for about 10 seconds | TBD |
+| **Strike grenade** (owner's idea, 2026-12-12; not in PUBG) | A small [strike zone](match-flow.md#hazards-timing-and-sight) of your own: red smoke and a short siren mark the spot, then shells fall there. See [Strike grenade](#strike-grenade) | TBD |
 
 - **Weights TBD:** PUBG's weights for the sticky bomb, C4, decoy, and blue zone grenade weren't found yet.
 - **Our own ideas:** an EMP grenade and a gas grenade.
 - **From other games:** to add later.
 - **Map max:** 4 per match, the smoke grenade plus 3 rolled ([Map caps](#how-the-randomness-works)).
+
+### Strike grenade
+
+The owner's idea (2026-12-12): "Also maybe something like halos bubble shield for a class, and redzone grenades would be interesting too". PUBG has a Blue Zone Grenade (Update 13.2, 2021) that makes a small blue zone where it lands, up to about 10 m in radius, hurting anyone inside even through walls ([ComicBook.com](https://comicbook.com/gaming/news/pubg-weapon-update-blue-zone-grenade), [TechGenyz](https://techgenyz.com/?p=178877)), but no red zone grenade. Ours is the strike zone's version. Our pick, for the owner's review:
+
+- **Throw it:** it pops red smoke where it lands and sounds a short siren for 5 s, the warning.
+- **Then the barrage:** shells fall inside a circle about 20 m across for about 10 s, the same shells as a bombardment strike zone: a shell kills within 3 m, and its blast falls off to 20 health at 8 m ([Sizes and damage](match-flow.md#hazards-timing-and-sight)).
+- **Use:** clears a building's yard or a hill, or pushes a squad out of cover. Five seconds is enough to run if you hear it.
+- **Rare:** care packages and vaults only, so it isn't thrown every fight.
+- **Later, other forms:** the other strike zones could get grenades too (a gas one fits the gas grenade idea); the smoke and fire forms already have the smoke grenade and the Molotov.
 
 ### Throwing knives
 

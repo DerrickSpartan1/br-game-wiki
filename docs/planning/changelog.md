@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-12 | [Shield dome](../systems/class-items.md#shield-dome) and [Strike grenade](../systems/weapon-pool.md#strike-grenade) added |
 | 2026-12-12 | [Zone shield](../systems/class-items.md#zone-shield): a new class item |
 | 2026-12-11 | [To-do](to-do.md#you-decisions): round 22 picks page posted with the lead's three by-eye checks (28, 40 and 45: ladders in third person, how much tipped gun shows, pole and staff hands) |
 | 2026-12-11 | [First person](../systems/gameplay.md#first-person): the lead's gun blocking question 46 (aiming speed while the sights are dropped) answered as our pick; question 45 (pole and staff hands, by eye) queued under [You: decisions](to-do.md#you-decisions); [To-do](to-do.md#for-the-lead-claude-code) status |

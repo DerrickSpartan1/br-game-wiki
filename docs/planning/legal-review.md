@@ -47,6 +47,8 @@ Decided: our own makers and designations, so guns feel real without using real n
 | Backpacks | [Backpacks](../systems/armor.md#backpacks) | Brand names such as Mystery Ranch, Eberlestock, 5.11, and Oakley, and Tarkov's own bags | Bird names ([Backpacks](game-names.md#backpacks)); Tarkov's own bags left out | Done (owner, 2026-11-24) |
 | Breaching tools | [Class items](../systems/class-items.md#breaching-tools) | The Halligan bar is named after a person | Entry bar | Done |
 | Vehicles | [Gameplay](../systems/gameplay.md#vehicles-and-water) | Real makes (Dacia, UAZ) and PUBG's own vehicle names | Our own names ([Vehicles](game-names.md#vehicles)) | Named |
+| Shield dome | [Class items](../systems/class-items.md#shield-dome) | Halo 3's bubble shield | Our own name, Shield dome; our own look and numbers (2026-12-12) | Done |
+| Strike grenade | [Throwables](../systems/weapon-pool.md#strike-grenade) | PUBG's red zone and Blue Zone Grenade | Named from our own strike zone (2026-12-12) | Done |
 | Zone shield | [Class items](../systems/class-items.md#zone-shield) | Apex Legends' Heat Shield | Our own name, Zone shield; our own look and numbers (2026-12-12) | Done |
 | Contributors' work | [Contributors](contributors.md) | Work made by invited contributors and their Claudes | A contributor agreement before access, written by a lawyer: the owner owns or is licensed everything, the repo stays confidential, contributors are credited (our pick, 2026-11-25) | Open |
 | Heist names | [Mini heists](../systems/match-flow.md#mini-heists) | PUBG's Payday mode heists (Diamond District, The Exchange, Nightclub, Road Rage) | Our own plain names: Diamond store, and Currency exchange office (owner, 2026-11-25) | Done |

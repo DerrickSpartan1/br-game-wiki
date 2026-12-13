@@ -138,6 +138,7 @@ Approved by the owner on 2026-11-22, with his notes. Each is something real, ins
 | **Breaching charge** | Rainbow Six breach charge and Thermite | Blows a hole in a breakable wall or door, very loudly |
 | **Cutting torch** | Rainbow Six Maverick | Cuts a hole slowly and fairly quietly, metal doors included |
 | **Decoy dummy** | Apex Mirage; WWII inflatable decoys | An inflatable dummy wearing your outfit |
+| **Shield dome** | Halo 3's bubble shield (owner's idea, 2026-12-12) | One use. Set it down and a dome blocks bullets and explosions both ways for about 20 s, but people walk through it. See [Shield dome](#shield-dome) |
 | **Zone shield** | Apex Legends' Heat Shield (owner's idea, 2026-12-12) | One use. Throw it down and it opens a dome that keeps the zone from hurting anyone inside it, for a while. See [Zone shield](#zone-shield) |
 
 
@@ -153,6 +154,20 @@ Ours, our pick for the owner's review:
 - **How long:** it starts working when the zone edge reaches it and wears down as the zone hurts it, as Apex's did: about 30 s in the first phases, getting shorter each phase, down to a few seconds in the last circles. Thrown inside the safe area, it waits for the zone for up to 2 minutes, then shuts off.
 - **Revives:** 25% faster inside it, like Apex's.
 - **Seen and heard:** the dome glows and hums, and it shows the time it has left, so everyone nearby knows it's there and how long it will hold.
+
+### Shield dome
+
+The owner's idea (2026-12-12): "Also maybe something like halos bubble shield for a class, and redzone grenades would be interesting too". In Halo 3 the bubble shield was one-use equipment: thrown down, it put up a dome that stopped bullets, explosions, grenades, and every other projectile for about 20 seconds, while people and vehicles passed straight through, then collapsed and its generator self-destructed. The generator in the middle was its weak spot: a melee hit, or shots from inside, destroyed it and dropped the dome early ([Halopedia: Z-4190 bubble shield](https://www.halopedia.org/Z-4190_bubble_shield)).
+
+Ours, our pick for the owner's review:
+
+- **One use:** a class item with a single charge. Set it down where you stand (no throw, so it can't be lobbed onto someone else's fight).
+- **The dome:** about 6 m across, room for a squad. It stops bullets, explosions, grenades, and thrown melee both ways, so nobody shoots in or out. Players walk through it freely, so the fight can come inside.
+- **How long:** about 20 s, like Halo's, then it collapses.
+- **Weak spot:** the emitter in the middle. One melee hit, or a few shots from inside the dome, destroys it and drops the dome at once.
+- **What it doesn't stop:** the zone and strike zones (it's against gunfire, not the [zone shield](#zone-shield)'s job), and gas.
+- **Seen and heard:** a glowing dome with a low hum, so everyone knows where it is.
+- **Look (for the owner):** every other class item is something real. A dome like this isn't, so it could look like Halo's energy bubble, or like a piece of our own made-up tech that fits the aurora edge.
 
 ## Mortars
 

@@ -16,6 +16,7 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 ### Planner chat
 
 - **Zone shield (21:51):** "New idea, i think apex had something like a portable safezone thingy that was a onetime use this would be a good class item". Apex Legends' Heat Shield (2021 to its Season 27). Filed as a one-use class item, Zone shield, on Class items; the details are our pick, for the next picks page. Legal review row added.
+- **Shield dome and strike grenade (21:52):** "Also maybe something like halos bubble shield for a class, and redzone grenades would be interesting too" Filed: Shield dome (Halo 3's bubble shield: about 20 s, blocks projectiles both ways, people walk through) on Class items, and Strike grenade (a mini strike zone; PUBG only has a blue zone grenade) on Throwables. Details our pick, queued for the next picks page.
 
 ## 2026-12-10
 

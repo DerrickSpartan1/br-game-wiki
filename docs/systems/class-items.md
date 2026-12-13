@@ -138,6 +138,21 @@ Approved by the owner on 2026-11-22, with his notes. Each is something real, ins
 | **Breaching charge** | Rainbow Six breach charge and Thermite | Blows a hole in a breakable wall or door, very loudly |
 | **Cutting torch** | Rainbow Six Maverick | Cuts a hole slowly and fairly quietly, metal doors included |
 | **Decoy dummy** | Apex Mirage; WWII inflatable decoys | An inflatable dummy wearing your outfit |
+| **Zone shield** | Apex Legends' Heat Shield (owner's idea, 2026-12-12) | One use. Throw it down and it opens a dome that keeps the zone from hurting anyone inside it, for a while. See [Zone shield](#zone-shield) |
+
+
+### Zone shield
+
+The owner's idea (2026-12-12): "New idea, i think apex had something like a portable safezone thingy that was a onetime use this would be a good class item". Apex Legends had the Heat Shield from 2021: a survival item you threw down that made a dome where the ring didn't hurt you, and revives inside went 25% faster. It only worked once the ring reached it; dropped inside the safe area it did nothing and vanished after 45 seconds. The ring wore it down, so it lasted about 30 seconds in the first rounds and only 6 seconds in the last, and it never stopped bullets. Apex removed it in its Season 27 ([Apex Legends Wiki: Heat Shield](https://apexlegends.wiki.gg/wiki/Heat_Shield), [Apex Legends Wiki: Gear](https://apexlegends.wiki.gg/wiki/Gear), [EA: Chaos Theory event](https://ea.com/games/apex-legends/news/season-8-chaos-theory-collection-event)).
+
+Ours, our pick for the owner's review:
+
+- **One use (owner):** a class item with a single charge, worn in the class item slot like the others; used up when it's thrown.
+- **Throwing it:** hold to see the arc and throw it a short way, like a grenade; it opens a dome about 4 m across, room for a squad.
+- **What it stops:** zone damage only, for anyone inside, the thrower's enemies too. Bullets, explosions, and red zone shells go straight through it. Step outside and the zone, with the [no zone camping](match-flow.md#no-zone-camping) rule's extra damage, hurts you as normal.
+- **How long:** it starts working when the zone edge reaches it and wears down as the zone hurts it, as Apex's did: about 30 s in the first phases, getting shorter each phase, down to a few seconds in the last circles. Thrown inside the safe area, it waits for the zone for up to 2 minutes, then shuts off.
+- **Revives:** 25% faster inside it, like Apex's.
+- **Seen and heard:** the dome glows and hums, and it shows the time it has left, so everyone nearby knows it's there and how long it will hold.
 
 ## Mortars
 

@@ -11,6 +11,12 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Earlier chats** (before 2026-11-24) are written up below from the [Decision log](decisions.md), the [Changelog](changelog.md), and the [Picks archive](picks-archive.md), not from the chats themselves, so they carry no quotes. October is one entry.
 - **Read only what you need:** the newest day or two at a check-in; older entries when a topic comes back.
 
+## 2026-12-12
+
+### Planner chat
+
+- **Zone shield (21:51):** "New idea, i think apex had something like a portable safezone thingy that was a onetime use this would be a good class item". Apex Legends' Heat Shield (2021 to its Season 27). Filed as a one-use class item, Zone shield, on Class items; the details are our pick, for the next picks page. Legal review row added.
+
 ## 2026-12-10
 
 ### Planner chat

@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-12 | A one-use zone shield class item, like Apex's Heat Shield (owner's idea); how it works is our pick | [Zone shield](../systems/class-items.md#zone-shield) |
 | 2026-12-11 | Gun blocking: with aim held and the sights dropped by a wall or beam, you keep aiming speed and can't sprint, since movement follows the aim key (our pick, from the lead's question 46) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-11 | Gun blocking: when only the aimed sights are blocked and the gun has room at the hip, aiming drops to the hip with the gun level, so shots go to the crosshair (our pick, from the lead's question 44) | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-11 | Gun blocking: the thin-wall check runs from the gun's rear (the shoulder at the hip, the cheek when aimed), so aimed you can shoot past a corner with your shoulder behind it; any tip drops aiming down sights; the 80°/s tip speed is a placeholder tuned at the playtest; others' tipped barrels may go into the wall for now (our picks, from the lead's questions 39, 41 to 43) | [First person](../systems/gameplay.md#first-person) |

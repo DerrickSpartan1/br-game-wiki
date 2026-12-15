@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [First person](../systems/gameplay.md#first-person): the lead's questions 78 and 79 (reloads and draws on the server, server cost of the gun others see) answered as our picks |
 | 2026-12-15 | [First person](../systems/gameplay.md#first-person): the lead's question 64 (run pose 0.2 s after a sprint-jump lands) answered as our pick; 61 to 63 (cheek weld distance, crouched hip poses) queued for the owner |
 | 2026-12-15 | [First person](../systems/gameplay.md#first-person): the cheek weld's head shift corrected to 19 to 33 cm (lead's question 54); our pick kept with a cap where the head would move away from the shot's eye, and queued for the owner |
 | 2026-12-15 | [First person](../systems/gameplay.md#first-person): the lead's questions 54 and 55 on the gun others see answered as our picks (cheek weld, sprint-jumps); 56 to 60 (the gun others see, M1911 materials) queued for the owner |

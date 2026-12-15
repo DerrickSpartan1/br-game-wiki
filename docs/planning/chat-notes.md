@@ -11,6 +11,12 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Earlier chats** (before 2026-11-24) are written up below from the [Decision log](decisions.md), the [Changelog](changelog.md), and the [Picks archive](picks-archive.md), not from the chats themselves, so they carry no quotes. October is one entry.
 - **Read only what you need:** the newest day or two at a check-in; older entries when a topic comes back.
 
+## 2026-12-15
+
+### Planner chat
+
+- **Ideas from other games (asked 2026-12-14, 22:51):** "can you spend a little going through abilities and ideas from games we've mentioned so far and list them out to me with how we might use it." Posted as the round 25 picks page: 18 ideas, each with what it is in its game and how we'd use it, skipping what we have or already turned down (knockdown shields, suppression).
+
 ## 2026-12-12
 
 ### Planner chat

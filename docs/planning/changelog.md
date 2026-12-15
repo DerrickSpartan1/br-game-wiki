@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's M1911 reload thumbs question (100) queued for the next picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): round 28 picks page posted with the lead's three queued questions (the M1911's first-person hold and reloads) |
 | 2026-12-15 | [Reload styles](art-and-sound.md#reload-styles): per-gun reload animations for guns with their own model, shared style clips for the rest (lead's question 99; our pick); [To-do](to-do.md#you-decisions): the lead's M1911 questions 95, 97 and 98 queued for the next picks page, and our suggestion on (69) changed to the pistol's own grip (96) |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): round 27 picks page posted with the lead's three queued questions (aiming and reload details) |

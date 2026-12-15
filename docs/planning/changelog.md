@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [Staged reloads](../systems/handling.md#staged-reloads): starting a reload drops you out of aiming until it ends or is stopped (lead's question 89; our pick) |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): round 24 picks page posted with the lead's thirty queued questions (the M1911, how others see you aim, the free-standing ladder, and reference photos for the Minimi / M249 and M1 Garand) |
 | 2026-12-15 | [Ladders](../systems/handling.md#ladders): the real ladder model is in; the lead's questions 86 to 88 (loops, colour, stepping off) queued for the next picks page with the free-standing ladder items |
 | 2026-12-15 | [Pilot](art-and-sound.md#pilot-four-guns-first): the lead's question 80 (edge shading on import, reimport the M16) answered as our pick; 81 and 82 (M1911 ejection port darkness, mag colour) queued for the next picks page |

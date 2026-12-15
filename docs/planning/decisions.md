@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-15 | Starting a reload drops you out of aiming down the sights, and aim does nothing until the reload ends or is stopped, like PUBG (lead's question 89); our pick, checked by feel in playtest | [Staged reloads](../systems/handling.md#staged-reloads) |
 | 2026-12-15 | Gun imports keep Blender's smooth-and-sharp edge shading as the gun rules say; the M16 is reimported that way, with before and after pictures for the owner (lead's question 80); our pick | [Pilot](art-and-sound.md#pilot-four-guns-first) |
 | 2026-12-15 | The gun others see: the server plays reload and draw animations on bodies so hit zones match what everyone sees (lead's question 78); its cost (about 27 µs a player) is fine for now, with the packaged server measured at the next server build (79); both our picks | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-15 | The gun others see: after a sprint-jump lands, the run pose holds about 0.2 s more unless the player fires or aims, so every machine agrees (lead's question 64); our pick | [First person](../systems/gameplay.md#first-person) |

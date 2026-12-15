@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-15 | The gun others see: they see it tip at a wall but not pull back, switchable (lead's question 48); raised arms may cover the face aiming steeply up, what you see is what you hit (49); a pistol's shown gun may look up to about 45° off its shot against a wall, its 15° turn a placeholder (50); all our picks | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-12 | Two more ideas (owner's): a shield dome class item like Halo's bubble shield, and a strike grenade, a throwable mini strike zone; details our pick | [Shield dome](../systems/class-items.md#shield-dome), [Strike grenade](../systems/weapon-pool.md#strike-grenade) |
 | 2026-12-12 | A one-use zone shield class item, like Apex's Heat Shield (owner's idea); how it works is our pick | [Zone shield](../systems/class-items.md#zone-shield) |
 | 2026-12-11 | Gun blocking: with aim held and the sights dropped by a wall or beam, you keep aiming speed and can't sprint, since movement follows the aim key (our pick, from the lead's question 46) | [First person](../systems/gameplay.md#first-person) |

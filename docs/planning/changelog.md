@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [First person](../systems/gameplay.md#first-person): the lead's questions 48 to 50 on the gun others see answered as our picks |
 | 2026-12-12 | [To-do](to-do.md#you-decisions): round 23 picks page posted (first-pass details of the [Zone shield](../systems/class-items.md#zone-shield), [Shield dome](../systems/class-items.md#shield-dome) and [Strike grenade](../systems/weapon-pool.md#strike-grenade)) |
 | 2026-12-12 | [Shield dome](../systems/class-items.md#shield-dome) and [Strike grenade](../systems/weapon-pool.md#strike-grenade) added |
 | 2026-12-12 | [Zone shield](../systems/class-items.md#zone-shield): a new class item |

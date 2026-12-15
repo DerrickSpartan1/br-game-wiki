@@ -4,6 +4,8 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-15 | The gun others see: after a sprint-jump lands, the run pose holds about 0.2 s more unless the player fires or aims, so every machine agrees (lead's question 64); our pick | [First person](../systems/gameplay.md#first-person) |
+| 2026-12-15 | The gun others see: the cheek weld pick (lead's question 54) rechecked on the corrected number (the head moves 19 to 33 cm aiming, not about 20): still keep it while it moves the head toward the shot's eye, with a cap in any pose where it doesn't; queued for the owner; our pick | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-15 | The gun others see: the aimed cheek weld may move the head up to about 20 cm, toward the shot's eye, past the 10 cm tilt placeholder (lead's question 54); a jump or fall from a sprint keeps the run pose until landing unless the player fires or aims (55); both our picks | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-15 | The gun others see: they see it tip at a wall but not pull back, switchable (lead's question 48); raised arms may cover the face aiming steeply up, what you see is what you hit (49); a pistol's shown gun may look up to about 45° off its shot against a wall, its 15° turn a placeholder (50); all our picks | [First person](../systems/gameplay.md#first-person) |
 | 2026-12-12 | Two more ideas (owner's): a shield dome class item like Halo's bubble shield, and a strike grenade, a throwable mini strike zone; details our pick | [Shield dome](../systems/class-items.md#shield-dome), [Strike grenade](../systems/weapon-pool.md#strike-grenade) |

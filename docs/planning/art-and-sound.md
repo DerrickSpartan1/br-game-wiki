@@ -65,9 +65,9 @@ Every version looks like its own gun (owner, 2026-11-21), so the M4, M4A1, AR-15
 
 ## Reload styles
 
-Animations are shared by reload style, not made per gun. Each version's style is in the Reload column of its Versions table ([template](gun-page-template.md#reading-pages-as-data)), so the game picks the animation set from the weapon data. Box mags cover 359 of the 626 versions; the other 13 styles cover the rest.
+Each gun with its own model gets its own reload animations (the M16 and M1911 so far); every other gun uses the shared clips for its reload style until its own model and animations are in (lead's question 99, 2026-12-15). Each version's style is in the Reload column of its Versions table ([template](gun-page-template.md#reading-pages-as-data)), so the game picks the animation set from the weapon data. Box mags cover 359 of the 626 versions; the other 13 styles cover the rest.
 
-A hand-IK rig moves the off hand to each gun's own grip and magazine points, so one rifle reload fits both an M16 and an AK. Reloads follow the [PUBG-style ammo rules](../systems/ammo.md#how-ammo-and-reloading-work): swap the mag, belt, or pan and it comes back full. Tubes, stripper clips, and en bloc clips are the exceptions ([Ammo](../systems/ammo.md#how-ammo-and-reloading-work)).
+A hand-IK rig moves the off hand to each gun's own grip and magazine points, so one shared rifle reload fits both an M16 and an AK while they wait for their own. Reloads follow the [PUBG-style ammo rules](../systems/ammo.md#how-ammo-and-reloading-work): swap the mag, belt, or pan and it comes back full. Tubes, stripper clips, and en bloc clips are the exceptions ([Ammo](../systems/ammo.md#how-ammo-and-reloading-work)).
 
 | Reload | What the hands do | Examples |
 | --- | --- | --- |

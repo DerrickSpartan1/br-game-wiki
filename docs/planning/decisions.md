@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-15 | Reload animations are made per gun for guns with their own model (the M16 and M1911 so far); the shared reload-style clips stand in for every other gun until it gets its own (lead's question 99); our pick, the lead's too | [Reload styles](art-and-sound.md#reload-styles) |
 | 2026-12-15 | Aiming and reloads, details: aim returns on pump shotguns and revolvers once the last round is in (no fire until the action closes); sights drop when the reload starts on screen, not on the key press; free look works mid-reload and snaps back to aim at the end (lead's questions 92 to 94); our picks, the lead's too, checked by feel in playtest | [Staged reloads](../systems/handling.md#staged-reloads) |
 | 2026-12-15 | Starting a reload drops you out of aiming down the sights, and aim does nothing until the reload ends or is stopped, like PUBG (lead's question 89); our pick, checked by feel in playtest | [Staged reloads](../systems/handling.md#staged-reloads) |
 | 2026-12-15 | Gun imports keep Blender's smooth-and-sharp edge shading as the gun rules say; the M16 is reimported that way, with before and after pictures for the owner (lead's question 80); our pick | [Pilot](art-and-sound.md#pilot-four-guns-first) |

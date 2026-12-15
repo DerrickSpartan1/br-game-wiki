@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [To-do](to-do.md#you-decisions): round 27 picks page posted with the lead's three queued questions (aiming and reload details) |
 | 2026-12-15 | [Staged reloads](../systems/handling.md#staged-reloads): aiming and reload details (lead's questions 92 to 94; our picks), queued for the owner's feel check on the next picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): round 26 picks page posted with the lead's two queued questions (the M16's edge shading and forward assist) |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's questions 90 and 91 (the M16's edge shading and forward assist) queued for the next picks page |

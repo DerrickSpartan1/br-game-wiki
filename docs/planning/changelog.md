@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [First person](../systems/gameplay.md#first-person): looking up or down, your eye follows the head's turn (lead's question 101, our pick); [To-do](to-do.md#you-decisions): queued for the owner for the next picks page |
 | 2026-12-15 | [Fab watch list](art-and-sound.md#fab-watch-list): a checklist for judging store packs when ads come up (AI allowed, a kit rather than a map, Teplov's look, size, license) |
 | 2026-12-15 | [The open picks page](ai-team.md#the-open-picks-page): rounds 19 to 24 and 26 to 29 combined onto one standing page (76 questions in 13 sections), the old pages archived and deleted; the hourly picks check-in now adds to that page; links on the [To-do](to-do.md#you-decisions), [Picks archive](picks-archive.md#open-picks-page), and `CLAUDE.md` updated; [Fab watch list](art-and-sound.md#fab-watch-list): KK Design's post-apocalyptic bundle, asked about by the owner |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): round 29 picks page posted with the lead's one queued question (the M1911's reload thumbs) |

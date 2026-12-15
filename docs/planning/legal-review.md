@@ -50,6 +50,8 @@ Decided: our own makers and designations, so guns feel real without using real n
 | Shield dome | [Class items](../systems/class-items.md#shield-dome) | Halo 3's bubble shield | Our own name, Shield dome; our own look and numbers (2026-12-12) | Done |
 | Strike grenade | [Throwables](../systems/weapon-pool.md#strike-grenade) | PUBG's red zone and Blue Zone Grenade | Named from our own strike zone (2026-12-12) | Done |
 | Zone shield | [Class items](../systems/class-items.md#zone-shield) | Apex Legends' Heat Shield | Our own name, Zone shield; our own look and numbers (2026-12-12) | Done |
+| Quiet footsteps, grenade catcher | [Class items](../systems/class-items.md#quiet-footsteps) | Call of Duty's Dead Silence and trophy system | Our own plain names (2026-12-15) | Done |
+| Foam grenade, sensor grenade | [Throwables](../systems/weapon-pool.md#foam-grenade) | The Finals' goo grenade and Call of Duty's snapshot grenade | Our own plain names; our own looks (2026-12-15) | Done |
 | Contributors' work | [Contributors](contributors.md) | Work made by invited contributors and their Claudes | A contributor agreement before access, written by a lawyer: the owner owns or is licensed everything, the repo stays confidential, contributors are credited (our pick, 2026-11-25) | Open |
 | Heist names | [Mini heists](../systems/match-flow.md#mini-heists) | PUBG's Payday mode heists (Diamond District, The Exchange, Nightclub, Road Rage) | Our own plain names: Diamond store, and Currency exchange office (owner, 2026-11-25) | Done |
 | Aircraft | [Aircraft](../systems/match-flow.md#aircraft) | Looks taken from real aircraft (Il-76, An-12, An-2, Mi-8, Su-24) | Our own models and plain names, no maker names, markings, or designations | Rule set (2026-11-25) |

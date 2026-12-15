@@ -4,6 +4,8 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [To-do](to-do.md#you-decisions): round 29 picks page posted with the lead's one queued question (the M1911's reload thumbs) |
+| 2026-12-15 | Round 25 picks page answered, filed, and [archived](picks-archive.md#round-25-2026-12-15): [Bounties](../systems/match-flow.md#bounties-on-other-players), throwing the [cash bag or a gold bar](../systems/match-flow.md#gold-bars), [Quiet footsteps](../systems/class-items.md#quiet-footsteps), [Grenade catcher](../systems/class-items.md#grenade-catcher), [Foam grenade](../systems/weapon-pool.md#foam-grenade), [Sensor grenade](../systems/weapon-pool.md#sensor-grenade), [Cargo ship](../systems/match-flow.md#cargo-ship), [Themed loot rooms](../systems/match-flow.md#themed-loot-rooms), and a later demolition [strike zone](../systems/match-flow.md#red-zones) |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's M1911 reload thumbs question (100) queued for the next picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): round 28 picks page posted with the lead's three queued questions (the M1911's first-person hold and reloads) |
 | 2026-12-15 | [Reload styles](art-and-sound.md#reload-styles): per-gun reload animations for guns with their own model, shared style clips for the rest (lead's question 99; our pick); [To-do](to-do.md#you-decisions): the lead's M1911 questions 95, 97 and 98 queued for the next picks page, and our suggestion on (69) changed to the pistol's own grip (96) |

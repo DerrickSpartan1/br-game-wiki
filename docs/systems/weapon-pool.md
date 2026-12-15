@@ -124,6 +124,8 @@ Lots of throwables: PUBG's list is the starting point, more come from other game
 | **Throwing knives** | A stack of 3, thrown one at a time and picked back up after ([Throwing knives](#throwing-knives)) | TBD |
 | **Blue zone grenade** | Makes a small blue zone circle, up to about 10 m in radius, doing about 10 damage a second for about 10 seconds | TBD |
 | **Strike grenade** (owner's idea, 2026-12-12; not in PUBG) | A small [strike zone](match-flow.md#hazards-timing-and-sight) of your own: red smoke and a short siren mark the spot, then shells fall there. See [Strike grenade](#strike-grenade) | TBD |
+| **Foam grenade** (owner OK'd, 2026-12-15; not in PUBG) | Sets into a chest-high foam wall for instant cover. See [Foam grenade](#foam-grenade) | TBD |
+| **Sensor grenade** (owner OK'd, 2026-12-15; not in PUBG) | Pings players near where it lands for your squad, once. See [Sensor grenade](#sensor-grenade) | TBD |
 
 - **Weights TBD:** PUBG's weights for the sticky bomb, C4, decoy, and blue zone grenade weren't found yet.
 - **Our own ideas:** an EMP grenade and a gas grenade.
@@ -139,6 +141,21 @@ The owner's idea (2026-12-12): "Also maybe something like halos bubble shield fo
 - **Use:** clears a building's yard or a hill, or pushes a squad out of cover. Five seconds is enough to run if you hear it.
 - **Rare:** care packages and vaults only, so it isn't thrown every fight.
 - **Later, other forms:** the other strike zones could get grenades too (a gas one fits the gas grenade idea); the smoke and fire forms already have the smoke grenade and the Molotov.
+
+### Foam grenade
+
+Added by the owner on the round 25 picks page (2026-12-15), from The Finals' goo grenade.
+
+- **The wall:** it sets into a foam wall, chest high and about 2 m wide, that lasts about 60 s.
+- **Breaking it:** bullets chew through it, and fire or explosives clear it. How much gunfire it takes is TBD.
+- **Watch in playtests:** it's a strong change to fights in the open, so check it doesn't make open ground too safe.
+
+### Sensor grenade
+
+Added by the owner on the round 25 picks page (2026-12-15), from Call of Duty's snapshot grenade.
+
+- **One ping:** it shows your squad the players within about 10 m of where it lands, through walls, once.
+- **Overlap:** the [through-wall radar and motion sensor](class-items.md#more-class-items) do similar jobs. This one is thrown and gives a single look. Whether the [signal jammer](class-items.md#more-class-items) blocks it is TBD.
 
 ### Throwing knives
 

@@ -141,6 +141,9 @@ Approved by the owner on 2026-11-22, with his notes. Each is something real, ins
 | **Shield dome** | Halo 3's bubble shield (owner's idea, 2026-12-12) | One use. Set it down and a dome blocks bullets and explosions both ways for about 20 s, but people walk through it. See [Shield dome](#shield-dome) |
 | **Zone shield** | Apex Legends' Heat Shield (owner's idea, 2026-12-12) | One use. Throw it down and it opens a dome that keeps the zone from hurting anyone inside it, for a while. See [Zone shield](#zone-shield) |
 
+| **Quiet footsteps** | Call of Duty's Dead Silence (owner OK'd, 2026-12-15) | One use. About 15 s of quiet footsteps, but turning it on makes a noise. See [Quiet footsteps](#quiet-footsteps) |
+| **Grenade catcher** | Call of Duty's trophy system; Rainbow Six's Jäger (owner OK'd, 2026-12-15) | One use. Set it down and it shoots down up to 3 thrown grenades or launcher rounds. See [Grenade catcher](#grenade-catcher) |
+
 
 ### Zone shield
 
@@ -168,6 +171,25 @@ Ours, our pick for the owner's review:
 - **What it doesn't stop:** the zone and strike zones (it's against gunfire, not the [zone shield](#zone-shield)'s job), and gas.
 - **Seen and heard:** a glowing dome with a low hum, so everyone knows where it is.
 - **Look (for the owner):** every other class item is something real. A dome like this isn't, so it could look like Halo's energy bubble, or like a piece of our own made-up tech that fits the aurora edge.
+
+### Quiet footsteps
+
+Added by the owner on the round 25 picks page (2026-12-15), from Call of Duty's Dead Silence, a field upgrade that muffles your footsteps for a short time. His condition: "Yes but wed have to have an activation noise or somethin".
+
+- **One use:** about 15 s of quiet footsteps, for the push into a building. Kills don't refresh it.
+- **Activation noise (owner):** turning it on makes a sound others can hear, so a squad close by gets a warning. What it sounds like and how far it carries are TBD.
+
+### Grenade catcher
+
+Added by the owner on the round 25 picks page (2026-12-15), from Call of Duty's trophy system. Real tanks carry the same idea.
+
+- **One use:** a class item you set down. For about 60 s it shoots down up to 3 thrown grenades or launcher rounds within 10 m.
+- **Loud, and breakable:** every shot it takes is loud, and gunfire can break it.
+- **What it's for:** an answer to C4, the [strike grenade](weapon-pool.md#strike-grenade), and grenade spam in buildings. Whether it stops a strike grenade's shells or only the grenade itself is TBD.
+
+### Recall beacon (idea, not decided)
+
+A rare class item that sets down your own recall point, from Apex's Mobile Respawn Beacon. The owner (round 25 picks, 2026-12-15): "This might be possible". It was meant to go with a dog tag recall, which he skipped since [defibs](#class-items) already bring squadmates back, so it would need its own way to work.
 
 ## Mortars
 

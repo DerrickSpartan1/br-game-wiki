@@ -149,6 +149,8 @@ The warning, how long each form lasts, and how far you can see in it are under [
 
 **Odds (owner, 2026-11-22):** every form is equally likely, 1 in 6 each.
 
+**A seventh form later, demolition (owner, 2026-12-15):** a strike zone that knocks down the buildings inside it, like the black zone on PUBG's Karakin. He added it on the round 25 picks page. It needs buildings that can fall apart first, so until then the six forms above and their odds stay as they are. Its timing, size, and odds are TBD.
+
 ### Hazards: timing and sight
 
 The owner asked how long each hazard lasts, how it comes and goes, and what you can see in it (2026-11-24). First pass, our pick; the owner OK'd the bombardment, barrage, fire, gas, and shelter rules below (2026-11-24). Every strike zone gives a 20-second warning first (owner, 2026-11-24): the siren sounds and the circle shows on the map.
@@ -216,6 +218,14 @@ Loot that moves around the map, like PUBG's loot truck or Apex's train: a supply
 
 Contracts like Warzone's Most Wanted: a player gets marked on the map, and if they survive a set time, their team gets a reward. The reward is scrap only (owner, 2026-11-22); the rest gets worked out later.
 
+### Bounties on other players
+
+Added by the owner on the round 25 picks page (2026-12-15), from the bounties in Warzone and Fortnite.
+
+- **The contract** names one enemy and shows a rough circle around them every 30 s. Kill them for cash.
+- **The target is told** someone's hunting them.
+- **TBD:** where contracts come from, how much they pay, how big the circle is, and how long one lasts.
+
 ## Mini heists
 
 Small themed heists on the map, taking ideas from Payday 2 (owner asked, 2026-11-24): "we can look at payday for like mini themed heist on the map." Payday 2's heists are "get in, get out, get paid": crack something that takes time (a drill that has to be restarted when it stops, thermite through a floor), grab the loot, and get it to the getaway while the police keep coming ([Nintendo Life](https://www.nintendolife.com/news/2018/02/guide_payday_2_heist_tips_-_how_to_grab_loot_escape_and_get_paid), [Payday Wiki: First World Bank](https://payday.fandom.com/wiki/First_World_Bank/Walkthrough)). In a battle royale the police are the other players: a heist is loud, takes time, and pays well, so it pulls a fight to you. The loot goes in the [cash bag](crafting.md#cash) and only counts once it's banked at a drop-off. Nothing is named after Payday; the ideas are generic.
@@ -248,12 +258,23 @@ The heists (first pass by the planner; the owner OK'd every detail on the [round
     - **Someone else's balloon (owner, 2026-11-25):** "make it so it can be either you put your cash in it if its an enemy drop or you can cut the line and take it all, maybe a limit on how many planes?" Anyone who reaches a balloon before the plane can do one of two things: put their own cash in it, so the plane banks theirs too, or cut the line and take the whole bag. Each player's cash banks to whoever put it in (owner OK'd, 2026-11-25); cutting the line takes about 10 s with the wire cutters everyone carries (owner, 2026-11-25: "it should maybe take 10 seconds to cut the wire?"; [Built-in tools](gameplay.md#built-in-tools)), long enough to get caught at it, and the balloon comes down where it is. Squadmates' balloons work the same way.
     - **A limit on planes out at once (owner, 2026-11-25):** "by limit i mean how many planes out at once." There's no cap on pickups a match, only on planes in the sky together. More than one biplane can be out (owner, 2026-11-25: "we might want more than one biplane is all"); up to 3 at once (owner OK'd, 2026-11-25). A balloon set up while all 3 are out waits its turn, so it stays up longer, and the wait shows at the workbench and on the balloon.
 
+### Cargo ship
+
+Added by the owner on the round 25 picks page (2026-12-15), from Rust's cargo ship, which circles the map with guards and locked crates aboard, then leaves.
+
+- **Once a match,** a ship docks at [Gavansk Port](maps.md#our-own-spots) for about 5 minutes, then sails.
+- **Aboard:** [robot guards](#robot-guards-idea) and sealed containers, like the ones on the port's container quay.
+- **Miss the gangway** and you ride it out of the safe area.
+- **TBD:** when it arrives, how everyone is told, how many guards and containers it has, and whether it counts toward the 6 to 8 live heists.
+
 ### Gold bars
 
 The owner, 2026-11-25: gold bars are "extra valuable, those should slow you down but are a big payout." They're the bank vault's top prize and the most valuable loot in the game. They go in the cash bag like other valuables, but they're the one valuable with weight: each bar slows you while you carry it, so a carrier is easy to chase and has to choose between more gold and getting away.
 
 - **How many and how slow (owner OK'd, 2026-11-25):** 4 bars in each bank vault; each makes you 5% slower, so all four is 20% slower. Banking a bar, or dropping it, takes the slowdown off.
 - **Not marked on the map (owner, 2026-11-25):** "you can close the gold carrier on the map thats a no." The bank's alarm already shows where the gold is, and a slowed carrier is easy to find.
+
+- **Throw it to a teammate (owner, 2026-12-15):** you can throw one gold bar, or the whole [cash bag](crafting.md#cash), a few meters, like Payday's loot bags. Anyone can pick it up, so a carrier can pass the slowdown to a fresh teammate.
 
 ### Paintings
 
@@ -306,6 +327,15 @@ Ours:
 - **Away from the vaults:** a key lands in the same named place as a vault only about 1% of the time, so a place like the Farm is more likely to hold a key than the Prison is. Finding the key and reaching a vault are two separate trips.
 - **Care packages:** a 5% chance of a key per package, on top of the ground keys, to tune later.
 
+### Themed loot rooms
+
+The owner's idea (2026-12-15), in place of fuses that power locked buildings: "Nit fuses but a card can be found to unlock themed loot rooms kinda like the vaults but these woukdnt be as powerful".
+
+- **A card opens them:** found as loot, separate from the vault key.
+- **Themed:** each room's loot fits where it is.
+- **Weaker than a vault:** better than ordinary loot, below what's [inside a vault](#vaults-and-keys).
+- **TBD:** the themes, how many rooms and cards a match has, where they are, and whether one card fits every room or only its own.
+
 ### Robot guards (idea)
 
 PvE for the vaults (owner, 2026-11-22): a robot guard inside each vault, from the [robot concept](../planning/idea-inbox.md#robot-character-concept). PUBG's Haven map (2020) had an AI faction, Pillar, whose guards and commanders protected supply caches.
@@ -315,6 +345,8 @@ PvE for the vaults (owner, 2026-11-22): a robot guard inside each vault, from th
 - **Loot:** nothing of its own (our pick); the vault is the prize.
 - **More PvE (owner, 2026-11-22):** robot sentries at the [radar stations](#radar-stations), and robot patrols too, like ones guarding a loot room at the Military Outpost.
 - **Drop pods (owner, 2026-11-25):** robots called to a loud heist come down in drop pods and climb out, one robot to a pod ([Robot response](#mini-heists)).
+
+- **Loot bots (idea, not decided):** small robots stuffed with gear that scuttle off when you come close, from Apex's loot ticks. The owner (2026-12-15): "Potentially something like that, maybe it moves or something".
 
 **Later:** a drill that opens any vault in about 45 seconds, but loudly. It's an expensive item at [workbenches](crafting.md#what-a-workbench-makes).
 

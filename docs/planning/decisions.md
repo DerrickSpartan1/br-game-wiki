@@ -4,6 +4,14 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-15 | Two class items added (owner, round 25 picks): quiet footsteps, with an activation noise others can hear ("wed have to have an activation noise or somethin"), and a grenade catcher | [Quiet footsteps](../systems/class-items.md#quiet-footsteps), [Grenade catcher](../systems/class-items.md#grenade-catcher) |
+| 2026-12-15 | Two throwables added (owner, round 25 picks): a foam grenade for instant cover, and a sensor grenade that pings nearby players once | [Foam grenade](../systems/weapon-pool.md#foam-grenade), [Sensor grenade](../systems/weapon-pool.md#sensor-grenade) |
+| 2026-12-15 | A cargo ship docks at Gavansk Port once a match with robot guards and sealed containers (owner, round 25 picks) | [Cargo ship](../systems/match-flow.md#cargo-ship) |
+| 2026-12-15 | A seventh strike zone form, demolition, knocks buildings down, once buildings can fall apart (owner, round 25 picks) | [Red zones](../systems/match-flow.md#red-zones) |
+| 2026-12-15 | No fuses for locked buildings; a card found as loot opens themed loot rooms, like vaults but less powerful (owner, round 25 picks) | [Themed loot rooms](../systems/match-flow.md#themed-loot-rooms) |
+| 2026-12-15 | Bounty contracts on other players (owner, round 25 picks) | [Bounties](../systems/match-flow.md#bounties-on-other-players) |
+| 2026-12-15 | The cash bag or one gold bar can be thrown to a squadmate, and anyone can pick it up (owner, round 25 picks) | [Gold bars](../systems/match-flow.md#gold-bars) |
+| 2026-12-15 | Skipped (owner, round 25 picks): dog tag recall ("We have this with defibs"), the cardboard box, timed banking that others can steal, a secure pocket, and the respawn, hardcore, and infection modes | [Picks archive](picks-archive.md#round-25-2026-12-15) |
 | 2026-12-15 | Reload animations are made per gun for guns with their own model (the M16 and M1911 so far); the shared reload-style clips stand in for every other gun until it gets its own (lead's question 99); our pick, the lead's too | [Reload styles](art-and-sound.md#reload-styles) |
 | 2026-12-15 | Aiming and reloads, details: aim returns on pump shotguns and revolvers once the last round is in (no fire until the action closes); sights drop when the reload starts on screen, not on the key press; free look works mid-reload and snaps back to aim at the end (lead's questions 92 to 94); our picks, the lead's too, checked by feel in playtest | [Staged reloads](../systems/handling.md#staged-reloads) |
 | 2026-12-15 | Starting a reload drops you out of aiming down the sights, and aim does nothing until the reload ends or is stopped, like PUBG (lead's question 89); our pick, checked by feel in playtest | [Staged reloads](../systems/handling.md#staged-reloads) |

@@ -4,6 +4,43 @@ Every answer the owner gave on a picks page, copied here before the page was del
 
 New picks pages hold only questions that are still open. Once they are answered and filed, their answers are added here and the page is deleted. A full copy of each deleted page, with every option it offered, and its saved answers is kept in the repo's [`archive/picks`](https://github.com/DerrickSpartan1/br-game-wiki/tree/main/archive/picks) folder.
 
+## Round 25 (2026-12-15)
+
+Ideas from other games: 18 calls, posted by the planner from the owner's chat on 2026-12-14. Answered on the page on 2026-12-15 and filed by the planner's picks check-in: 15 choices, and 3 answered with a comment only. Saved copy: `archive/picks/2026-12-15-round25.html`.
+
+### Getting squadmates back
+
+- **Bring a dead squadmate back with their dog tags (Apex, Fortnite, PUBG):** Skip it (we suggested: add it). Comment: "We have this with defibs"
+- **A one-use recall beacon class item (Apex's Mobile Respawn Beacon):** No choice. Comment: "This might be possible"
+
+### Class items and throwables
+
+- **Quiet footsteps for a while (Call of Duty's Dead Silence):** Add it (our suggestion). Comment: "Yes but wed have to have an activation noise or somethin"
+- **A grenade catcher (Call of Duty's trophy system; Rainbow Six's Jäger):** Add it (our suggestion).
+- **Instant cover from a foam grenade (The Finals' goo grenade):** Add it (we suggested: later).
+- **A sensor grenade that pings people near where it lands (Call of Duty's snapshot grenade):** Add it (we suggested: skip it).
+- **A cardboard box to hide under (Metal Gear Solid):** Skip it (we suggested: later).
+
+### World and loot
+
+- **Loot bots: little robots stuffed with gear (Apex's loot ticks):** No choice. Comment: "Potentially something like that, maybe it moves or something"
+- **A cargo ship that docks at Gavansk Port mid-match (Rust):** Add it (our suggestion).
+- **Fuses that power locked buildings (Rust's monument puzzles):** No choice. Comment: "Nit fuses but a card can be found to unlock themed loot rooms kinda like the vaults but these woukdnt be as powerful"
+- **A strike zone that knocks buildings down (PUBG Karakin's black zone):** Add it (we suggested: later).
+
+### Cash and heists
+
+- **Banking cash takes time, and others can steal it (The Finals' cashout):** Skip it (we suggested: add it).
+- **Throw your cash bag or a gold bar to a squadmate (Payday):** Add it (our suggestion).
+- **Bounty contracts on other players (Warzone, Fortnite):** Add it (our suggestion).
+- **A secure pocket that keeps one item if you die (Tarkov):** Skip it (we suggested: add it).
+
+### Modes for later
+
+- **A respawn mode (Warzone's Resurgence):** Skip it (we suggested: later).
+- **A hardcore mode (the Tarkov feel):** Skip it (we suggested: later).
+- **An infection custom game (Halo):** Skip it (we suggested: later).
+
 ## Round 11 (2026-11-25)
 
 One call: how many big heists are live. Posted by the planner's picks check-in; answered on the page on 2026-11-25 and filed by the planner in chat. Saved copy: `archive/picks/2026-11-25-round11.html`.

@@ -1,0 +1,101 @@
+{
+ "answers": {
+  "bounty": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "Bounty contracts on other players (Warzone, Fortnite)"
+  },
+  "box": {
+   "choice": "skip",
+   "label": "Skip it",
+   "question": "A cardboard box to hide under (Metal Gear Solid)"
+  },
+  "cargo-ship": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "A cargo ship that docks at Gavansk Port mid-match (Rust)"
+  },
+  "cashout": {
+   "choice": "skip",
+   "label": "Skip it",
+   "question": "Banking cash takes time, and others can steal it (The Finals' cashout)"
+  },
+  "dead-silence": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "Quiet footsteps for a while (Call of Duty's Dead Silence)"
+  },
+  "demolition": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "A strike zone that knocks buildings down (PUBG Karakin's black zone)"
+  },
+  "foam": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "Instant cover from a foam grenade (The Finals' goo grenade)"
+  },
+  "hardcore": {
+   "choice": "skip",
+   "label": "Skip it",
+   "question": "A hardcore mode (the Tarkov feel)"
+  },
+  "infection": {
+   "choice": "skip",
+   "label": "Skip it",
+   "question": "An infection custom game (Halo)"
+  },
+  "resurgence": {
+   "choice": "skip",
+   "label": "Skip it",
+   "question": "A respawn mode (Warzone's Resurgence)"
+  },
+  "secure-pocket": {
+   "choice": "skip",
+   "label": "Skip it",
+   "question": "A secure pocket that keeps one item if you die (Tarkov)"
+  },
+  "sensor": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "A sensor grenade that pings people near where it lands (Call of Duty's snapshot grenade)"
+  },
+  "tag-recall": {
+   "choice": "skip",
+   "label": "Skip it",
+   "question": "Bring a dead squadmate back with their dog tags (Apex, Fortnite, PUBG)"
+  },
+  "throw-loot": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "Throw your cash bag or a gold bar to a squadmate (Payday)"
+  },
+  "trophy": {
+   "choice": "add",
+   "label": "Add it",
+   "question": "A grenade catcher (Call of Duty's trophy system; Rainbow Six's Jäger)"
+  }
+ },
+ "comments": {
+  "dead-silence": {
+   "question": "Quiet footsteps for a while (Call of Duty's Dead Silence)",
+   "text": "Yes but wed have to have an activation noise or somethin"
+  },
+  "fuses": {
+   "question": "Fuses that power locked buildings (Rust's monument puzzles)",
+   "text": "Nit fuses but a card can be found to unlock themed loot rooms kinda like the vaults but these woukdnt be as powerful"
+  },
+  "loot-bots": {
+   "question": "Loot bots: little robots stuffed with gear (Apex's loot ticks)",
+   "text": "Potentially something like that, maybe it moves or something"
+  },
+  "recall-beacon": {
+   "question": "A one-use recall beacon class item (Apex's Mobile Respawn Beacon)",
+   "text": "This might be possible"
+  },
+  "tag-recall": {
+   "question": "Bring a dead squadmate back with their dog tags (Apex, Fortnite, PUBG)",
+   "text": "We have this with defibs"
+  }
+ }
+}

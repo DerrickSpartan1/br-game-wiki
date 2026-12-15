@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's M1911 questions 102 to 104 (left forearm when aiming, your own dropped mag, the stand-in draw and dry fire) queued for the next picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's queued question 101 (your eye when you look up or down) added to the open picks page |
 | 2026-12-15 | [First person](../systems/gameplay.md#first-person): looking up or down, your eye follows the head's turn (lead's question 101, our pick); [To-do](to-do.md#you-decisions): queued for the owner for the next picks page |
 | 2026-12-15 | [Fab watch list](art-and-sound.md#fab-watch-list): a checklist for judging store packs when ads come up (AI allowed, a kit rather than a map, Teplov's look, size, license) |

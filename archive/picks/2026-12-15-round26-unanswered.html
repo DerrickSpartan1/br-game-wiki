@@ -1,0 +1,131 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Planner picks round 26</title>
+<meta name="claude:search" content="A one-column picks sheet for a battle royale game: two short questions on how the M16 rifle model looks after its edge shading changed. Each has tappable choices with a suggested one marked and a comment box; answers save as you go. Also called a decision form, questionnaire or review sheet.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* The same requisition sheet as the earlier picks pages: paper, olive, pick green; Barlow Condensed + Inter. */
+:root { color-scheme: light dark;
+  --paper: light-dark(#e9e7df,#171a14); --sheet: light-dark(#f6f5f0,#20241c); --ink: light-dark(#23271f,#e6e8df); --muted: light-dark(#5d6356,#a3a998); --rule: light-dark(#cfcdc2,#353a2e);
+  --olive: light-dark(#4a5a2c,#a9bd7c); --olive-soft: light-dark(#dfe4d2,#2d3524); --pick: light-dark(#2f6b3a,#7fc98b); --pick-soft: light-dark(#d8eadb,#1f3523); --warn: light-dark(#a3322a,#e0786f);
+  --display: "Barlow Condensed","Arial Narrow",sans-serif; --body: "Inter",system-ui,sans-serif; }
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 var(--body); padding-block: 24px 64px; padding-left: max(5vw,16px,env(safe-area-inset-left,0px)); padding-right: max(5vw,16px,env(safe-area-inset-right,0px)); }
+.wrap { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+h1 { font: 700 clamp(32px,6vw,44px)/1.05 var(--display); margin: 0 0 10px; text-wrap: balance; }
+.lede { margin: 0 0 10px; color: var(--muted); max-width: 66ch; }
+code { font-size: 14px; overflow-wrap: anywhere; }
+.save, .foot { font-size: 14px; color: var(--muted); }
+.warn { color: var(--warn); }
+.group { background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.group h2 { margin: 0; padding: 10px 16px; font: 600 22px var(--display); background: var(--olive-soft); color: var(--olive); }
+.q { display: flex; flex-direction: column; gap: 10px; padding: 16px; border-top: 1px solid var(--rule); }
+.ask { font-weight: 600; }
+.ctx { font-size: 14px; color: var(--muted); margin: 0; max-width: 72ch; overflow-wrap: anywhere; }
+a { color: var(--olive); }
+.opts { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(220px,100%),1fr)); gap: 10px; }
+.opt { display: flex; gap: 10px; text-align: left; font: 15px/1.4 var(--body); color: var(--ink); background: transparent; border: 1.5px solid var(--rule); border-radius: 6px; padding: 12px; min-height: 44px; cursor: pointer; }
+.opt[aria-checked=true] { border-color: var(--pick); background: var(--pick-soft); }
+.dot { flex: 0 0 16px; height: 16px; margin-top: 2px; border-radius: 50%; border: 2px solid var(--muted); }
+[aria-checked=true] .dot { border-color: var(--pick); background: var(--pick); }
+.name { font-weight: 600; display: block; }
+.why { font-size: 14px; color: var(--muted); }
+.tag { margin-left: 6px; font-size: 13px; color: var(--olive); border: 1px solid var(--olive); border-radius: 3px; padding: 0 5px; }
+label { font-size: 14px; color: var(--muted); }
+textarea { display: block; width: 100%; min-height: 64px; margin-top: 4px; resize: vertical; font: 16px var(--body); color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 10px; }
+:focus-visible { outline: 2px solid var(--olive); outline-offset: 2px; }
+.foot { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+#copy { font: 600 15px var(--body); background: var(--olive); color: var(--sheet); border: 0; border-radius: 4px; min-height: 44px; padding: 9px 14px; cursor: pointer; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>The M16's new edge shading</h1>
+    <p class="lede">Picks round 26, 2026-12-15. Two by-eye questions from the lead. The M16 was reimported with Blender's edge shading; nothing else about the gun changed. The pictures are in the game repo on your PC, in <code>Docs/Playtest/2026-12-15_m16_normals/</code> (not on GitHub while the push is held). Our suggestion is marked and is the lead's pick too. Rounds 19 to 25 are still open.</p>
+    <span class="save" id="save" aria-live="polite">Loading saved answers</span>
+  </header>
+  <main class="group"><h2>M16</h2><div id="sheet"></div></main>
+  <div class="foot"><button id="copy" type="button">Copy my answers</button><span id="copy-status">Copies a short list you can paste into the chat.</span></div>
+  <textarea id="fallback" aria-label="My answers as text" readonly hidden></textarea>
+</div>
+
+<script>
+{
+const QS = [
+  { id: "m16-edge-shading", ask: "Keep the M16's flatter, crisper look?",
+    ctx: "Lead's question 90. The receiver, rails and handguard now read flat with crisp edges, and the streaks on the handguard are gone. Each camera has a picture ending in _before and _after, plus a red _diff that shows what changed.",
+    link: "https://derrickspartan1.github.io/br-game-wiki/planning/art-and-sound/#pilot-four-guns-first",
+    opts: [["keep", "Keep the new look", "Crisp edges, no handguard streaks.", true], ["old", "Go back to the old import", "Softer shading, and the streaks return."]] },
+  { id: "m16-forward-assist", ask: "Should the modeler smooth the forward assist?",
+    ctx: "Lead's question 91. The forward assist is the round part behind the ejection port. With the new shading it shows flat sides, while the barrel stays round. Picture: 07_close_receiver_after.png.",
+    link: "https://derrickspartan1.github.io/br-game-wiki/weapons/assault-rifles/m16-m4/",
+    opts: [["smooth", "Smooth it later", "The next time the M16's model is touched.", true], ["keep", "Keep it as it is", "Flat sides stay."]] }
+];
+const answers = {}, queues = {}, timers = {};
+let db = null;
+const $ = id => document.getElementById(id);
+const make = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+const FAIL = "Not saving here. Use Copy my answers when you're done.";
+const setSave = (t, w) => { $("save").textContent = t; $("save").classList.toggle("warn", !!w); };
+const labelFor = (q, oid) => (q.opts.find(o => o[0] === oid) || [0, oid])[1];
+const render = () => document.querySelectorAll(".opt").forEach(b => b.setAttribute("aria-checked", String(answers[b.dataset.q] === b.dataset.opt)));
+function write(path, value) {
+  if (!db) { setSave(FAIL, true); return; }
+  setSave("Saving");
+  const ref = db.doc(path);
+  queues[path] = (queues[path] || Promise.resolve()).then(() => value ? ref.set(value) : ref.delete())
+    .then(() => setSave("Saved"), () => setSave("Couldn't save that. Use Copy my answers when you're done.", true));
+}
+QS.forEach(q => {
+  const row = make("div", "q"), ask = make("div", "ask", q.ask); ask.id = "ask-" + q.id;
+  const ctx = make("p", "ctx", q.ctx + " "), a = make("a", "", "On the wiki");
+  a.href = q.link; a.target = "_blank"; a.rel = "noopener noreferrer"; ctx.append(a);
+  const list = make("div", "opts"); list.setAttribute("role", "radiogroup"); list.setAttribute("aria-labelledby", ask.id);
+  q.opts.forEach(([oid, name, why, sug]) => {
+    const b = make("button", "opt"); b.type = "button"; b.id = q.id + "-" + oid; b.dataset.q = q.id; b.dataset.opt = oid; b.setAttribute("role", "radio");
+    const txt = make("span"), nm = make("span", "name", name);
+    if (sug) nm.append(make("span", "tag", "Suggested"));
+    txt.append(nm, make("span", "why", why)); b.append(make("span", "dot"), txt);
+    b.addEventListener("click", () => {
+      if (answers[q.id] === oid) delete answers[q.id]; else answers[q.id] = oid;
+      render();
+      write("answers/" + q.id, answers[q.id] ? { choice: oid, label: name, question: q.ask } : null);
+    });
+    list.append(b);
+  });
+  const lab = make("label", "", "Comment (optional)"), ta = make("textarea"); ta.id = "c-" + q.id; lab.append(ta);
+  ta.addEventListener("input", () => {
+    clearTimeout(timers[q.id]);
+    timers[q.id] = setTimeout(() => { const text = ta.value.trim(); write("comments/" + q.id, text ? { text, question: q.ask } : null); }, 800);
+  });
+  row.append(ask, ctx, list, lab); $("sheet").append(row);
+});
+render();
+$("copy").addEventListener("click", () => {
+  const text = QS.map(q => { const c = $("c-" + q.id).value.trim(); return q.ask + " " + (answers[q.id] ? labelFor(q, answers[q.id]) : "not answered") + (c ? " (" + c + ")" : ""); }).join("\n");
+  const fallback = () => { $("copy-status").textContent = "Copy didn't work here. Select the text below and copy it."; const f = $("fallback"); f.hidden = false; f.value = text; f.select(); };
+  try { navigator.clipboard.writeText(text).then(() => { $("copy-status").textContent = "Copied. Paste it into the chat."; }, fallback); } catch (e) { fallback(); }
+});
+(async () => {
+  const timer = setTimeout(() => setSave("Can't reach saved answers yet. You can still pick; copy them when done.", true), 10000);
+  try { db = window.claude ? await window.claude.use("db") : null; } catch (e) { db = null; }
+  if (!db) { clearTimeout(timer); setSave(FAIL, true); return; }
+  const lost = () => { clearTimeout(timer); setSave("Can't load saved answers. Use Copy my answers when you're done.", true); };
+  db.collection("answers").onSnapshot(snap => {
+    const seen = {};
+    snap.docs.forEach(d => { const v = d.data().choice; if (typeof v === "string") seen[d.id] = v; });
+    if (!snap.metadata.hasPendingWrites && !snap.metadata.fromCache) Object.keys(answers).forEach(k => { if (!seen[k]) delete answers[k]; });
+    Object.assign(answers, seen); render();
+    if (!snap.metadata.fromCache) { clearTimeout(timer); setSave("Answers save as you go"); }
+  }, lost);
+  db.collection("comments").onSnapshot(snap => snap.docs.forEach(d => {
+    const ta = $("c-" + d.id), t = d.data().text;
+    if (ta && typeof t === "string" && document.activeElement !== ta) ta.value = t;
+  }), lost);
+})();
+}
+</script>
+
+</body></html>

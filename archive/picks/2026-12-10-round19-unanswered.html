@@ -1,0 +1,522 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Planner Picks Round 19</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* VOICE work. IDEA the same requisition sheet as the earlier picks pages. PICTURE the option cards.
+   COLOUR paper, olive, pick green. TYPE Barlow Condensed + Inter. LAYOUT one column of grouped questions. */
+:root {
+  --paper: #e9e7df; --sheet: #f6f5f0; --ink: #23271f; --muted: #5d6356; --rule: #cfcdc2;
+  --olive: #4a5a2c; --olive-soft: #dfe4d2; --pick: #2f6b3a; --pick-soft: #d8eadb; --focus: #4a5a2c; --warn: #a3322a;
+  --font-display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #171a14; --sheet: #20241c; --ink: #e6e8df; --muted: #a3a998; --rule: #353a2e;
+    --olive: #a9bd7c; --olive-soft: #2d3524; --pick: #7fc98b; --pick-soft: #1f3523; --focus: #a9bd7c; --warn: #e0786f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #171a14; --sheet: #20241c; --ink: #e6e8df; --muted: #a3a998; --rule: #353a2e;
+  --olive: #a9bd7c; --olive-soft: #2d3524; --pick: #7fc98b; --pick-soft: #1f3523; --focus: #a9bd7c; --warn: #e0786f; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 64px; }
+.wrap { max-width: 920px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(30px, 6vw, 44px); line-height: 1.05; margin: 0; text-wrap: balance; }
+.lede { margin: 0; color: var(--muted); max-width: 64ch; }
+header { display: flex; flex-direction: column; gap: 10px; }
+.bar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.save { font-size: 13px; color: var(--muted); }
+.save.warn { color: var(--warn); }
+.group { background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.group h2 { margin: 0; padding: 10px 16px; font-family: var(--font-display); font-weight: 600; font-size: 21px; letter-spacing: .04em; text-transform: uppercase; background: var(--olive-soft); color: var(--olive); border-bottom: 1px solid var(--rule); }
+.q { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; }
+.q + .q { border-top: 1px solid var(--rule); }
+.ask { font-weight: 600; }
+.ctx { font-size: 13.5px; color: var(--muted); margin: -4px 0 0; max-width: 72ch; }
+.ctx a { color: var(--olive); white-space: nowrap; }
+.opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; text-align: left; width: 100%; font: 14px var(--font-body); color: var(--ink); background: transparent; border: 1.5px solid var(--rule); border-radius: 6px; padding: 10px; cursor: pointer; min-width: 0; }
+.opt:hover { border-color: var(--muted); }
+.opt[aria-checked="true"] { border-color: var(--pick); background: var(--pick-soft); }
+.dot { flex: 0 0 16px; height: 16px; margin-top: 2px; border-radius: 50%; border: 2px solid var(--muted); }
+.opt[aria-checked="true"] .dot { border-color: var(--pick); background: var(--pick); box-shadow: inset 0 0 0 3px var(--pick-soft); }
+.txt { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.name { font-weight: 600; }
+.why { font-size: 13px; color: var(--muted); }
+.tag { display: inline-block; margin-left: 6px; font: 600 11px var(--font-mono); letter-spacing: .05em; text-transform: uppercase; color: var(--olive); border: 1px solid var(--olive); border-radius: 3px; padding: 0 5px; vertical-align: 1px; }
+.ctoggle { align-self: flex-start; font: 500 13px var(--font-body); color: var(--olive); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+textarea { width: 100%; min-height: 64px; resize: vertical; font: 16px var(--font-body); color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 10px; }
+button:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.foot { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; color: var(--muted); font-size: 14px; }
+.copy { font: 600 14px var(--font-body); background: var(--olive); color: var(--sheet); border: 0; border-radius: 4px; padding: 9px 14px; cursor: pointer; }
+.copy.ghost { background: transparent; color: var(--olive); border: 1.5px solid var(--olive); }
+#fallback { width: 100%; min-height: 160px; }
+@media (prefers-reduced-motion: no-preference) { .opt { transition: background .12s, border-color .12s; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Teplov battle royale · picks round 19, 2026-12-10</div>
+    <h1>What's waiting on you</h1>
+    <p class="lede">The lead's thirteen questions from today, all by eye. Our suggestion (the lead's pick) is marked. Tap a choice, and for anything else, say what in the comment box. Answers save as you go. The pictures are on your PC in the game repo, since they aren't on GitHub while the push is held.</p>
+    <div class="bar">
+      <button class="copy ghost" id="okall" type="button">OK every suggestion I haven't answered</button>
+      <span class="save" id="save" aria-live="polite">Loading saved answers</span>
+    </div>
+  </header>
+
+  <main id="sheet" style="display:flex;flex-direction:column;gap:20px"></main>
+
+  <div class="foot">
+    <button class="copy" id="copy" type="button">Copy my answers</button>
+    <span id="copy-status">Copies a short list you can paste into the chat.</span>
+  </div>
+</div>
+
+<script>
+{
+const GROUPS = [
+ {
+  "title": "Body and aiming",
+  "qs": [
+   {
+    "id": "standing-lean",
+    "ask": "Standing lean: the upper body bends about 28° sideways. Keep it, or slide more and bend less?",
+    "ctx": "Seen by another player, the spine bends about 28° and the head 3°. PUBG's lean also bends a lot. Pictures are on your PC in the game repo (not on GitHub while the push is held): Docs/Playtest/2026-12-02_lean_aim/Seen_by_another_player.png.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/gameplay/#first-person",
+    "opts": [
+     [
+      "tune",
+      "Tune it by eye once I've seen it",
+      "",
+      "Leave it for now; set it in a playtest.",
+      true
+     ],
+     [
+      "keep",
+      "Keep it as it is",
+      "",
+      "Like PUBG.",
+      false
+     ],
+     [
+      "slide",
+      "Slide more, bend less",
+      "",
+      "The lead changes it now.",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "crouch-aim-up",
+    "ask": "Crouched, aiming 45° up: the arms cross in front of the face. OK, or fix it?",
+    "ctx": "Only seen by other players; your own first-person view is not affected.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/planning/to-do/#for-the-lead-claude-code",
+    "opts": [
+     [
+      "ok",
+      "OK as it is",
+      "",
+      "The lead's pick.",
+      true
+     ],
+     [
+      "fix",
+      "Fix it",
+      "",
+      "The lead reworks the pose.",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "prone-aim-limit",
+    "ask": "Lying down: the gun tilts only 40° up and 10° down, but shots can go further. Which wins?",
+    "ctx": "The First person rule is that the gun others see points where the shots go, so our suggestion is that the aim stops where the gun does.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/gameplay/#first-person",
+    "opts": [
+     [
+      "stop",
+      "Stop the aim where the gun does",
+      "",
+      "Others always see where you shoot.",
+      true
+     ],
+     [
+      "further",
+      "Let shots go further than the gun shows",
+      "",
+      "More freedom lying down; the gun can look wrong.",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "hands-standins",
+    "ask": "Hands on the stand-in guns don't fit (the pistol lying down is worst). Leave them, or fix now?",
+    "ctx": "The stand-ins are the template guns every family without its own model uses; each real gun gets its own hand fit.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/planning/to-do/#for-the-lead-claude-code",
+    "opts": [
+     [
+      "leave",
+      "Leave them until the real guns",
+      "",
+      "No work spent on throwaway guns.",
+      true
+     ],
+     [
+      "fix",
+      "Fix them now",
+      "",
+      "Better playtests in the meantime.",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "bare-hands-pose",
+    "ask": "Bare-hands pose: B, A, or today's?",
+    "ctx": "Pictures are on your PC in the game repo (not on GitHub while the push is held): Art/Characters/Player/Anims/Previews/Fists/.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/gameplay/#melee",
+    "opts": [
+     [
+      "b",
+      "Pose B",
+      "",
+      "The lead's pick.",
+      true
+     ],
+     [
+      "a",
+      "Pose A",
+      "",
+      "",
+      false
+     ],
+     [
+      "today",
+      "Keep today's",
+      "",
+      "",
+      false
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Gear",
+  "qs": [
+   {
+    "id": "pack-prone",
+    "ask": "Backpack lying down: prop it up to clear the head, or lie flatter?",
+    "ctx": "Propped up, it lifts off the back to clear the head. Flatter, it can touch the helmet a little.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/armor/",
+    "opts": [
+     [
+      "prop",
+      "Prop it up to clear the head",
+      "",
+      "The lead's pick.",
+      true
+     ],
+     [
+      "flat",
+      "Lie flatter, touching the helmet a little",
+      "",
+      "",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "pack-prone-look-up",
+    "ask": "Lying down with no gun, looking up 20° or more: the helmet goes up to about 4 cm into the bottom of the backpack, even with a vest on. What should give?",
+    "ctx": "Corrected 2026-12-10 by the lead's new tests (was 35°). The straps let the bag tip only about 9° over a vest. Pictures are on your PC in the game repo (not on GitHub while the push is held): Docs/Playtest/2026-12-10_gear/Fail_Prone_NoGun_*.png.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/armor/",
+    "opts": [
+     [
+      "lower-head",
+      "Lower the head a little in the two no-gun lying-down clips",
+      "",
+      "Adds no new limit on looking up.",
+      true
+     ],
+     [
+      "limit",
+      "Add a look-up limit lying down with a pack",
+      "",
+      "",
+      false
+     ],
+     [
+      "clip",
+      "Let the head go into the bag there",
+      "",
+      "",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "pack-novest-aim-up",
+    "ask": "Jogging with a rifle and no vest: the helmet goes up to about 5 cm into the top of the assault pack or raid rucksack, even looking straight ahead. What should give?",
+    "ctx": "Corrected 2026-12-10 by the lead's new tests (was standing, aiming up, 3.4 cm). It happens in ordinary play; standing still it's 0.5 cm. Picture is on your PC in the game repo (not on GitHub while the push is held): Docs/Playtest/2026-12-10_gear/Fail_Standing_NoVest_AssaultPack_AssaultHelmet_rifle.png.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/armor/",
+    "opts": [
+     [
+      "tip",
+      "Let the bag tip a little while standing and moving too",
+      "",
+      "The lead's pick.",
+      true
+     ],
+     [
+      "further-off",
+      "Sit packs a bit further off a bare back",
+      "",
+      "",
+      false
+     ],
+     [
+      "head",
+      "Change the jog's head",
+      "",
+      "",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "straps-bands",
+    "ask": "Straps and vest side bands stand a little off the body. Fix later, or reshape now?",
+    "ctx": "A small gap you can see up close.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/planning/to-do/#for-the-lead-claude-code",
+    "opts": [
+     [
+      "later",
+      "Fix later",
+      "",
+      "The lead's pick.",
+      true
+     ],
+     [
+      "now",
+      "Reshape now",
+      "",
+      "",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "heavy-vest-pads",
+    "ask": "The heavy vest's pads and collar float off it. Attach them, or leave them?",
+    "ctx": "",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/armor/",
+    "opts": [
+     [
+      "attach",
+      "Attach them to the vest",
+      "",
+      "The lead's pick.",
+      true
+     ],
+     [
+      "leave",
+      "Leave them",
+      "",
+      "",
+      false
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "M1911 and the map",
+  "qs": [
+   {
+    "id": "m1911-shape",
+    "ask": "M1911 shape after step 3 (slide and barrel detail): good, or needs work?",
+    "ctx": "It passed the lead's review with your nose and 8 chunky grooves. Pictures are on your PC in the game repo (not on GitHub while the push is held): Art/Weapons/HarlanHS1911/Previews/. If it needs work, say what in the comment.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/weapons/pistols/m1911/",
+    "opts": [
+     [
+      "good",
+      "Good, go on",
+      "",
+      "",
+      true
+     ],
+     [
+      "work",
+      "Needs work",
+      "",
+      "Say what in the comment.",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "m1911-photos",
+    "ask": "May the lead download free-to-use front, back and top photos of the M1911?",
+    "ctx": "It shows you the list first, and the yes has to be typed in the lead's chat as well; this answer tells it you're expecting the list.",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/weapons/pistols/m1911/",
+    "opts": [
+     [
+      "yes",
+      "Yes",
+      "",
+      "",
+      true
+     ],
+     [
+      "no",
+      "No",
+      "",
+      "",
+      false
+     ]
+    ]
+   },
+   {
+    "id": "tower-hatch",
+    "ask": "Fire station tower hatch: leave the 86 cm gap, or add a chain?",
+    "ctx": "",
+    "link": "https://derrickspartan1.github.io/br-game-wiki/systems/maps/#towns-and-buildings",
+    "opts": [
+     [
+      "leave",
+      "Leave the 86 cm gap",
+      "",
+      "The lead's pick.",
+      true
+     ],
+     [
+      "chain",
+      "Add a chain",
+      "",
+      "",
+      false
+     ]
+    ]
+   }
+  ]
+ }
+];
+const QS = GROUPS.flatMap(g => g.qs);
+const answers = {};
+let db = null;
+const queues = {};
+const $ = id => document.getElementById(id);
+function enqueue(k, fn) { const n = (queues[k] || Promise.resolve()).catch(() => {}).then(fn); queues[k] = n; return n; }
+function setSave(t, w) { const el = $("save"); el.textContent = t; el.classList.toggle("warn", !!w); }
+function labelFor(id, oid) { const q = QS.find(x => x.id === id); const o = q && q.opts.find(x => x[0] === oid); return o ? o[1] : oid; }
+
+function build() {
+  GROUPS.forEach(g => {
+    const box = document.createElement("section"); box.className = "group";
+    const h = document.createElement("h2"); h.textContent = g.title; box.appendChild(h);
+    g.qs.forEach(q => {
+      const row = document.createElement("div"); row.className = "q"; row.dataset.id = q.id;
+      const a = document.createElement("div"); a.className = "ask"; a.id = "ask-" + q.id; a.textContent = q.ask; row.appendChild(a);
+      const c = document.createElement("p"); c.className = "ctx"; c.textContent = q.ctx + " ";
+      if (q.link) { const l = document.createElement("a"); l.href = q.link; l.target = "_blank"; l.rel = "noopener noreferrer"; l.textContent = "On the wiki"; c.appendChild(l); }
+      row.appendChild(c);
+      const list = document.createElement("div"); list.className = "opts"; list.setAttribute("role", "radiogroup"); list.setAttribute("aria-labelledby", "ask-" + q.id);
+      q.opts.forEach(([oid, name, num, why, sug]) => {
+        const btn = document.createElement("button"); btn.type = "button"; btn.className = "opt"; btn.id = "o-" + q.id + "-" + oid; btn.dataset.opt = oid;
+        btn.setAttribute("role", "radio"); btn.setAttribute("aria-checked", "false");
+        const dot = document.createElement("span"); dot.className = "dot"; dot.setAttribute("aria-hidden", "true");
+        const txt = document.createElement("div"); txt.className = "txt";
+        const nm = document.createElement("span"); nm.className = "name"; nm.textContent = name;
+        if (sug) { const tg = document.createElement("span"); tg.className = "tag"; tg.textContent = "Suggested"; nm.appendChild(tg); }
+        txt.appendChild(nm);
+        if (why) { const w = document.createElement("span"); w.className = "why"; w.textContent = why; txt.appendChild(w); }
+        btn.append(dot, txt);
+        btn.addEventListener("click", () => choose(q.id, answers[q.id] === oid ? null : oid));
+        list.appendChild(btn);
+      });
+      const tog = document.createElement("button"); tog.type = "button"; tog.className = "ctoggle"; tog.id = "c-" + q.id + "-toggle"; tog.textContent = "Add a comment"; tog.setAttribute("aria-expanded", "false");
+      const cbox = document.createElement("div"); cbox.hidden = true;
+      const ta = document.createElement("textarea"); ta.id = "c-" + q.id; ta.placeholder = "Your comment"; ta.setAttribute("aria-label", "Comment on " + q.ask);
+      ta.addEventListener("input", () => commentChanged(q.id)); cbox.appendChild(ta);
+      tog.addEventListener("click", () => { const open = cbox.hidden; cbox.hidden = !open; tog.setAttribute("aria-expanded", String(open)); if (open) ta.focus(); });
+      row.append(list, tog, cbox); box.appendChild(row);
+    });
+    $("sheet").appendChild(box);
+  });
+}
+function render() {
+  document.querySelectorAll(".q").forEach(row => {
+    const id = row.dataset.id;
+    row.querySelectorAll(".opt").forEach(b => b.setAttribute("aria-checked", String(b.dataset.opt === answers[id])));
+  });
+}
+function choose(id, oid) {
+  if (oid) answers[id] = oid; else delete answers[id];
+  render();
+  if (!db) { setSave("Not saving here. Use Copy my answers when you're done.", true); return; }
+  setSave("Saving");
+  const ref = db.doc("answers/" + id);
+  enqueue(id, () => oid ? ref.set({ choice: oid, label: labelFor(id, oid), question: QS.find(x => x.id === id).ask }) : ref.delete())
+    .then(() => setSave("Saved")).catch(() => setSave("Couldn't save that answer. Use Copy my answers when you're done.", true));
+}
+$("okall").addEventListener("click", () => {
+  QS.forEach(q => { if (!answers[q.id]) { const s = q.opts.find(o => o[4]); if (s) choose(q.id, s[0]); } });
+});
+const timers = {};
+function showComment(id, text) {
+  const ta = $("c-" + id), tog = $("c-" + id + "-toggle"); if (!ta) return;
+  if (document.activeElement !== ta && ta.value !== text) ta.value = text;
+  tog.textContent = ta.value.trim() ? "Comment" : "Add a comment";
+  if (ta.value.trim() && ta.parentElement.hidden) { ta.parentElement.hidden = false; tog.setAttribute("aria-expanded", "true"); }
+}
+function commentChanged(id) {
+  const ta = $("c-" + id); $("c-" + id + "-toggle").textContent = ta.value.trim() ? "Comment" : "Add a comment";
+  clearTimeout(timers[id]);
+  timers[id] = setTimeout(() => {
+    if (!db) { setSave("Not saving here. Use Copy my answers when you're done.", true); return; }
+    const text = ta.value.trim(); const ref = db.doc("comments/" + id); setSave("Saving");
+    enqueue("c-" + id, () => text ? ref.set({ text, question: QS.find(x => x.id === id).ask }) : ref.delete())
+      .then(() => setSave("Saved")).catch(() => setSave("Couldn't save that comment. Use Copy my answers when you're done.", true));
+  }, 800);
+}
+$("copy").addEventListener("click", () => {
+  const text = QS.map(q => { const ta = $("c-" + q.id); const c = ta && ta.value.trim(); return q.ask + ": " + (answers[q.id] ? labelFor(q.id, answers[q.id]) : "not answered") + (c ? " (" + c + ")" : ""); }).join("\n");
+  const fallback = () => { $("copy-status").textContent = "Copy didn't work here. Select the text below and copy it."; let pre = $("fallback"); if (!pre) { pre = document.createElement("textarea"); pre.id = "fallback"; pre.readOnly = true; document.querySelector(".foot").after(pre); } pre.value = text; pre.focus(); pre.select(); };
+  try { navigator.clipboard.writeText(text).then(() => { $("copy-status").textContent = "Copied. Paste it into the chat."; }, fallback); } catch (e) { fallback(); }
+});
+build(); render();
+(async () => {
+  const timer = setTimeout(() => setSave("Can't reach saved answers yet. You can still pick; copy them when done.", true), 10000);
+  try { db = window.claude ? await window.claude.use("db") : null; } catch (e) { db = null; }
+  if (!db) { clearTimeout(timer); setSave("Not saving here. Use Copy my answers when you're done.", true); return; }
+  db.collection("answers").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) clearTimeout(timer);
+    const seen = {};
+    snap.docs.forEach(d => { const v = d.data() && d.data().choice; if (typeof v === "string") seen[d.id] = v; });
+    if (!snap.metadata.hasPendingWrites) Object.keys(answers).forEach(k => { if (!seen[k]) delete answers[k]; });
+    Object.assign(answers, seen); render();
+    if (!snap.metadata.fromCache) setSave("Answers save as you go");
+  }, () => { clearTimeout(timer); setSave("Can't load saved answers. Use Copy my answers when you're done.", true); });
+  db.collection("comments").onSnapshot(snap => {
+    const seen = {}; snap.docs.forEach(d => { const t = d.data() && d.data().text; if (typeof t === "string") seen[d.id] = t; });
+    QS.forEach(q => showComment(q.id, seen[q.id] || ""));
+  }, () => {});
+})();
+}
+</script>
+
+
+</body></html>

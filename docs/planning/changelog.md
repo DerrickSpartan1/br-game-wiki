@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [The open picks page](ai-team.md#the-open-picks-page): rounds 19 to 24 and 26 to 29 combined onto one standing page (76 questions in 13 sections), the old pages archived and deleted; the hourly picks check-in now adds to that page; links on the [To-do](to-do.md#you-decisions), [Picks archive](picks-archive.md#open-picks-page), and `CLAUDE.md` updated; [Fab watch list](art-and-sound.md#fab-watch-list): KK Design's post-apocalyptic bundle, asked about by the owner |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): round 29 picks page posted with the lead's one queued question (the M1911's reload thumbs) |
 | 2026-12-15 | Round 25 picks page answered, filed, and [archived](picks-archive.md#round-25-2026-12-15): [Bounties](../systems/match-flow.md#bounties-on-other-players), throwing the [cash bag or a gold bar](../systems/match-flow.md#gold-bars), [Quiet footsteps](../systems/class-items.md#quiet-footsteps), [Grenade catcher](../systems/class-items.md#grenade-catcher), [Foam grenade](../systems/weapon-pool.md#foam-grenade), [Sensor grenade](../systems/weapon-pool.md#sensor-grenade), [Cargo ship](../systems/match-flow.md#cargo-ship), [Themed loot rooms](../systems/match-flow.md#themed-loot-rooms), and a later demolition [strike zone](../systems/match-flow.md#red-zones) |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's M1911 reload thumbs question (100) queued for the next picks page |

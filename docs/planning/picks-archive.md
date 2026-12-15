@@ -4,6 +4,16 @@ Every answer the owner gave on a picks page, copied here before the page was del
 
 New picks pages hold only questions that are still open. Once they are answered and filed, their answers are added here and the page is deleted. A full copy of each deleted page, with every option it offered, and its saved answers is kept in the repo's [`archive/picks`](https://github.com/DerrickSpartan1/br-game-wiki/tree/main/archive/picks) folder.
 
+## Open picks page
+
+Since 2026-12-15 one standing page, [Planner Open Picks](https://claude.ai/artifact/TArH3xjXV9jQTbBgnYfh1E), holds every open question ([The open picks page](ai-team.md#the-open-picks-page)). Answers filed from it go here, newest first, under the date they were filed; the saved answers are in `archive/picks/<date>-open-picks-answers.json`.
+
+Nothing filed from it yet.
+
+## Rounds 19 to 24 and 26 to 29 (2026-12-10 to 2026-12-15)
+
+Not answered. On 2026-12-15 the owner asked: "Can you clean up pick pages and combine them all into one?" Their 76 questions moved to the open picks page above, grouped by topic, and the ten pages were deleted. One suggestion changed on the way: the M1911's support hand now suggests the pistol's own grip, after the lead's question 96. Saved copies, each with every option it offered: `archive/picks/2026-12-10-round19-unanswered.html`, `2026-12-10-round20-unanswered.html`, `2026-12-10-round21-unanswered.html`, `2026-12-11-round22-unanswered.html`, `2026-12-12-round23-unanswered.html`, `2026-12-15-round24-unanswered.html`, `2026-12-15-round26-unanswered.html`, `2026-12-15-round27-unanswered.html`, `2026-12-15-round28-unanswered.html`, and `2026-12-15-round29-unanswered.html`.
+
 ## Round 25 (2026-12-15)
 
 Ideas from other games: 18 calls, posted by the planner from the owner's chat on 2026-12-14. Answered on the page on 2026-12-15 and filed by the planner's picks check-in: 15 choices, and 3 answered with a comment only. Saved copy: `archive/picks/2026-12-15-round25.html`.

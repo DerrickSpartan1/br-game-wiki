@@ -34,7 +34,7 @@ The planner and the lead check in every half hour, taking turns, so each one wor
 | --- | --- | --- | --- |
 | **Lead** | :00 and :30 | Inside the lead's own session, as a recurring task (`0,30 * * * *`) | Reads the planner's new answers and statuses on the To-do page, files its own questions and reports there, and puts anything built on the playtest checklist |
 | **Planner** | :15 and :45 | A local scheduled task in the Claude desktop app on your PC, in its own folder (`C:\Dev\planner`) | Answers the lead's questions, updates the statuses and the review rule's ticks, and queues anything that needs you for the next picks page |
-| **Planner (cloud)** | :52 every hour, 9 AM to 11 PM | A cloud scheduled task | Picks pages only (owner, 2026-11-24): files your answers, archives and deletes answered pages, and posts a new page when questions are queued. Nothing else, so it never repeats the half-hourly work |
+| **Planner (cloud)** | :52 every hour, 9 AM to 11 PM | A cloud scheduled task | The picks page only (owner, 2026-11-24): files your answers from the [open picks page](#the-open-picks-page), takes answered questions off it, and adds queued ones to it (owner, 2026-12-15: one page, never a new one per batch). Nothing else, so it never repeats the half-hourly work |
 
 - **Why two kinds of planner check-in:** a cloud task can run at most once an hour, and a plan allows only 5 to 25 cloud runs a day, so the half-hourly ones run on your PC, which is on for the lead anyway. Only the cloud planner can make picks pages, so it does just that, once an hour while you're awake: 15 runs a day, inside the daily cloud limit on a Max plan (Pro allows 5, Team 25). Overnight, questions wait for the morning.
 - **Why the lead's check-in runs inside its own session:** a separate session would work in the same folder and the same Unreal editor at the same time as the lead. A recurring task in the lead's session fires between its turns instead, and keeps what the lead already knows. It may start up to 15 minutes late, and it stops when the session closes and after 7 days, so the lead recreates it after a restart and every Monday.
@@ -52,8 +52,18 @@ The planner's scheduled tasks follow these steps each time, so changing them her
 4. **Keep the review rule:** update each item's status on the To-do page from the commits and the playtest results. Tick an item only once the owner has said it's good. Give anything raised in a playtest or report that has no item one.
 5. **Queue what needs the owner:** any call that's truly his goes under You: decisions as a short line marked "for the next picks page", with the choices and our suggestion. Never ask him anything during a check-in, and never wait for an answer.
 6. **Push:** build with `mkdocs build --strict`, pull with rebase, commit with a message starting "Planner check-in:", and push. Never change the game repo, never commit secrets, and never delete anything.
-7. **Cloud check-in only, picks pages:** read the answers on each open picks or review page linked under You: decisions, file them, and once a page is fully answered, archive it as `CLAUDE.md` says and delete it (if the delete needs a confirmation nobody can give, leave it and note on the To-do page that it's archived and ready to delete). If questions are queued, post them on one new page with only open questions, link it under You: decisions, and start the summary with "New picks page".
+7. **Cloud check-in only, the picks page:** read the answers on the [open picks page](#the-open-picks-page) and file them; take filed questions off the page, and add queued ones to it in a "New" group at the top. Never post a second picks page and never delete this one. Start the summary with "New picks" when questions were added.
 8. **Finish** with a short summary: what you answered, filed, and queued.
+
+### The open picks page
+
+One standing picks page holds every question waiting on the owner (owner, 2026-12-15: "clean up pick pages and combine them all into one"). Before that, each check-in that had questions posted its own page, and eleven piled up (rounds 19 to 29).
+
+- **The page:** [Planner Open Picks](https://claude.ai/artifact/TArH3xjXV9jQTbBgnYfh1E), artifact slug `d3edaabd-f6bd-46c5-992f-1a329106a06d`. It never gets deleted, even when it's empty ("Nothing waiting on you right now").
+- **What's on it:** only open questions, grouped by topic, each with a choice, our suggestion marked, a comment box, and links or reference photos where they help. Each section has a button that OKs its suggestions; questions marked `own` (a yes or no only the owner can give, such as photo downloads) are skipped by it.
+- **Adding questions:** the hourly cloud check-in adds what's queued "for the next picks page" in a group titled "New (date)" at the top, by republishing the page (same link; the saved answers stay). The questions are the JSON array after `const GROUPS = ` in its `index.html`: `{id, ask, ctx, link, opts: [[optionId, name, why, suggested]], ref, refName, own}`. Ids are unique and never reused.
+- **Answers:** saved on the page (`answers/<id>` and `comments/<id>`). Once one is filed on the wiki and in the [Picks archive](picks-archive.md#open-picks-page), its question comes off the page, and the filed answers are saved in `archive/picks/<date>-open-picks-answers.json`.
+- **The To-do page** links every waiting question to this page under You: decisions.
 
 ### Lead check-in steps
 

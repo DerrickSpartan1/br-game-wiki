@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-15 | One standing picks page: every open question for the owner lives on [Planner Open Picks](https://claude.ai/artifact/TArH3xjXV9jQTbBgnYfh1E); the check-ins add new questions to it and take answered ones off once filed, instead of posting a page per batch. Rounds 19 to 24 and 26 to 29 (76 questions) were combined onto it and their pages deleted (owner: "clean up pick pages and combine them all into one") | [The open picks page](ai-team.md#the-open-picks-page) |
 | 2026-12-15 | Two class items added (owner, round 25 picks): quiet footsteps, with an activation noise others can hear ("wed have to have an activation noise or somethin"), and a grenade catcher | [Quiet footsteps](../systems/class-items.md#quiet-footsteps), [Grenade catcher](../systems/class-items.md#grenade-catcher) |
 | 2026-12-15 | Two throwables added (owner, round 25 picks): a foam grenade for instant cover, and a sensor grenade that pings nearby players once | [Foam grenade](../systems/weapon-pool.md#foam-grenade), [Sensor grenade](../systems/weapon-pool.md#sensor-grenade) |
 | 2026-12-15 | A cargo ship docks at Gavansk Port once a match with robot guards and sealed containers (owner, round 25 picks) | [Cargo ship](../systems/match-flow.md#cargo-ship) |

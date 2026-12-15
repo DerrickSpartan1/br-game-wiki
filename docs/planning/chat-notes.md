@@ -33,6 +33,7 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Paused (19:10):** "pause for now". Done and committed today, not pushed: body lean and aim tilt (`c3677e8`), backpack lid (`7e02ee6`), sky free look (`1b45bbf`), and the backpack jump fix (`20dbe39`), all on the playtest form. The ladders and fall damage coder was told to stop at a safe point and leave its work uncommitted. Waiting on him: the round 19 picks and questions 16 to 21, his playtest, then the push.
 - **Unpaused overnight (2026-12-11, 00:45):** "Okay unpause until 7am EST". The ladders and fall damage coder resumed (with the planner's OK on picks 22 to 25); work stops and gets committed by 7am. Blender isn't open, so the M1911 waits.
 - **Overnight results (2026-12-11, 05:15):** committed, not pushed: ladders and fall damage (`be9a4f3`), gun blocking (`a52ebb7`), the pole and staff offset and a backpack test number (`e623b44`), plus playtest form cards `r11-ladders` and `r11-gun-blocking`. Every step passed review. Stopped at a stable point before 7am. Open for him: the picks pages (rounds 19 and 21 plus queued 16-45), his playtest, then his yes to push.
+- **Unpaused for 16 hours (2026-12-14, 22:45):** "feel free to work as much as you want i wont be back for atleast 16hrs". The lead works the list until about 14:45 on 2026-12-15 or 90% weekly usage: next the gun and hand misses others see (lead's 2026-12-02 item), then the M1911 if Blender can be started.
 
 ## 2026-12-02
 

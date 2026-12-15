@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [Ladders](../systems/handling.md#ladders): the real ladder model is in; the lead's questions 86 to 88 (loops, colour, stepping off) queued for the next picks page with the free-standing ladder items |
 | 2026-12-15 | [Pilot](art-and-sound.md#pilot-four-guns-first): the lead's question 80 (edge shading on import, reimport the M16) answered as our pick; 81 and 82 (M1911 ejection port darkness, mag colour) queued for the next picks page |
 | 2026-12-15 | [First person](../systems/gameplay.md#first-person): the lead's questions 78 and 79 (reloads and draws on the server, server cost of the gun others see) answered as our picks |
 | 2026-12-15 | [First person](../systems/gameplay.md#first-person): the lead's question 64 (run pose 0.2 s after a sprint-jump lands) answered as our pick; 61 to 63 (cheek weld distance, crouched hip poses) queued for the owner |

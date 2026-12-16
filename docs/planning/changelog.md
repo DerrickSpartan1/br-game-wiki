@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's question 105 (the gun swinging up after an M16 reload) and our reading of the hold the owner wants queued for the next picks page |
 | 2026-12-15 | [At the hip](../systems/gameplay.md#at-the-hip): the owner's target first-person hold, in words; [Art style](art-and-sound.md#art-style-low-poly-for-testing): the detail level he wants for the final guns; a lead item for the hold |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's queued M1911 questions 102 to 104 (left forearm when aiming, your own dropped mag, the stand-in draw and dry fire) added to the open picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's M1911 questions 102 to 104 (left forearm when aiming, your own dropped mag, the stand-in draw and dry fire) queued for the next picks page |

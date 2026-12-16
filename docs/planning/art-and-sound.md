@@ -176,7 +176,7 @@ Skipped: the low-poly army base (no interiors) and most of the rest. Also skippe
 ## Licenses and the asset log
 
 - Every outside model, animation, or sound gets a row in an asset log in the game repo: what it is, where it came from, its link, its license, and whether it needs a credit.
-- **Fab:** the Standard license comes in a Personal tier (under $100,000 gross revenue in the last 12 months) and a Professional tier above that. Some listings use CC BY, which needs a credit. Don't feed listings tagged NoAI into AI tools.
+- **Fab:** the Standard license comes in a Personal tier (under $100,000 gross revenue in the last 12 months) and a Professional tier above that. Some listings use CC BY, which needs a credit. Don't feed listings tagged NoAI into AI tools. What the tag means (2026-12-15): Fab's [Terms of Service](https://fab.com/terms-of-service) say NoAI content may not be used in datasets for, in the development of, or as inputs to generative AI programs; the Fab EULA reportedly says "training inputs", which is narrower. We follow the stricter reading until a lawyer says otherwise: the AI team doesn't import, edit, or look at NoAI assets or their listing pictures, so any NoAI asset is hand work for the owner. A NoAI asset can still ship in the game under its Standard license.
 - **Meshy:** free-plan models are CC BY 4.0 and need a credit; paid-plan models are yours outright. Check Rodin's and Tripo's terms before paying.
 - **AI inputs:** use public-domain photos, your own renders, or AI concept images, not someone else's photos or models.
 

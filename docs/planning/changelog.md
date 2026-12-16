@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's questions 110 and 112 (rewinding melee swings and vehicles for lag) added to the open picks page |
 | 2026-12-15 | [Servers](../systems/servers.md#rewind-rules): a Rewind rules table (cap, body history, view delay) and melee and vehicle rewind as our pick (the lead's questions 110 to 112); [To-do](to-do.md#you-decisions): melee and vehicle rewind queued for the next picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's questions 106 to 109 (the M16 hold options) added to the open picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's questions 106 to 109 (the M16 hold options: left arm at the hip, swapping it as you aim, aimed with C, right forearm or a low gun) queued for the next picks page |

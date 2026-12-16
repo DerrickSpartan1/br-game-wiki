@@ -36,6 +36,8 @@ Guns and characters are low poly while the game is tested. The final game will l
 
 **Final product:** closer to PUBG's realistic look, for guns and characters: more detail, real materials, and textures. Still our own models, textures, and colors, never PUBG's ([Legal review](legal-review.md#pubg-look-and-feel)).
 
+**A style the owner likes (2026-12-15):** "This guy has a lot of the styles I like", about the Fab seller [AB3DX](https://www.fab.com/sellers/AB3DX) (realistic guns, some with camo coatings). Its listings are marked no-AI, so its pictures are never fed to AI tools or used as references by the AI team; what the owner likes about it gets written down here in words, and the modeler works from those words and real photos.
+
 **Swapping in later (our pick):** the test models set the real sizes, moving parts, attach points, bones, and animations, so the final models keep those and drop in over the test ones without redoing the code.
 
 ## Lighting look
@@ -166,7 +168,7 @@ Paid Fab packs the owner looked at on 2026-11-22, kept for later. Prices are rou
 - **Size:** big realistic packs can run to many GB, and the game repo's Git LFS storage is limited, so only the parts in use get imported.
 - **License:** the Fab Standard license covers shipping in a commercial game. A bundle sold on another site needs its own license checked, and every pack goes in the asset log.
 
-Skipped: the low-poly army base (no interiors) and most of the rest. Also skipped, 2026-12-15: [Magazine Pack Pro](https://www.fab.com/listings/d9f26b3c-05b0-47aa-b1e7-0ee9c4377c57) (AB3DX), 57 generic realistic magazines with camo materials: marked "Allows usage with AI: No", and each gun's magazines are modeled with the gun to match the real one. One listing showed as free when the planner checked: [Lowpoly Environment – Nature](https://www.fab.com/listings/d9327821-8977-439a-b2b7-d0a53e4c8728) (Polytope Studio), with trees, plants, and rocks.
+Skipped: the low-poly army base (no interiors) and most of the rest. Also skipped, 2026-12-15: [Magazine Pack Pro](https://www.fab.com/listings/d9f26b3c-05b0-47aa-b1e7-0ee9c4377c57) (AB3DX), 57 generic realistic magazines with camo materials: marked "Allows usage with AI: No", and each gun's magazines are modeled with the gun to match the real one. And [Lebel Model 1886 (FPS - TPS)](https://www.fab.com/listings/186b912f-0139-4d19-9d8a-4d496ffa5295) (AB3DX), a realistic rifle with first-person arm animations (aim, hip, fire, reload, dry reload): on our [gun queue](queue.md), but also marked "Allows usage with AI: No", so the AI team couldn't import, hook up, or adjust it, and our guns are our own models. One listing showed as free when the planner checked: [Lowpoly Environment – Nature](https://www.fab.com/listings/d9327821-8977-439a-b2b7-d0a53e4c8728) (Polytope Studio), with trees, plants, and rocks.
 
 ## Licenses and the asset log
 

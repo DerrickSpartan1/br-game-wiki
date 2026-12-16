@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's questions 106 to 109 (the M16 hold options: left arm at the hip, swapping it as you aim, aimed with C, right forearm or a low gun) queued for the next picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): three queued questions added to the open picks page: the lead's question 105 (the gun swinging up after an M16 reload), our reading of the hold the owner wants, and the final guns' detail level |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's question 105 (the gun swinging up after an M16 reload) and our reading of the hold the owner wants queued for the next picks page |
 | 2026-12-15 | [At the hip](../systems/gameplay.md#at-the-hip): the owner's target first-person hold, in words; [Art style](art-and-sound.md#art-style-low-poly-for-testing): the detail level he wants for the final guns; a lead item for the hold |

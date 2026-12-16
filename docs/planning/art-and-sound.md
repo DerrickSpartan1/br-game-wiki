@@ -166,7 +166,7 @@ Paid Fab packs the owner looked at on 2026-11-22, kept for later. Prices are rou
 - **Size:** big realistic packs can run to many GB, and the game repo's Git LFS storage is limited, so only the parts in use get imported.
 - **License:** the Fab Standard license covers shipping in a commercial game. A bundle sold on another site needs its own license checked, and every pack goes in the asset log.
 
-Skipped: the low-poly army base (no interiors) and most of the rest. One listing showed as free when the planner checked: [Lowpoly Environment – Nature](https://www.fab.com/listings/d9327821-8977-439a-b2b7-d0a53e4c8728) (Polytope Studio), with trees, plants, and rocks.
+Skipped: the low-poly army base (no interiors) and most of the rest. Also skipped, 2026-12-15: [Magazine Pack Pro](https://www.fab.com/listings/d9f26b3c-05b0-47aa-b1e7-0ee9c4377c57) (AB3DX), 57 generic realistic magazines with camo materials: marked "Allows usage with AI: No", and each gun's magazines are modeled with the gun to match the real one. One listing showed as free when the planner checked: [Lowpoly Environment – Nature](https://www.fab.com/listings/d9327821-8977-439a-b2b7-d0a53e4c8728) (Polytope Studio), with trees, plants, and rocks.
 
 ## Licenses and the asset log
 

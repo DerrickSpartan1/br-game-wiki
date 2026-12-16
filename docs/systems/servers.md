@@ -26,6 +26,18 @@ The server decides every hit ([game repo](https://github.com/DerrickSpartan1/br-
     - **PUBG and Call of Duty:** we found no published rewind cap for either.
     - **For us:** 200 ms matches Counter-Strike's default and Valorant's launch number; Valorant's 140 ms is the tighter end. A battle royale has a wider spread of pings than a small competitive match, so 200 ms stays, as a setting the lead can tune after internet playtests (owner, 2026-11-25, [round 10](../planning/picks-archive.md#round-10-2026-11-25)).
 - **Bullets in flight:** a bullet's travel time and drop are worked out on the server from the moment of the shot, with targets rewound only to the moment the shot was fired, so long-range shots still need leading.
+- **Melee and vehicles (our pick, 2026-12-15, from the lead's questions 110 and 112; queued for the owner):** melee swings are rewound like bullets once gun rewind works, since a swing is aimed at what the swinger sees. Thrown melee weapons, grenades and other thrown things are not rewound, like rockets and grenades in Valve's games above. Vehicles are rewound too once they exist, so a shot at a driver or a car lands where the shooter saw it.
 - **When:** before the first playtest with friends over the internet ([To-do](../planning/to-do.md#for-the-lead-claude-code)); on the local network it hardly matters.
 
 **Guns on a player (owner OK'd, 2026-11-24):** a bullet that hits the gun someone is holding passes through to the body behind it, as if the gun weren't there. Otherwise a raised rifle would shield the face in every fight, and how much a gun covers would depend on its model. Pans and shields still block ([Class items](class-items.md)).
+
+### Rewind rules
+
+The numbers above as a table, so the game's generator can read them instead of having them typed into code (planner, 2026-12-15, the lead's question 111). TBD stays a clearly named placeholder until it is measured.
+
+| Rule | Value | Details |
+| --- | --- | --- |
+| Rewind cap | 200 ms | The furthest back a shot is checked; above it, a high-ping shooter leads their shots (owner, 2026-11-25) |
+| Body history | 0.5 s | How long the server keeps each player's posed body; longer than the cap plus the view delay |
+| View delay | TBD | How far behind the server a player's view of others runs (interpolation); added to the shooter's ping before the cap. Measured on a real server over the internet |
+

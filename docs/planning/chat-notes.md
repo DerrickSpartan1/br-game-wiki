@@ -11,6 +11,12 @@ Short dated notes from each chat with the owner, so the planner, the lead, and e
 - **Earlier chats** (before 2026-11-24) are written up below from the [Decision log](decisions.md), the [Changelog](changelog.md), and the [Picks archive](picks-archive.md), not from the chats themselves, so they carry no quotes. October is one entry.
 - **Read only what you need:** the newest day or two at a check-in; older entries when a topic comes back.
 
+## 2026-12-16
+
+### Planner chat
+
+- **Game-dev skill pack (20:02):** sent a screenshot of the awesome-gamedev-agent-skills repo: "Is this useful?" Planner's answer: not as an install. Six general Unreal skills, no Unreal multiplayer, a router whose general advice can clash with the wiki, and it's instructions the lead would follow with push access; filed under [Security](ai-team.md#security). Offered to read its general skills (game feel, camera, shooter, performance) and copy anything useful into the wiki. Open: whether he wants that.
+
 ## 2026-12-15
 
 ### Planner chat

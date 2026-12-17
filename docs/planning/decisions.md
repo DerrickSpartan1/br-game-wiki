@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-17 | The planner reads the game-dev skill pack carefully and shows the owner what we could use before any of it is pushed; nothing gets installed (owner, open picks page: "Read it carefully. Anything we can use skill wise let me know before we push it") | [Security](ai-team.md#security) |
 | 2026-12-15 | Lag compensation also rewinds melee swings (once gun rewind works) and vehicles (once they exist); thrown things stay unrewound. The rewind numbers (200 ms cap, 0.5 s body history, TBD view delay) live in a Rewind rules table for the generator (our pick, from the lead's questions 110 to 112; queued for the owner) | [Hits and lag](../systems/servers.md#hits-and-lag) |
 | 2026-12-15 | The first-person hold to aim for: arms showing, the support hand forward and wrapped around the handguard, the gun angled in a little, low on screen like PUBG (owner; our reading of his example) | [At the hip](../systems/gameplay.md#at-the-hip) |
 | 2026-12-15 | Looking up or down, your own eye follows the head's turn (about 10 cm at 60°), as the game already plays, and the server models the same eye for every gun; replaces "your own eye stays where it is with a level body" (our pick, from the lead's question 101; queued for the owner) | [First person](../systems/gameplay.md#first-person) |

@@ -1,0 +1,15 @@
+{
+ "answers": {
+  "gamedev-skill-pack": {
+   "choice": "yes",
+   "label": "Yes, read it",
+   "question": "Should the planner read the game-dev skill pack you sent and copy anything useful into the wiki?"
+  }
+ },
+ "comments": {
+  "gamedev-skill-pack": {
+   "question": "Should the planner read the game-dev skill pack you sent and copy anything useful into the wiki?",
+   "text": "Read it carefully. Anything we can use skill wise let me know before we push it"
+  }
+ }
+}

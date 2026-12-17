@@ -8,7 +8,11 @@ New picks pages hold only questions that are still open. Once they are answered 
 
 Since 2026-12-15 one standing page, [Planner Open Picks](https://claude.ai/artifact/TArH3xjXV9jQTbBgnYfh1E), holds every open question ([The open picks page](ai-team.md#the-open-picks-page)). Answers filed from it go here, newest first, under the date they were filed; the saved answers are in `archive/picks/<date>-open-picks-answers.json`.
 
-Nothing filed from it yet.
+### 2026-12-17
+
+Saved answers: `archive/picks/2026-12-17-open-picks-answers.json`.
+
+- **Should the planner read the game-dev skill pack you sent and copy anything useful into the wiki?** Yes, read it (our suggestion). Comment: "Read it carefully. Anything we can use skill wise let me know before we push it"
 
 ## Rounds 19 to 24 and 26 to 29 (2026-12-10 to 2026-12-15)
 

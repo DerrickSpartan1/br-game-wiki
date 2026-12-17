@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-17 | [Security](ai-team.md#security): the owner's yes to reading the game-dev skill pack, with his OK needed before anything from it is pushed; [To-do](to-do.md#planner-claude-chat-wiki-work-say-the-word): the reading is a planner item; [Picks archive](picks-archive.md#open-picks-page): first answer filed from the open picks page |
 | 2026-12-16 | [To-do](to-do.md#you-decisions): the game-dev skill pack question (should the planner read it for anything useful) added to the open picks page |
 | 2026-12-15 | [To-do](to-do.md#you-decisions): the lead's questions 110 and 112 (rewinding melee swings and vehicles for lag) added to the open picks page |
 | 2026-12-15 | [Servers](../systems/servers.md#rewind-rules): a Rewind rules table (cap, body history, view delay) and melee and vehicle rewind as our pick (the lead's questions 110 to 112); [To-do](to-do.md#you-decisions): melee and vehicle rewind queued for the next picks page |

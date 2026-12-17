@@ -4,12 +4,36 @@
    "choice": "yes",
    "label": "Yes, read it",
    "question": "Should the planner read the game-dev skill pack you sent and copy anything useful into the wiki?"
+  },
+  "rewind-melee": {
+   "choice": "yes",
+   "label": "Yes, like bullets",
+   "question": "Should melee swings hit what you saw on your screen, the way bullets do?"
+  },
+  "rewind-vehicles": {
+   "choice": "yes",
+   "label": "Yes, rewind vehicles too",
+   "question": "Same for vehicles, once they exist: should shots hit the car or driver where you saw them?"
+  },
+  "ref-photos": {
+   "choice": "yes",
+   "label": "Yes, download them",
+   "question": "May the lead download about 6 to 8 reference photos each for the Minimi / M249 and the M1 Garand?"
+  },
+  "m1911-photos": {
+   "choice": "yes",
+   "label": "Yes",
+   "question": "May the lead download free-to-use front, back and top photos of the M1911?"
   }
  },
  "comments": {
   "gamedev-skill-pack": {
    "question": "Should the planner read the game-dev skill pack you sent and copy anything useful into the wiki?",
    "text": "Read it carefully. Anything we can use skill wise let me know before we push it"
+  },
+  "rewind-melee": {
+   "question": "Should melee swings hit what you saw on your screen, the way bullets do?",
+   "text": "It depends how it feels, we will try this, id ,like to know how pubg does it cause bullets have travel time and stuff escpecially for longer shots. And melee should hit anything in its swing"
   }
  }
 }

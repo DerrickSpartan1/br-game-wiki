@@ -4,6 +4,7 @@ Every update to the wiki, newest first.
 
 | Date | Change |
 | --- | --- |
+| 2026-12-17 | [Hits and lag](../systems/servers.md#hits-and-lag): the owner's yes to rewinding melee (as a trial) and vehicles, and how PUBG handles bullets in flight; [Melee](../systems/gameplay.md#melee): a swing hits everything in its path; [Pilot](art-and-sound.md#pilot-four-guns-first): his yes to reference photos for the Minimi / M249, M1 Garand and M1911; [Picks archive](picks-archive.md#open-picks-page): four answers filed; [To-do](to-do.md#you-decisions): what to take from the game-dev skill pack added to the open picks page |
 | 2026-12-17 | [To-do](to-do.md#planner-claude-chat-wiki-work-say-the-word): the game-dev skill pack read (game feel, camera, shooter, performance); five things we could use listed and queued for the next picks page, nothing filed on a design page before the owner's OK |
 | 2026-12-17 | [Security](ai-team.md#security): the owner's yes to reading the game-dev skill pack, with his OK needed before anything from it is pushed; [To-do](to-do.md#planner-claude-chat-wiki-work-say-the-word): the reading is a planner item; [Picks archive](picks-archive.md#open-picks-page): first answer filed from the open picks page |
 | 2026-12-16 | [To-do](to-do.md#you-decisions): the game-dev skill pack question (should the planner read it for anything useful) added to the open picks page |

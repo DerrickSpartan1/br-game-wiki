@@ -13,6 +13,10 @@ Since 2026-12-15 one standing page, [Planner Open Picks](https://claude.ai/artif
 Saved answers: `archive/picks/2026-12-17-open-picks-answers.json`.
 
 - **Should the planner read the game-dev skill pack you sent and copy anything useful into the wiki?** Yes, read it (our suggestion). Comment: "Read it carefully. Anything we can use skill wise let me know before we push it"
+- **Should melee swings hit what you saw on your screen, the way bullets do?** Yes, like bullets (our suggestion). Comment: "It depends how it feels, we will try this, id ,like to know how pubg does it cause bullets have travel time and stuff escpecially for longer shots. And melee should hit anything in its swing"
+- **Same for vehicles, once they exist: should shots hit the car or driver where you saw them?** Yes, rewind vehicles too (our suggestion).
+- **May the lead download about 6 to 8 reference photos each for the Minimi / M249 and the M1 Garand?** Yes, download them (our suggestion).
+- **May the lead download free-to-use front, back and top photos of the M1911?** Yes (our suggestion).
 
 ## Rounds 19 to 24 and 26 to 29 (2026-12-10 to 2026-12-15)
 

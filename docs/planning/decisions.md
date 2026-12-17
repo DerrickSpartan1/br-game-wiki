@@ -4,6 +4,9 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-17 | Melee swings are rewound for lag like bullets, as a trial judged by feel ("It depends how it feels, we will try this"), and vehicles are too once they exist (owner, open picks page) | [Hits and lag](../systems/servers.md#hits-and-lag) |
+| 2026-12-17 | A melee swing hits everything in its path, not only what's at the crosshair (owner, open picks page: "melee should hit anything in its swing") | [Melee](../systems/gameplay.md#melee) |
+| 2026-12-17 | The lead may download free-to-use reference photos: about 6 to 8 each of the Minimi / M249 and M1 Garand, and front, back and top views of the M1911, for which it shows him the list first (owner, open picks page) | [Pilot](art-and-sound.md#pilot-four-guns-first) |
 | 2026-12-17 | The planner reads the game-dev skill pack carefully and shows the owner what we could use before any of it is pushed; nothing gets installed (owner, open picks page: "Read it carefully. Anything we can use skill wise let me know before we push it") | [Security](ai-team.md#security) |
 | 2026-12-15 | Lag compensation also rewinds melee swings (once gun rewind works) and vehicles (once they exist); thrown things stay unrewound. The rewind numbers (200 ms cap, 0.5 s body history, TBD view delay) live in a Rewind rules table for the generator (our pick, from the lead's questions 110 to 112; queued for the owner) | [Hits and lag](../systems/servers.md#hits-and-lag) |
 | 2026-12-15 | The first-person hold to aim for: arms showing, the support hand forward and wrapped around the handguard, the gun angled in a little, low on screen like PUBG (owner; our reading of his example) | [At the hip](../systems/gameplay.md#at-the-hip) |

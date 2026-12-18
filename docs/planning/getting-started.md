@@ -89,7 +89,8 @@ These steps follow Epic's docs for 5.9, where the feature is newer; 5.8's experi
 - [ ] **Multiplayer:** get replication working with a listen server first, then build a dedicated server from the engine source. Iris, Unreal's newer replication system, is production-ready in 5.8. The listen server, backend, and editor-run match servers are done; the source build is on the [To-do](to-do.md) list.
 - [ ] **The zone and the plane drop.**
 - [ ] **A graybox map:** blocks and ramps before art ([Maps](../systems/maps.md)).
-- [ ] **Playtest with friends**, then fix the worst problems before adding more.
+- [ ] **A solo match against bots, start to end:** the first main milestone (owner, 2026-12-17; [Bots for the first milestone](../systems/gameplay.md#bots-for-the-first-milestone)).
+- [ ] **Playtest with friends** after that, then fix the worst problems before adding more.
 
 **Claude:** Claude Code writes the C++ and converts the wiki into the data table. In chat, Claude answers design questions, researches guns, and files every decision here. A Sheets artifact holds the damage and TTK tables.
 

@@ -404,6 +404,55 @@ The owner's picks (2026-11-22). First pass for how they play (our pick):
 - **Skill:** three levels, easy, normal, and hard, set per match. The level sets how fast they react, how far away they notice players, and how well they aim and control recoil.
 - **How they play (our pick):** they jump from the plane like players, loot the buildings near where they land, move in with the zone, heal when hurt, and fight players they see or hear.
 
+### Bots for the first milestone
+
+The first milestone is a solo match against bots, start to end (owner, 2026-12-17: "the first main milestone is now a solo match against bots, start to end, so I can see how it feels"). This is what bots need for that match. All of it is our pick (planner, 2026-12-17), and every number is a placeholder to tune once the owner has played against them.
+
+**How PUBG did it.** PUBG added bots to PC in Update 7.2 (May 2020). They could walk, run, crouch, go prone, shoot, do low parkour, swim, parachute and loot; leaning, jumping, ledge grabs and throwables were to come later. They appeared in normal matches only, fewer as a player's skill went up, and were never put on a player's team ([TheSixthAxis: Update 7.2 patch notes](https://www.thesixthaxis.com/2020/05/20/pubg-update-7-2-pc-bots-ranked-patch-notes/)). Players later called them "laser-accurate", and they were toned down in June 2021 ([PC Gamer](https://www.pcgamer.com/pubgs-terrifying-bots-have-been-toned-back-down)). Our take: start with bots that are beatable and readable, not sharp.
+
+**Same rules as players.** A bot is a normal player character driven by an AI controller on the server. It uses the same movement, guns, random recoil, bullet travel and drop, damage, armor, healing, inventory, carry weight and zone damage as a player, through the same server code. Nothing a bot does skips a rule a player has to follow, so the match tests the real game.
+
+**What a bot does, in order.**
+
+1. **Lobby:** spawns on the map like a player, wanders a little, takes no damage.
+2. **Plane and jump:** picks a landing spot when the plane takes off (a spread of towns and huts, weighted toward spots near the flight path, so not everyone lands in one place) and jumps when the plane is closest to it, opening the chute at the normal height. A few bots (our pick, 1 in 10) wait until the end of the flight, like real late jumpers.
+3. **Looting:** goes through the buildings near where it landed, picks up a gun and ammo for it first, then armor, a helmet, a pack and meds, then moves on. It loots until it has a loadout like a player's for that phase (below), so bots aren't empty and aren't fully kitted in the first minute.
+4. **The zone:** heads for the next circle once it's announced, early enough to get in before the edge closes (it plans from its distance and the zone's timer), and moves to cover near the edge when it gets there. Late in the match it stays inside the circle.
+5. **Fighting:** fights players and other bots it notices (below). It takes cover when shot, reloads behind cover when it can, and pushes a target it has hurt. It breaks off to run from the zone if the zone is about to catch it.
+6. **Healing:** heals behind cover when hurt and not under fire, using the match's meds like a player (bandages under about 75 health, first aid or a med kit when low, boosts before a fight late in the match).
+7. **Knocked or dead:** solo bots die like solo players and drop their loot in a body crate. A player's win screen counts bot kills like player kills here (casual mode's quarter-kill rule is for progression later).
+
+**Loot targets by phase (our pick).** Like PUBG, a bot stops looting once it has about what a player usually carries at that point:
+
+| Phase | Bot carries (our pick) |
+| --- | --- |
+| Landing to phase 1 | One gun with 60 to 90 rounds, tier 1 armor or a helmet if found, a few bandages |
+| Phases 2 to 3 | Two guns, tier 1 or 2 vest and helmet, a tier 1 or 2 pack, bandages, a first aid kit, a boost |
+| Phase 4 on | Two guns with sights, tier 2 or 3 gear, first aid kits, boosts |
+
+If the buildings near it have run dry, a bot moves on to the next spot rather than staying empty.
+
+**Noticing players.** A bot sees a player in its view cone (our pick, 120 degrees) within its notice range, with a clear line of sight, and hears gunshots and footsteps within their normal ranges ([Sound](#sound), [Footsteps](../planning/sound-list.md)). A player prone in grass or in shadow is noticed later. It turns toward what it heard and searches.
+
+**Skill levels (our pick).** The match's level sets these; normal is the default:
+
+| Setting | Easy | Normal | Hard |
+| --- | --- | --- | --- |
+| Reaction time before the first shot | 1.0 s | 0.6 s | 0.35 s |
+| Notice range in the open | 100 m | 200 m | 300 m |
+| Aim error at 50 m (how far off its aim point starts) | 1.5 m | 0.8 m | 0.4 m |
+| Aim settling (how fast the error shrinks while it keeps firing) | slow | medium | fast |
+| Recoil control (share of the kick it pulls down) | 30% | 60% | 80% |
+| Longest range it will fire at | 75 m | 150 m | 250 m |
+
+Aim error grows with range and with the target's speed, and shrinks while the bot keeps tracking, so first shots at a running target mostly miss. Bots fire in bursts at range and full auto up close, and don't take long shots with guns made for close range (the complaint about PUBG's bots).
+
+**Not needed for the first milestone:** squads of bots, bots using throwables, vehicles, vaults and red zones, leaning and vaulting over walls, ladders, melee (fists only if they have no gun), the defib and revives, and different personalities. They come later, in that rough order.
+
+**Size of the match.** A full match is you and 99 bots on the [first map](maps.md). The bot count is a setting, so the lead can start with fewer while it checks the server keeps up, then raise it.
+
+**Tests:** a `Bots <count> [easy|normal|hard]` test command fills the lobby; bot specs check that a bot follows the same refusals a player gets (no firing with no ammo, carry limit, no damage in the lobby).
+
 ## Casual mode
 
 Our own casual mode (owner, 2026-11-25): "another thing i want to make note of is our own casual mode which is you or your team vs a lobby of AI, where 3rd person is allowed". A match where you, or your squad, play against a full lobby of [bots](#bots). It's the one mode where third person is allowed.

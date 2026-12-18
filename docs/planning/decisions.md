@@ -4,6 +4,7 @@ Every design decision, newest first. The decision itself lives on the page linke
 
 | Date | Decision | Page |
 | --- | --- | --- |
+| 2026-12-17 | The first main milestone is a solo match against bots, start to end, before the friends playtest (owner). For it, bots are normal characters on a server AI controller under every player rule, with loot targets by phase, a three-level skill table, 99 bots as a setting, and no throwables, vehicles or squads yet (our pick) | [Bots for the first milestone](../systems/gameplay.md#bots-for-the-first-milestone) |
 | 2026-12-17 | Melee swings are rewound for lag like bullets, as a trial judged by feel ("It depends how it feels, we will try this"), and vehicles are too once they exist (owner, open picks page) | [Hits and lag](../systems/servers.md#hits-and-lag) |
 | 2026-12-17 | A melee swing hits everything in its path, not only what's at the crosshair (owner, open picks page: "melee should hit anything in its swing") | [Melee](../systems/gameplay.md#melee) |
 | 2026-12-17 | The lead may download free-to-use reference photos: about 6 to 8 each of the Minimi / M249 and M1 Garand, and front, back and top views of the M1911, for which it shows him the list first (owner, open picks page) | [Pilot](art-and-sound.md#pilot-four-guns-first) |

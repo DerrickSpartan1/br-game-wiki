@@ -43,3 +43,11 @@ The numbers above as a table, so the game's generator can read them instead of h
 | Body history | 0.5 s | How long the server keeps each player's posed body; longer than the cap plus the view delay |
 | View delay | TBD | How far behind the server a player's view of others runs (interpolation); added to the shooter's ping before the cap. Measured on a real server over the internet |
 
+## Performance
+
+The game should hold 60 FPS without hitches (owner OK'd, 2026-12-17).
+
+- **Frame budget:** 16.7 ms a frame for 60 FPS.
+- **How to measure:** on a packaged build, not in the editor. Play the same route three times and look at the slowest 5% and slowest 1% of frames, not only the average.
+- **Tools:** Unreal's `stat unit` shows whether the game, draw, or GPU part is slow, and Unreal Insights shows what inside it.
+- **First-use hitches:** prepare shaders ahead of time (PSO precaching), so the first shot or explosion of a match doesn't stutter.

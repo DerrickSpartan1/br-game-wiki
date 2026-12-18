@@ -413,6 +413,7 @@ First-pass numbers (our pick):
 | Fog | 30% of heavy spells | Sight closes in from 1,000 m to about 150 m at its thickest |
 | Thunderstorm | 20% of heavy spells | Rain, plus a lightning strike every 20 to 60 seconds; each rumble lasts about 3 seconds and halves how far gunshots carry. Lightning lights up a night match for a moment |
 
+- **Lightning (owner OK'd, 2026-12-17):** it follows the [bright flash limit](gameplay.md#hud-and-inventory), no more than 3 a second, and the reduce-flashing option softens it.
 - **Heavy spells:** one match in three gets one, at a random time in zone phases 2 to 5. Each one gives a warning, rolls in, holds, and clears, so nobody is caught by a wall of fog all at once (owner asked, 2026-11-24; numbers owner OK'd, 2026-11-24):
 
 | Spell | Warning | Rolls in | Holds | Clears |

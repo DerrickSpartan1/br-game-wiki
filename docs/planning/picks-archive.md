@@ -17,6 +17,22 @@ Saved answers: `archive/picks/2026-12-17-open-picks-answers.json`.
 - **Same for vehicles, once they exist: should shots hit the car or driver where you saw them?** Yes, rewind vehicles too (our suggestion).
 - **May the lead download about 6 to 8 reference photos each for the Minimi / M249 and the M1 Garand?** Yes, download them (our suggestion).
 - **May the lead download free-to-use front, back and top photos of the M1911?** Yes (our suggestion).
+- **What should we take from the game-dev skill pack?** All five (our suggestion).
+- **Zone shield: How big is the dome?** About 6 m across (we suggested: about 4 m across).
+- **Zone shield: Who does it protect?** Anyone inside (our suggestion).
+- **Zone shield: How long does it hold?** Wears down like Apex's (our suggestion).
+- **Zone shield: What if it's thrown inside the safe area, before the zone gets there?** Does nothing and is used up (we suggested: it waits for the zone up to 2 minutes).
+- **Zone shield: Do revives go faster inside it?** Yes, 25% faster (our suggestion).
+- **Zone shield: How does it show?** Glows, hums and shows its time left (our suggestion).
+- **Shield dome: How is it put down?** Thrown a short way (we suggested: set down where you stand).
+- **Shield dome: How big is the dome?** About 4 m across (we suggested: about 6 m across).
+- **Shield dome: How long does it hold?** About 15 s (we suggested: about 20 s). Comment: "And it should have health."
+- **Shield dome: What does it block?** Bullets, explosions, grenades and thrown melee, both ways (our suggestion).
+- **Shield dome: Can the emitter in the middle be broken?** Yes: one melee hit or a few shots from inside (our suggestion).
+- **Shield dome: What does it look like?** Our own made-up tech, fitting the aurora edge (our suggestion).
+- **Strike grenade: Warning and barrage: 5 s of red smoke and siren, then shells in a circle about 20 m across for about 10 s?** OK as written (our suggestion).
+- **Strike grenade: Where is it found?** Care packages and vaults only (our suggestion).
+- **Strike grenade: Other strike zone forms as grenades later?** Yes, later (our suggestion).
 
 ## Rounds 19 to 24 and 26 to 29 (2026-12-10 to 2026-12-15)
 

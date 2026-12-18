@@ -23,6 +23,7 @@ Per category. Each version uses its category's numbers until play testing says o
 - **ADS time** isn't in PUBG's data. These are our picks, ordered by the roles: pistols and SMGs fastest, LMGs slowest.
 - **Sprint speed** is with that gun in hand, before [armor](armor.md#vests) slowdown. Running, walking, crouching, and crawling scale the same way as PUBG's (table below).
 - **Recoil** stays random every shot ([Rules](../rules.md)); each gun's climb and drift come later, gun by gun. There's no settling back after a burst, and kicks are strong, like PUBG (owner, 2026-11-25, [Rules](../rules.md)).
+- **Steady fire rate (owner OK'd, 2026-12-17):** full auto fires at the gun's own RPM at any frame rate. Each shot is timed from when the last one was due, not from the frame it happened to fire on, so a slow frame doesn't slow the gun. The test: 10 seconds of full auto at 30, 60, and 144 FPS each fire the number of rounds the RPM says, within one.
 
 ### Weapon sway
 

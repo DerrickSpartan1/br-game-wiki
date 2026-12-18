@@ -24,6 +24,86 @@
    "choice": "yes",
    "label": "Yes",
    "question": "May the lead download free-to-use front, back and top photos of the M1911?"
+  },
+  "skill-pack-take": {
+   "choice": "all",
+   "label": "All five",
+   "question": "What should we take from the game-dev skill pack?"
+  },
+  "zs-size": {
+   "choice": "6m",
+   "label": "About 6 m across",
+   "question": "How big is the dome?"
+  },
+  "zs-who": {
+   "choice": "anyone",
+   "label": "Anyone inside",
+   "question": "Who does it protect?"
+  },
+  "zs-time": {
+   "choice": "wears",
+   "label": "Wears down like Apex's",
+   "question": "How long does it hold?"
+  },
+  "zs-safe": {
+   "choice": "wasted",
+   "label": "Does nothing and is used up",
+   "question": "What if it's thrown inside the safe area, before the zone gets there?"
+  },
+  "zs-revive": {
+   "choice": "faster",
+   "label": "Yes, 25% faster",
+   "question": "Do revives go faster inside it?"
+  },
+  "zs-look": {
+   "choice": "glow-hum-timer",
+   "label": "Glows, hums and shows its time left",
+   "question": "How does it show?"
+  },
+  "sd-place": {
+   "choice": "throw",
+   "label": "Thrown a short way",
+   "question": "How is it put down?"
+  },
+  "sd-size": {
+   "choice": "4m",
+   "label": "About 4 m across",
+   "question": "How big is the dome?"
+  },
+  "sd-time": {
+   "choice": "15s",
+   "label": "About 15 s",
+   "question": "How long does it hold?"
+  },
+  "sd-block": {
+   "choice": "both-ways",
+   "label": "Bullets, explosions, grenades and thrown melee, both ways",
+   "question": "What does it block?"
+  },
+  "sd-weak": {
+   "choice": "breakable",
+   "label": "Yes: one melee hit or a few shots from inside",
+   "question": "Can the emitter in the middle be broken?"
+  },
+  "sd-look": {
+   "choice": "own-tech",
+   "label": "Our own made-up tech, fitting the aurora edge",
+   "question": "What does it look like?"
+  },
+  "sg-barrage": {
+   "choice": "as-is",
+   "label": "OK as written",
+   "question": "Warning and barrage: 5 s of red smoke and siren, then shells in a circle about 20 m across for about 10 s?"
+  },
+  "sg-where": {
+   "choice": "crate-vault",
+   "label": "Care packages and vaults only",
+   "question": "Where is it found?"
+  },
+  "sg-later": {
+   "choice": "later",
+   "label": "Yes, later",
+   "question": "Other strike zone forms as grenades later?"
   }
  },
  "comments": {
@@ -34,6 +114,10 @@
   "rewind-melee": {
    "question": "Should melee swings hit what you saw on your screen, the way bullets do?",
    "text": "It depends how it feels, we will try this, id ,like to know how pubg does it cause bullets have travel time and stuff escpecially for longer shots. And melee should hit anything in its swing"
+  },
+  "sd-time": {
+   "question": "How long does it hold?",
+   "text": "And it should have health."
   }
  }
 }
